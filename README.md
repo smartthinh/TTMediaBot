@@ -117,57 +117,61 @@ python TTMediaBot.py
 
 Send commands via private message (PM) to the bot or directly in the channel (if channel messages are enabled).
 
+> [!TIP]
+> - **All commands start with `/`**: Every command must begin with a forward slash (for example: `/p`, `/s`, `/v 50`, `/h`).
+> - **Chatting with the bot operator**: To send a message to the bot owner/operator, simply press **Enter** directly on the bot in TeamTalk, type your message normally (without `/`), and press Enter to send.
+
 ### User Commands
 
 | Command | Arguments | Description |
 | :--- | :--- | :--- |
-| h | [command] | Shows the general help menu or detailed instructions for a specific command. |
-| p | [query/url/path] | Plays tracks from a search query, web URL (YouTube, streams, etc.), or local file/folder path. Without arguments, toggles Pause / Resume. |
-| s | | Stops playback. |
-| n | [number/?] | Plays the next track, jumps to a track index, or reports current position with ?. |
-| b | | Plays the previous track. |
-| v | [0-100] | Adjusts playback volume (0 to 100%). Calling without an argument displays current volume. |
-| sb | [seconds] | Seeks backward by the specified duration (default: 5 seconds). |
-| sf | [seconds] | Seeks forward by the specified duration (default: 5 seconds). |
-| c | [number/?] | Jumps to a track number or reports the current playlist position with ?. |
-| m | [mode] | Sets playback mode: SingleTrack, RepeatTrack, TrackList, RepeatTrackList, Random. |
-| pt | [-12 to 12] | Shifts playback pitch in semitones (e.g., pt 2, pt -2, pt 0 to reset). Calling without arguments displays the current pitch. |
-| ts | | Toggles silence trimming: Automatically removes leading and trailing dead silence from audio streams. |
-| ws | [-s] | Identifies the song playing in a mix or compilation using Chapters, Shazam, or Google Voice AI. Use ws -s to bypass chapters and force acoustic recognition. |
-| ly | [name] | Retrieves lyrics for the currently playing song (or specified song name) using multi-source providers (LRCLIB, Musixmatch, NetEase, Genius via syncedlyrics). |
-| sub | | Toggles live video subtitles: Streams real-time synchronized subtitles/captions of the video or song directly onto the bot status message (like YouTube CC). Calling again turns it off. |
-| yl | | Returns the permanent canonical YouTube watch URL of the current playing track. |
-| gl | | Returns the direct CDN stream link of the current track. |
-| sv | [yt/ytm] | Switches playback service: sv yt (YouTube) or sv ytm (YouTube Music). |
-| sp | [0.25-4] | Adjusts playback speed. |
-| f | [+/-][num] | Manages Favorites: f lists, f + adds current track, f - removes, f [num] plays. |
-| r | [num] | Manages playback history (Recents): r lists recent tracks, r [num] plays. |
-| qa | [query/url/path] | Adds a track to the playback queue from a search query, web URL, or local file/folder path. |
-| ql | | Lists all tracks currently waiting in the queue. |
-| qr | [num] | Removes a specific track from the queue by index. |
-| qc | | Clears the entire playback queue. |
-| qs | | Skips the current track and immediately plays the next track from the queue. |
-| dl | | Downloads the current track (converted to your selected audio format if configured) and uploads it to the TeamTalk channel. |
-| dlv | | Downloads the current track as a video file and uploads it to the channel. |
-| dlp | [url] | Downloads an entire playlist/album (converted to your selected audio format), zips it, and uploads the archive to the channel. |
-| aad | [link] | Adds a single URL to your custom download queue. |
-| ad | [link1 link2] | Adds multiple space-separated links to your custom download queue. |
-| ld | | Lists all links currently in your custom download queue. |
-| rd | [num/link] | Removes a link from the download list by its index or URL. |
-| ldd | [link] | Directly downloads a link and uploads the audio to the channel. |
-| ads | [1/2] | Downloads custom list: Option 1 (sequential files) or Option 2 (compressed ZIP). |
-| adsc | | Toggles local download mode: saves files locally on the computer instead of uploading to TeamTalk. |
-| jc | | Directs the bot to join the requester's current channel. |
-| sr | [on/off] | Toggles Search Results mode: p QUERY presents a numbered list instead of playing immediately. |
-| sl | [num] | Selects and plays a numbered track from the last sr search list. |
-| slc | [num] | Configures the number of search results shown in sr mode. |
-| ra | [query] | Searches and plays an internet radio station globally. |
-| raf | | Adds the currently playing radio to your radio favorites list. |
-| rmr | [num] | Removes a radio from your radio favorites by its index. |
-| rpf | [num] | Plays a radio from your radio favorites by its index. |
-| tr | [on/off/from to] | Checks status, enables/disables public channel translation, or sets language pair (e.g., tr on, tr off, tr auto en, tr vi en). |
-| tm | [on/off/end/minutes] | Sets a sleep timer to automatically stop playback (e.g., tm end, tm on, tm off, tm 30, tm 45). Use tm end to stop after the current video/track ends. Check remaining time with tm. |
-| a | | Displays bot version, author details, and about information. |
+| /h | [command] | Shows the general help menu or detailed instructions for a specific command. |
+| /p | [query/url/path] | Plays tracks from a search query, web URL (YouTube, streams, etc.), or local file/folder path. Without arguments, toggles Pause / Resume. |
+| /s | | Stops playback. |
+| /n | [number/?] | Plays the next track, jumps to a track index, or reports current position with ?. |
+| /b | | Plays the previous track. |
+| /v | [0-100] | Adjusts playback volume (0 to 100%). Calling without an argument displays current volume. |
+| /sb | [seconds] | Seeks backward by the specified duration (default: 5 seconds). |
+| /sf | [seconds] | Seeks forward by the specified duration (default: 5 seconds). |
+| /c | [number/?] | Jumps to a track number or reports the current playlist position with ?. |
+| /m | [mode] | Sets playback mode: SingleTrack, RepeatTrack, TrackList, RepeatTrackList, Random. |
+| /pt | [-12 to 12] | Shifts playback pitch in semitones (e.g., /pt 2, /pt -2, /pt 0 to reset). Calling without arguments displays the current pitch. |
+| /ts | | Toggles silence trimming: Automatically removes leading and trailing dead silence from audio streams. |
+| /ws | [-s] | Identifies the song playing in a mix or compilation using Chapters, Shazam, or Google Voice AI. Use /ws -s to bypass chapters and force acoustic recognition. |
+| /ly | [name] | Retrieves lyrics for the currently playing song (or specified song name) using multi-source providers (LRCLIB, Musixmatch, NetEase, Genius via syncedlyrics). |
+| /sub | | Toggles live video subtitles: Streams real-time synchronized subtitles/captions of the video or song directly onto the bot status message (like YouTube CC). Calling again turns it off. |
+| /yl | | Returns the permanent canonical YouTube watch URL of the current playing track. |
+| /gl | | Returns the direct CDN stream link of the current track. |
+| /sv | [yt/ytm] | Switches playback service: /sv yt (YouTube) or /sv ytm (YouTube Music). |
+| /sp | [0.25-4] | Adjusts playback speed. |
+| /f | [+/-][num] | Manages Favorites: /f lists, /f + adds current track, /f - removes, /f [num] plays. |
+| /r | [num] | Manages playback history (Recents): /r lists recent tracks, /r [num] plays. |
+| /qa | [query/url/path] | Adds a track to the playback queue from a search query, web URL, or local file/folder path. |
+| /ql | | Lists all tracks currently waiting in the queue. |
+| /qr | [num] | Removes a specific track from the queue by index. |
+| /qc | | Clears the entire playback queue. |
+| /qs | | Skips the current track and immediately plays the next track from the queue. |
+| /dl | | Downloads the current track (converted to your selected audio format if configured) and uploads it to the TeamTalk channel. |
+| /dlv | | Downloads the current track as a video file and uploads it to the channel. |
+| /dlp | [url] | Downloads an entire playlist/album (converted to your selected audio format), zips it, and uploads the archive to the channel. |
+| /aad | [link] | Adds a single URL to your custom download queue. |
+| /ad | [link1 link2] | Adds multiple space-separated links to your custom download queue. |
+| /ld | | Lists all links currently in your custom download queue. |
+| /rd | [num/link] | Removes a link from the download list by its index or URL. |
+| /ldd | [link] | Directly downloads a link and uploads the audio to the channel. |
+| /ads | [1/2] | Downloads custom list: Option 1 (sequential files) or Option 2 (compressed ZIP). |
+| /adsc | | Toggles local download mode: saves files locally on the computer instead of uploading to TeamTalk. |
+| /jc | | Directs the bot to join the requester's current channel. |
+| /sr | [on/off] | Toggles Search Results mode: /p QUERY presents a numbered list instead of playing immediately. |
+| /sl | [num] | Selects and plays a numbered track from the last /sr search list. |
+| /slc | [num] | Configures the number of search results shown in /sr mode. |
+| /ra | [query] | Searches and plays an internet radio station globally. |
+| /raf | | Adds the currently playing radio to your radio favorites list. |
+| /rmr | [num] | Removes a radio from your radio favorites by its index. |
+| /rpf | [num] | Plays a radio from your radio favorites by its index. |
+| /tr | [on/off/from to] | Checks status, enables/disables public channel translation, or sets language pair (e.g., /tr on, /tr off, /tr auto en, /tr vi en). |
+| /tm | [on/off/end/minutes] | Sets a sleep timer to automatically stop playback (e.g., /tm end, /tm on, /tm off, /tm 30, /tm 45). Use /tm end to stop after the current video/track ends. Check remaining time with /tm. |
+| /a | | Displays bot version, author details, and about information. |
 
 ---
 
@@ -176,28 +180,28 @@ Restricted to accounts listed in the teamtalk.users.admins array in config.json.
 
 | Command | Arguments | Description |
 | :--- | :--- | :--- |
-| adh | [command] | Shows the administrator commands list or help for a specific admin command. |
-| cg | [n/m/f] | Changes the bot's account gender (n: None, m: Male, f: Female). |
-| cl | [code] | Changes bot language (e.g., cl vi, cl en, cl pt_BR). |
-| cn | [name] | Updates the bot's nickname on the server. |
-| cs | [status] | Updates the bot's status text message. |
-| cc | [r/f] | Clears cache data (cc r: clears recents history, cc f: clears favorites). |
-| cm | | Toggles channel messaging mode between public channel broadcasts and private messages (PM). |
-| ajc | [id] [pass] | Force-joins a channel using channel ID and optional password. |
-| bc | [+/-cmd] | Blocks or unblocks a specific command for non-admin users. |
-| l | | Locks or unlocks the bot (when locked, only admins can issue commands). |
-| ua | [+/-user] | Grants or revokes administrator privileges for a TeamTalk user. |
-| ub | [+/-user] | Bans or unbans a user from interacting with the bot. |
-| eh | | Toggles custom event handling routines. |
-| sc | | Saves current runtime settings to config.json. |
-| va | | Toggles voice transmission on/off. |
-| rs | | Restarts the bot process. |
-| q | | Shuts down the bot. |
-| gcid | | Outputs the current channel ID. |
-| da | [query/link] | Downloads the current track (or specified query/link) as audio and saves it locally to the host machine's downloads folder without uploading to TeamTalk. |
-| dv | [query/link] | Downloads the current track (or specified query/link) as video (.mp4) and saves it locally to the host machine's downloads folder without uploading to TeamTalk. |
-| uf | <file_path> | Uploads a specified local file to the current TeamTalk channel (strict validation: rejects folders and missing paths). |
-| df | [file_name] | Deletes a specific file by name/ID, or deletes all uploaded files currently present in the TeamTalk channel if no argument is given. |
+| /adh | [command] | Shows the administrator commands list or help for a specific admin command. |
+| /cg | [n/m/f] | Changes the bot's account gender (n: None, m: Male, f: Female). |
+| /cl | [code] | Changes bot language (e.g., /cl vi, /cl en, /cl pt_BR). |
+| /cn | [name] | Updates the bot's nickname on the server. |
+| /cs | [status] | Updates the bot's status text message. |
+| /cc | [r/f] | Clears cache data (/cc r: clears recents history, /cc f: clears favorites). |
+| /cm | | Toggles channel messaging mode between public channel broadcasts and private messages (PM). |
+| /ajc | [id] [pass] | Force-joins a channel using channel ID and optional password. |
+| /bc | [+/-cmd] | Blocks or unblocks a specific command for non-admin users. |
+| /l | | Locks or unlocks the bot (when locked, only admins can issue commands). |
+| /ua | [+/-user] | Grants or revokes administrator privileges for a TeamTalk user. |
+| /ub | [+/-user] | Bans or unbans a user from interacting with the bot. |
+| /eh | | Toggles custom event handling routines. |
+| /sc | | Saves current runtime settings to config.json. |
+| /va | | Toggles voice transmission on/off. |
+| /rs | | Restarts the bot process. |
+| /q | | Shuts down the bot. |
+| /gcid | | Outputs the current channel ID. |
+| /da | [query/link] | Downloads the current track (or specified query/link) as audio and saves it locally to the host machine's downloads folder without uploading to TeamTalk. |
+| /dv | [query/link] | Downloads the current track (or specified query/link) as video (.mp4) and saves it locally to the host machine's downloads folder without uploading to TeamTalk. |
+| /uf | <file_path> | Uploads a specified local file to the current TeamTalk channel (strict validation: rejects folders and missing paths). |
+| /df | [file_name] | Deletes a specific file by name/ID, or deletes all uploaded files currently present in the TeamTalk channel if no argument is given. |
 
 ---
 

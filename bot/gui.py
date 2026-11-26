@@ -602,22 +602,7 @@ class ServerManager:
                     logging.error(f"Fallback save to {target} failed: {ex}")
 
     def get_require_command_prefix(self) -> bool:
-        """Reads require_command_prefix state from config.json. Defaults to True."""
-        paths_to_check = [self.config_path]
-        user_config = os.path.join(app_vars.data_dir, "config.json")
-        if user_config not in paths_to_check:
-            paths_to_check.append(user_config)
-
-        for p in paths_to_check:
-            if p and os.path.exists(p):
-                try:
-                    with open(p, "r", encoding="utf-8") as f:
-                        data = json.load(f)
-                    val = data.get("general", {}).get("require_command_prefix")
-                    if val is not None:
-                        return bool(val)
-                except Exception as e:
-                    logging.error(f"Error reading require_command_prefix from {p}: {e}")
+        """Always True: commands require '/' prefix."""
         return True
 
     def set_require_command_prefix(self, enabled: bool) -> None:
@@ -1825,15 +1810,6 @@ class SettingsDialog(wx.Dialog):
         self.chk_session_chat.Bind(wx.EVT_CHECKBOX, self.on_session_chat_toggled)
         self.tab_general_sizer.Add(self.chk_session_chat, 0, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.BOTTOM, 12)
 
-        # Require '/' prefix for commands
-        self.chk_require_prefix = wx.CheckBox(
-            self.tab_general,
-            label=translate("Require '/' prefix for commands (e.g. /p, /s)"),
-        )
-        self.chk_require_prefix.SetValue(self.main_frame.current_require_command_prefix)
-        self.chk_require_prefix.Bind(wx.EVT_CHECKBOX, self.on_require_prefix_toggled)
-        self.tab_general_sizer.Add(self.chk_require_prefix, 0, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.BOTTOM, 12)
-
         self.tab_general.SetSizer(self.tab_general_sizer)
         self.notebook.AddPage(self.tab_general, translate("General & Audio"))
 
@@ -1917,10 +1893,6 @@ class SettingsDialog(wx.Dialog):
     def on_session_chat_toggled(self, event=None):
         val = self.chk_session_chat.IsChecked()
         self.main_frame.set_session_chat_enabled(val)
-
-    def on_require_prefix_toggled(self, event=None):
-        val = self.chk_require_prefix.IsChecked()
-        self.main_frame.set_require_command_prefix(val)
 
     def on_view_logs(self, event=None):
         self.btn_view_logs.Disable()
@@ -2015,15 +1987,6 @@ class SettingsDialog(wx.Dialog):
             self.chk_session_chat.SetValue(self.main_frame.current_session_chat_enabled)
             self.chk_session_chat.SetToolTip(
                 translate("Enable the interactive session chat interface when connecting to a server (Experimental).")
-            )
-
-        if hasattr(self, 'chk_require_prefix'):
-            self.chk_require_prefix.SetLabel(
-                translate("Require '/' prefix for commands (e.g. /p, /s)")
-            )
-            self.chk_require_prefix.SetValue(self.main_frame.current_require_command_prefix)
-            self.chk_require_prefix.SetToolTip(
-                translate("When enabled, commands must begin with '/' (e.g. /p, /s). When disabled, commands must NOT have '/' and only the command letters are allowed.")
             )
 
         if hasattr(self, 'btn_view_logs'):

@@ -15,7 +15,8 @@
         "channel_translation_to": "en",
         "download_audio_format": "default",
         "sampling_rate": "default",
-        "mp3_bitrate": "320k"
+        "mp3_bitrate": "320k",
+        "require_command_prefix": true
     },
     "sound_devices": {
         "output_device": 0,

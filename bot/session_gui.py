@@ -389,8 +389,10 @@ class ServerSessionDialog(wx.Dialog):
         """Appends a public channel message to the history list box."""
         if not timestamp:
             timestamp = time.strftime("%H:%M:%S")
-        entry = f"{sender}: {text} [{timestamp}]"
-        self.list_history.Append(entry)
+        lines = [l for l in str(text).splitlines() if l.strip()] if "\n" in str(text) else [str(text)]
+        for line in lines:
+            entry = f"{sender}: {line} [{timestamp}]"
+            self.list_history.Append(entry)
 
         # Auto-scroll to the newest item if the user isn't actively navigating the history list
         focused = self.FindFocus()
@@ -705,28 +707,19 @@ class ServerSessionDialog(wx.Dialog):
             # Format: <Nickname>: <Content> [Time]
             time_str = time.strftime("%H:%M:%S")
 
-            # Check if this message is a command to send private message to bot operator
-            text_stripped = msg_text.strip()
-            require_prefix = getattr(self.bot.config.general, "require_command_prefix", True) if (self.bot and hasattr(self.bot, "config")) else True
-            if require_prefix:
-                is_pm_cmd = text_stripped.lower().startswith("/pm ")
-                pm_prefix_len = 4
-            else:
-                if text_stripped.lower().startswith("pm "):
-                    is_pm_cmd = True
-                    pm_prefix_len = 3
-                else:
-                    is_pm_cmd = False
-                    pm_prefix_len = 0
-            session_enabled = getattr(self.bot.config.general, "session_chat_enabled", False) if (self.bot and hasattr(self.bot, "config")) else True
-
-            if session_enabled and is_pm_cmd and my_uid > 0 and msg.user.id != my_uid:
-                pm_content = text_stripped[pm_prefix_len:].strip()
-                if pm_content:
-                    self.receive_user_pm_command(msg.user.id, u_name, pm_content)
-
             # Route to private chat dialog if direct TeamTalk private message
-            elif msg.type == MessageType.User:
+            if msg.type == MessageType.User:
+                text_stripped = msg_text.strip()
+                # Ignore commands (starting with '/') in private chat window
+                if text_stripped.startswith("/"):
+                    return
+
+                # Ignore pending download/ads responses in private chat window
+                if self.bot and hasattr(self.bot, "command_processor"):
+                    cp = self.bot.command_processor
+                    if msg.user.id in getattr(cp, "pending_playlist_download", {}) or msg.user.id in getattr(cp, "pending_ads_option", {}):
+                        return
+
                 sender_uid = msg.user.id
                 target_uid = getattr(msg, "nToUserID", None) or getattr(msg, "to_user_id", None)
                 partner_uid = sender_uid if (my_uid > 0 and sender_uid != my_uid) else target_uid
@@ -753,6 +746,7 @@ class ServerSessionDialog(wx.Dialog):
                     # Message sent by us via another channel or bot reflection
                     if partner_uid == self.private_chat_window.user_id:
                         self.private_chat_window.add_message(u_name, msg_text, time_str)
+                return
 
             # Skip echoing public messages sent by ourselves if already added
             if my_uid > 0 and msg.user.id == my_uid:
@@ -1196,7 +1190,7 @@ class ServerSessionDialog(wx.Dialog):
             event.Skip()
 
     def on_send_message(self, event=None):
-        """Sends the public message to the current channel and logs it in the history."""
+        """Sends the public message to the current channel or executes a command."""
         msg = self.txt_message.GetValue().strip()
         if not msg:
             return
@@ -1215,31 +1209,57 @@ class ServerSessionDialog(wx.Dialog):
             )
             return
 
-        try:
-            # Type 2 = Channel / Public message
-            self.bot.ttclient.send_message(msg, type=2)
-            my_nick = _safe_str(self.bot.ttclient.nickname) or "Bot"
-            now_str = time.strftime("%H:%M:%S")
+        cp = getattr(self.bot, "command_processor", None)
+        is_pending = False
+        if cp:
+            if -1 in getattr(cp, "pending_playlist_download", {}) or -1 in getattr(cp, "pending_ads_option", {}):
+                is_pending = True
+
+        my_nick = _safe_str(self.bot.ttclient.nickname) or "Bot"
+        now_str = time.strftime("%H:%M:%S")
+
+        if msg.startswith("/") or is_pending:
+            # Display command in history
             self.add_public_message(my_nick, msg, now_str)
             sound_events.play_sound(sound_events.SOUND_CHANNEL_MSG_SENT, enabled=self.is_sound_events_enabled())
-            accessibility.announce(_t("Channel message sent: {message}").format(message=msg))
+            accessibility.announce(_t("Command sent: {command}").format(command=msg))
 
-            self.txt_message.Clear()
-            if self.btn_send.IsShown():
-                self.btn_send.Show(False)
-                if hasattr(self, "msg_box"):
-                    self.msg_box.Layout()
-                if hasattr(self, "panel"):
-                    self.panel.Layout()
-            self.txt_message.SetFocus()
-        except Exception as e:
-            logging.error(f"Error sending channel message: {e}")
-            wx.MessageBox(
-                f"{translate('Failed to send message:')}\n{e}",
-                translate("Error"),
-                wx.OK | wx.ICON_ERROR,
-                self,
-            )
+            def _on_result(result_text: str):
+                def _ui():
+                    if self._closing:
+                        return
+                    res_time = time.strftime("%H:%M:%S")
+                    self.add_public_message(my_nick, result_text, res_time)
+                    sound_events.play_sound(sound_events.SOUND_CHANNEL_MSG, enabled=self.is_sound_events_enabled())
+                    accessibility.announce(result_text)
+                wx.CallAfter(_ui)
+
+            if cp and hasattr(cp, "execute_operator_command"):
+                cp.execute_operator_command(msg, callback=_on_result)
+        else:
+            try:
+                # Normal public channel message
+                self.bot.ttclient.send_message(msg, type=2)
+                self.add_public_message(my_nick, msg, now_str)
+                sound_events.play_sound(sound_events.SOUND_CHANNEL_MSG_SENT, enabled=self.is_sound_events_enabled())
+                accessibility.announce(_t("Channel message sent: {message}").format(message=msg))
+            except Exception as e:
+                logging.error(f"Error sending channel message: {e}")
+                wx.MessageBox(
+                    f"{translate('Failed to send message:')}\n{e}",
+                    translate("Error"),
+                    wx.OK | wx.ICON_ERROR,
+                    self,
+                )
+
+        self.txt_message.Clear()
+        if self.btn_send.IsShown():
+            self.btn_send.Show(False)
+            if hasattr(self, "msg_box"):
+                self.msg_box.Layout()
+            if hasattr(self, "panel"):
+                self.panel.Layout()
+        self.txt_message.SetFocus()
 
     def on_mic_context_menu(self, event=None):
         """Displays a context menu allowing the user to select their microphone."""
@@ -1921,16 +1941,42 @@ class PrivateChatDialog(wx.Frame):
             )
             return
 
+        my_nick = _safe_str(ttclient.nickname) or "Bot"
+        now_str = time.strftime("%H:%M:%S")
+
+        sound_enabled = True
+        if hasattr(self.session_dialog, "is_sound_events_enabled"):
+            sound_enabled = self.session_dialog.is_sound_events_enabled()
+
+        if msg.startswith("/"):
+            self.add_message(my_nick, msg, now_str)
+            sound_events.play_sound(sound_events.SOUND_USER_MSG_SENT, enabled=sound_enabled)
+            accessibility.announce(_t("Command sent: {command}").format(command=msg))
+
+            def _on_result(result_text: str):
+                def _ui():
+                    res_time = time.strftime("%H:%M:%S")
+                    self.add_message(my_nick, result_text, res_time)
+                    sound_events.play_sound(sound_events.SOUND_USER_MSG, enabled=sound_enabled)
+                    accessibility.announce(result_text)
+                wx.CallAfter(_ui)
+
+            cp = getattr(self.bot, "command_processor", None)
+            if cp and hasattr(cp, "execute_operator_command"):
+                cp.execute_operator_command(msg, callback=_on_result)
+
+            self.txt_message.Clear()
+            if self.btn_send.IsShown():
+                self.btn_send.Show(False)
+                self.msg_row.Layout()
+                self.panel.Layout()
+            self.focus_input()
+            return
+
         try:
             # Type 1 = Private User message
             ttclient.send_message(msg, user=self.user_id, type=1)
-            my_nick = _safe_str(ttclient.nickname) or "Bot"
-            now_str = time.strftime("%H:%M:%S")
             self.add_message(my_nick, msg, now_str)
-
-            sound_enabled = True
-            if hasattr(self.session_dialog, "is_sound_events_enabled"):
-                sound_enabled = self.session_dialog.is_sound_events_enabled()
             sound_events.play_sound(sound_events.SOUND_USER_MSG_SENT, enabled=sound_enabled)
             accessibility.announce(_t("Private message sent: {message}").format(message=msg))
 

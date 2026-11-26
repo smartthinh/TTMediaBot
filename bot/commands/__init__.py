@@ -7,7 +7,7 @@ from threading import Thread
 from typing import Any, Dict, List, TYPE_CHECKING, Tuple
 
 from bot import app_vars, errors
-from bot.TeamTalk.structs import Message, User, UserType
+from bot.TeamTalk.structs import Message, User, UserType, UserStatusMode, UserState
 from bot.commands import admin_commands, user_commands
 from bot.commands.task_processor import TaskProcessor
 
@@ -92,7 +92,6 @@ class CommandProcessor:
             "rpf": user_commands.RadioPlayFavoriteCommand,
             "tr": user_commands.ChannelTranslateCommand,
             "tm": user_commands.TimerCommand,
-            "pm": user_commands.PrivateMessageCommand,
         }
         self.admin_commands_dict = {
             "adh": admin_commands.AdminHelpCommand,
@@ -127,7 +126,77 @@ class CommandProcessor:
         command_thread = Thread(target=self._run, args=(message,))
         command_thread.start()
 
+    def execute_operator_command(
+        self, text: str, callback: Optional[Any] = None
+    ) -> None:
+        """Executes a command issued by the local bot operator (GUI) in a background thread."""
+        def _exec():
+            channel = getattr(self.ttclient, "channel", None)
+            operator_user = User(
+                id=-1,
+                nickname="Operator",
+                username="admin",
+                channel=channel,
+                type=UserType.Admin,
+                is_admin=True,
+                status="",
+                gender=UserStatusMode.N,
+                state=UserState.Null,
+                client_name="OperatorGUI",
+                version=0,
+                user_account=None,
+                is_banned=False,
+            )
+            result_text = ""
+            command_name = ""
+            try:
+                if operator_user.id in self.pending_playlist_download:
+                    command_name = "dlp"
+                    arg = text
+                    del self.pending_playlist_download[operator_user.id]
+                elif operator_user.id in self.pending_ads_option:
+                    command_name = "ads"
+                    arg = text
+                    del self.pending_ads_option[operator_user.id]
+                else:
+                    command_name, arg = self.parse_command(text)
+
+                logging.info(f"Operator executing command '{command_name}' with args '{arg}'")
+                if self.check_access(operator_user, command_name):
+                    command_class = self.get_command(command_name, operator_user)
+                    command = command_class(self)
+                    self.current_command_id = id(command)
+                    result = command(arg, operator_user)
+                    if result:
+                        result_text = str(result)
+            except errors.InvalidArgumentError:
+                result_text = self.help(command_name, operator_user)
+            except errors.AccessDeniedError as e:
+                result_text = str(e)
+            except (errors.ParseCommandError, errors.UnknownCommandError):
+                result_text = self.translator.translate('Unknown command. Send "/h" for help.')
+            except Exception as e:
+                logging.error(f"Error executing operator command '{text}': {e}", exc_info=True)
+                result_text = self.translator.translate("Error: {}").format(str(e))
+
+            if callback and result_text:
+                try:
+                    callback(result_text)
+                except Exception as ex:
+                    logging.error(f"Error in operator command callback: {ex}")
+
+        Thread(target=_exec, daemon=True).start()
+
     def _run(self, message: Message) -> None:
+        text = (message.text or "").strip()
+        is_pending = (
+            message.user.id in self.pending_playlist_download
+            or message.user.id in self.pending_ads_option
+        )
+        if not is_pending and not text.startswith("/"):
+            # Commands must begin with '/'. Normal messages are not treated as commands.
+            return
+
         try:
             if message.user.id in self.pending_playlist_download:
                 command_name = "dlp"
@@ -170,17 +239,10 @@ class CommandProcessor:
         except errors.AccessDeniedError as e:
             self.ttclient.send_message(str(e), message.user)
         except (errors.ParseCommandError, errors.UnknownCommandError):
-            require_prefix = getattr(self.config.general, "require_command_prefix", True)
-            if require_prefix:
-                self.ttclient.send_message(
-                    self.translator.translate('Unknown command. Send "/h" for help.'),
-                    message.user,
-                )
-            else:
-                self.ttclient.send_message(
-                    self.translator.translate('Unknown command. Send "h" for help.'),
-                    message.user,
-                )
+            self.ttclient.send_message(
+                self.translator.translate('Unknown command. Send "/h" for help.'),
+                message.user,
+            )
         except Exception as e:
             logging.error("", exc_info=True)
             self.ttclient.send_message(
@@ -231,15 +293,10 @@ class CommandProcessor:
 
     def help(self, arg: str, user: User) -> str:
         arg = arg.strip().lower()
-        require_prefix = getattr(self.config.general, "require_command_prefix", True)
-        if require_prefix:
-            if arg.startswith("/"):
-                arg = arg[1:]
-        else:
-            if arg.startswith("/"):
-                return self.translator.translate("Unknown command")
+        if arg.startswith("/"):
+            arg = arg[1:]
         is_admin = user.is_admin or user.type == UserType.Admin
-        prefix = "/" if getattr(self.config.general, "require_command_prefix", True) else ""
+        prefix = "/"
         if arg:
             if arg in self.commands_dict:
                 return "{}{} {}".format(prefix, arg, self.commands_dict[arg](self).help)
@@ -259,14 +316,9 @@ class CommandProcessor:
 
     def admin_help(self, arg: str, user: User) -> str:
         arg = arg.strip().lower()
-        require_prefix = getattr(self.config.general, "require_command_prefix", True)
-        if require_prefix:
-            if arg.startswith("/"):
-                arg = arg[1:]
-        else:
-            if arg.startswith("/"):
-                return self.translator.translate("Unknown command")
-        prefix = "/" if getattr(self.config.general, "require_command_prefix", True) else ""
+        if arg.startswith("/"):
+            arg = arg[1:]
+        prefix = "/"
         if arg:
             if arg in self.admin_commands_dict:
                 return "{}{} {}".format(prefix, arg, self.admin_commands_dict[arg](self).help)
@@ -284,14 +336,9 @@ class CommandProcessor:
 
     def parse_command(self, text: str) -> Tuple[str, str]:
         text = text.strip()
-        require_prefix = getattr(self.config.general, "require_command_prefix", True)
-        if require_prefix:
-            if not text.startswith("/"):
-                raise errors.ParseCommandError()
-            text = text[1:].lstrip()
-        else:
-            if text.startswith("/"):
-                raise errors.ParseCommandError()
+        if not text.startswith("/"):
+            raise errors.ParseCommandError()
+        text = text[1:].lstrip()
 
         try:
             command = re.findall(re_command, text.split(" ")[0].lower())[0]

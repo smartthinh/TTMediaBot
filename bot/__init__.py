@@ -149,11 +149,8 @@ class Bot:
         )
         for command in self.config.general.start_commands:
             cmd_text = command.strip()
-            require_prefix = getattr(self.config.general, "require_command_prefix", True)
-            if require_prefix and not cmd_text.startswith("/"):
+            if not cmd_text.startswith("/"):
                 cmd_text = "/" + cmd_text
-            elif not require_prefix and cmd_text.startswith("/"):
-                cmd_text = cmd_text[1:].lstrip()
             message = Message(text=cmd_text, user=startup_context_user, channel=self.ttclient.channel, type=MessageType.User)
             self.command_processor(message)
         

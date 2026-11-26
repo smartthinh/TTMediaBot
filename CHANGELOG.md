@@ -4,7 +4,7 @@ All notable updates to this fork are documented here, in reverse chronological o
 
 ---
 
-## 🚀 [Unreleased] — TeamTalk 5 Tree View, Sound Events, Screen Reader Announcements, Command Prefix Control & GPLv3
+## 🚀 [Unreleased] — TeamTalk 5 Tree View, Sound Events, Screen Reader Announcements, Mandatory '/' Commands, Direct Bot Chat & GPLv3
 
 ### ⚖️ License
 - Changed the project license from MIT to GNU GPLv3.
@@ -36,22 +36,18 @@ All notable updates to this fork are documented here, in reverse chronological o
 - Added master and microphone volume sliders.
 - Audio settings are saved per server.
 
-### 💬 Session & Private Chat
+### 💬 Session & Direct Private Chat
+- Direct Chat with Bot: You can now press Enter directly on the bot in TeamTalk to send normal messages to the bot operator, just like chatting with a regular user.
+- Removed the `/pm` command in favor of direct, natural messaging.
 - Added an experimental setting to enable the interactive session chat window (off by default).
 - The session window shows live audio, users, events and messages.
 - Private chats open in their own window; Escape closes them.
 - Private chat history is kept until you disconnect.
 - Timestamps now appear at the end of each message.
 
-### 📬 `pm` Command
-- Added `pm <message>` so channel members can message the bot operator.
-- The operator's private chat opens automatically and the sender gets a confirmation.
-
-### ⌨️ Command Prefix Setting
-- Added a setting to require a `/` prefix for commands (on by default).
-- When off, commands must be typed without `/`.
-- Help, hints and server status adapt to the setting.
-- Changes apply immediately without a restart.
+### ⌨️ Mandatory '/' Command Prefix
+- All bot commands now always require a `/` prefix (e.g. `/p`, `/s`, `/v`, `/h`). This clearly separates bot commands from normal conversation.
+- Removed the prefix checkbox from Settings to make setup simpler and consistent for everyone.
 
 ### 🧹 Main Window & Settings
 - Moved audio, language and other options into a new Settings window (`Alt + T`).
