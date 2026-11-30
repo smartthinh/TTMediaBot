@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TTMediaBot VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-08 00:55+0000\n"
-"PO-Revision-Date: 2026-11-08 08:01+0700\n"
+"POT-Creation-Date: 2026-11-27 06:57+0700\n"
+"PO-Revision-Date: 2026-11-27 06:59+0700\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: vi\n"
@@ -19,11 +19,11 @@ msgstr ""
 "Generated-By: Babel 2.18.0\n"
 "X-Generator: Poedit 3.10\n"
 
-#: /home/claude/work/bot/__init__.py:165
+#: D:/TTMediaBot/bot/__init__.py:162
 msgid "Update completed successfully! I am back online."
 msgstr "Cập nhật thành công! Bot đã hoạt động trở lại."
 
-#: /home/claude/work/bot/__init__.py:205
+#: D:/TTMediaBot/bot/__init__.py:202
 msgid ""
 "The bot is starting an update process and will restart shortly. It may go "
 "offline at any moment."
@@ -31,7 +31,7 @@ msgstr ""
 "Bot đang bắt đầu cập nhật và sẽ khởi động lại trong giây lát. Bot có thể ngắt "
 "kết nối bất cứ lúc nào."
 
-#: /home/claude/work/bot/__init__.py:243
+#: D:/TTMediaBot/bot/__init__.py:240
 msgid "The bot is restarting now to apply the update. See you in a moment!"
 msgstr ""
 "Bot đang khởi động lại để áp dụng bản cập nhật. Hẹn gặp lại bạn trong giây lát!"
@@ -43,7 +43,7 @@ msgstr ""
 # | Windows with high stability and ultra-fast " "response.\n" "Repository:
 # | https://github.com/smartthinh/TTMediaBot\n" "\fOriginal Authors: Amir
 # | Gumerov, Vladislav Kopylov, Beqa Gozalishvili, " "Kirill Belousov.\n"
-#: /home/claude/work/bot/app_vars.py:12
+#: D:/TTMediaBot/bot/app_vars.py:12
 msgid ""
 "Hello, I'm Smart Thinh.\n"
 "This is a TTMediaBot edition for TeamTalk 5, based on João Almeida's fork.\n"
@@ -61,11 +61,11 @@ msgstr ""
 "\fTác giả gốc: Amir Gumerov, Vladislav Kopylov, Beqa Gozalishvili, Kirill "
 "Belousov.\n"
 
-#: /home/claude/work/bot/auto_updater.py:74
+#: D:/TTMediaBot/bot/auto_updater.py:74
 msgid "Update Available"
 msgstr "Đã có bản cập nhật"
 
-#: /home/claude/work/bot/auto_updater.py:81
+#: D:/TTMediaBot/bot/auto_updater.py:81
 #, python-brace-format
 msgid ""
 "A new version of TTMediaBot (v{version}) is available.\n"
@@ -74,35 +74,35 @@ msgstr ""
 "Phiên bản mới của TTMediaBot (v{version}) đã có sẵn.\n"
 "Bạn có muốn cập nhật ngay bây giờ không?"
 
-#: /home/claude/work/bot/auto_updater.py:90
+#: D:/TTMediaBot/bot/auto_updater.py:90
 msgid "Release notes are not available."
 msgstr "Không có ghi chú phát hành."
 
-#: /home/claude/work/bot/auto_updater.py:98
+#: D:/TTMediaBot/bot/auto_updater.py:98
 msgid "Update"
 msgstr "Cập nhật"
 
-#: /home/claude/work/bot/auto_updater.py:99
+#: D:/TTMediaBot/bot/auto_updater.py:99
 msgid "Cancel"
 msgstr "Hủy"
 
-#: /home/claude/work/bot/auto_updater.py:130
+#: D:/TTMediaBot/bot/auto_updater.py:130
 msgid "Downloading update... Please wait."
 msgstr "Đang tải bản cập nhật... Vui lòng chờ."
 
-#: /home/claude/work/bot/auto_updater.py:168
+#: D:/TTMediaBot/bot/auto_updater.py:168
 msgid "Installing update... Please wait."
 msgstr "Đang cài đặt bản cập nhật... Vui lòng chờ."
 
-#: /home/claude/work/bot/auto_updater.py:175
+#: D:/TTMediaBot/bot/auto_updater.py:175
 msgid "Failed to download update:"
 msgstr "Không thể tải bản cập nhật:"
 
-#: /home/claude/work/bot/auto_updater.py:175
+#: D:/TTMediaBot/bot/auto_updater.py:175
 msgid "Update Error"
 msgstr "Lỗi cập nhật"
 
-#: /home/claude/work/bot/auto_updater.py:263
+#: D:/TTMediaBot/bot/auto_updater.py:263
 #, python-brace-format
 msgid ""
 "Could not check for updates. Please check your internet connection.\n"
@@ -111,426 +111,425 @@ msgstr ""
 "Không thể kiểm tra cập nhật. Vui lòng kiểm tra kết nối internet của bạn.\n"
 "{error}"
 
-#: /home/claude/work/bot/auto_updater.py:264
-#: /home/claude/work/bot/auto_updater.py:271
+#: D:/TTMediaBot/bot/auto_updater.py:264 D:/TTMediaBot/bot/auto_updater.py:271
 msgid "Update Check"
 msgstr "Kiểm tra cập nhật"
 
-#: /home/claude/work/bot/auto_updater.py:270
+#: D:/TTMediaBot/bot/auto_updater.py:270
 #, python-brace-format
 msgid "You are using the latest version of TTMediaBot (v{version})."
 msgstr "Bạn đang sử dụng phiên bản mới nhất của TTMediaBot (v{version})."
 
-#: /home/claude/work/bot/gui.py:130
+#: D:/TTMediaBot/bot/gui.py:130
 msgid "Default (No conversion)"
 msgstr "Mặc định (không chuyển đổi)"
 
-#: /home/claude/work/bot/gui.py:147
+#: D:/TTMediaBot/bot/gui.py:147
 msgid "Default (48000 Hz - Recommended for TeamTalk)"
 msgstr "Mặc định (48000 Hz - Được khuyến nghị cho TeamTalk)"
 
-#: /home/claude/work/bot/gui.py:148
+#: D:/TTMediaBot/bot/gui.py:148
 msgid "48000 Hz (TeamTalk / DVD Quality)"
 msgstr "48000 Hz (chất lượng TeamTalk / DVD)"
 
-#: /home/claude/work/bot/gui.py:149
+#: D:/TTMediaBot/bot/gui.py:149
 msgid "44100 Hz (CD Audio Quality)"
 msgstr "44100 Hz (chất lượng CD Audio)"
 
-#: /home/claude/work/bot/gui.py:150
+#: D:/TTMediaBot/bot/gui.py:150
 msgid "96000 Hz (Hi-Res Studio Quality)"
 msgstr "96000 Hz (chất lượng Hi-Res Studio)"
 
-#: /home/claude/work/bot/gui.py:151
+#: D:/TTMediaBot/bot/gui.py:151
 msgid "32000 Hz (FM Radio Quality)"
 msgstr "32000 Hz (chất lượng FM Radio)"
 
-#: /home/claude/work/bot/gui.py:152
+#: D:/TTMediaBot/bot/gui.py:152
 msgid "24000 Hz (Medium Quality)"
 msgstr "24000 Hz (chất lượng trung bình)"
 
-#: /home/claude/work/bot/gui.py:153
+#: D:/TTMediaBot/bot/gui.py:153
 msgid "16000 Hz (Voice Quality)"
 msgstr "16000 Hz (chất lượng giọng nói)"
 
-#: /home/claude/work/bot/gui.py:163
+#: D:/TTMediaBot/bot/gui.py:163
 msgid "320 kbps (Best Quality - Recommended)"
 msgstr "320 kbps (chất lượng tốt nhất - được khuyến nghị)"
 
-#: /home/claude/work/bot/gui.py:164
+#: D:/TTMediaBot/bot/gui.py:164
 msgid "256 kbps (Very High Quality)"
 msgstr "256 kbps (chất lượng rất cao)"
 
-#: /home/claude/work/bot/gui.py:165
+#: D:/TTMediaBot/bot/gui.py:165
 msgid "192 kbps (High Quality - Standard)"
 msgstr "192 kbps (chất lượng cao - tiêu chuẩn)"
 
-#: /home/claude/work/bot/gui.py:166
+#: D:/TTMediaBot/bot/gui.py:166
 msgid "160 kbps (Good Quality)"
 msgstr "160 kbps (chất lượng tốt)"
 
-#: /home/claude/work/bot/gui.py:167
+#: D:/TTMediaBot/bot/gui.py:167
 msgid "128 kbps (Standard Quality - Small Size)"
 msgstr "128 kbps (chất lượng tiêu chuẩn - kích cỡ nhỏ)"
 
-#: /home/claude/work/bot/gui.py:168
+#: D:/TTMediaBot/bot/gui.py:168
 msgid "96 kbps (Medium Quality)"
 msgstr "96 kbps (chất lượng trung bình)"
 
-#: /home/claude/work/bot/gui.py:169
+#: D:/TTMediaBot/bot/gui.py:169
 msgid "64 kbps (Voice Quality / Radio)"
 msgstr "64 kbps (chất lượng giọng nói / Radio)"
 
-#: /home/claude/work/bot/gui.py:855
+#: D:/TTMediaBot/bot/gui.py:840
 msgid "Server Connection"
 msgstr "Kết nối máy chủ"
 
-#: /home/claude/work/bot/gui.py:859
+#: D:/TTMediaBot/bot/gui.py:844
 msgid "Server &Name (Required):"
 msgstr "Tên &máy chủ (Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:861
+#: D:/TTMediaBot/bot/gui.py:846
 msgid "Enter a display name for this server in the server list."
 msgstr "Nhập tên hiển thị cho máy chủ này trong danh sách máy chủ."
 
-#: /home/claude/work/bot/gui.py:866
+#: D:/TTMediaBot/bot/gui.py:851
 msgid "&Host / IP Address (Required):"
 msgstr "Địa chỉ Host / &IP (Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:868
+#: D:/TTMediaBot/bot/gui.py:853
 msgid "Enter the TeamTalk server hostname or IP address."
 msgstr "Nhập tên miền hoặc địa chỉ IP của máy chủ TeamTalk."
 
-#: /home/claude/work/bot/gui.py:876
+#: D:/TTMediaBot/bot/gui.py:861
 msgid "&TCP Port (Required):"
 msgstr "Cổng &TCP (Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:883
+#: D:/TTMediaBot/bot/gui.py:868
 msgid "&UDP Port (Required):"
 msgstr "Cổng &UDP (Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:892
+#: D:/TTMediaBot/bot/gui.py:877
 msgid "&Encrypted connection (SSL/TLS)"
 msgstr "Kết nối mã &hóa (SSL/TLS)"
 
-#: /home/claude/work/bot/gui.py:899
+#: D:/TTMediaBot/bot/gui.py:884
 msgid "Bot & Authentication"
 msgstr "Bot và Xác thực"
 
-#: /home/claude/work/bot/gui.py:903
+#: D:/TTMediaBot/bot/gui.py:888
 msgid "Bot &Nickname (Required):"
 msgstr "&Biệt danh bot (Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:910
+#: D:/TTMediaBot/bot/gui.py:895
 msgid "&Gender:"
 msgstr "&Giới tính:"
 
-#: /home/claude/work/bot/gui.py:911 /home/claude/work/bot/session_gui.py:841
+#: D:/TTMediaBot/bot/gui.py:896 D:/TTMediaBot/bot/session_gui.py:835
 msgid "None"
 msgstr "Không xác định"
 
-#: /home/claude/work/bot/gui.py:911 /home/claude/work/bot/session_gui.py:843
+#: D:/TTMediaBot/bot/gui.py:896 D:/TTMediaBot/bot/session_gui.py:837
 msgid "Male"
 msgstr "Nam"
 
-#: /home/claude/work/bot/gui.py:911 /home/claude/work/bot/session_gui.py:839
+#: D:/TTMediaBot/bot/gui.py:896 D:/TTMediaBot/bot/session_gui.py:833
 msgid "Female"
 msgstr "Nữ"
 
-#: /home/claude/work/bot/gui.py:921
+#: D:/TTMediaBot/bot/gui.py:906
 msgid "&Status Message (Optional):"
 msgstr "Tin nhắn &trạng thái (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:930
+#: D:/TTMediaBot/bot/gui.py:915
 msgid "&Username (Optional):"
 msgstr "Tên người &dùng (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:937
+#: D:/TTMediaBot/bot/gui.py:922
 msgid "&Password (Optional):"
 msgstr "Mật &khẩu (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:949
+#: D:/TTMediaBot/bot/gui.py:934
 msgid "Default &Channel (Optional, default /):"
 msgstr "Kênh &mặc định (Tùy chọn, mặc định /):"
 
-#: /home/claude/work/bot/gui.py:956
+#: D:/TTMediaBot/bot/gui.py:941
 msgid "Channel Pass&word (Optional):"
 msgstr "Mật khẩu kên&h (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:969
+#: D:/TTMediaBot/bot/gui.py:954
 msgid "Sound Devices"
 msgstr "Thiết bị âm thanh"
 
-#: /home/claude/work/bot/gui.py:975
+#: D:/TTMediaBot/bot/gui.py:960
 msgid "Output Sound &Device:"
 msgstr "Thiết bị âm thanh đầu &ra:"
 
-#: /home/claude/work/bot/gui.py:981
+#: D:/TTMediaBot/bot/gui.py:966
 msgid "Select from the list or type the output sound device index or name."
 msgstr "Chọn từ danh sách hoặc nhập tên/chỉ số thiết bị âm thanh đầu ra."
 
-#: /home/claude/work/bot/gui.py:991
+#: D:/TTMediaBot/bot/gui.py:976
 msgid "Input Sound De&vice:"
 msgstr "Thiết bị âm thanh đầu và&o:"
 
-#: /home/claude/work/bot/gui.py:997
+#: D:/TTMediaBot/bot/gui.py:982
 msgid "Select from the list or type the input sound device index or name."
 msgstr "Chọn từ danh sách hoặc nhập tên/chỉ số thiết bị âm thanh đầu vào."
 
 # | msgid "Stops playback"
-#: /home/claude/work/bot/gui.py:1009
+#: D:/TTMediaBot/bot/gui.py:994
 msgid "Audio & Playback"
 msgstr "Âm thanh và Phát nhạc"
 
-#: /home/claude/work/bot/gui.py:1016
+#: D:/TTMediaBot/bot/gui.py:1001
 msgid "Default &Volume (0-100, Required):"
 msgstr "Âm &lượng mặc định (0-100, Bắt buộc):"
 
-#: /home/claude/work/bot/gui.py:1020
+#: D:/TTMediaBot/bot/gui.py:1005
 msgid "Default playback volume percentage when bot starts playing."
 msgstr "Phần trăm âm lượng mặc định khi bot bắt đầu phát."
 
-#: /home/claude/work/bot/gui.py:1026
+#: D:/TTMediaBot/bot/gui.py:1011
 msgid "Max &Volume (0-100):"
 msgstr "Âm lượng tối đ&a (0-100):"
 
-#: /home/claude/work/bot/gui.py:1030
+#: D:/TTMediaBot/bot/gui.py:1015
 msgid "Maximum allowed volume percentage users can set via commands."
 msgstr "Phần trăm âm lượng tối đa người dùng có thể điều chỉnh qua lệnh."
 
-#: /home/claude/work/bot/gui.py:1038
+#: D:/TTMediaBot/bot/gui.py:1023
 msgid "Seek Step in &Seconds:"
 msgstr "Bước tua th&eo giây:"
 
-#: /home/claude/work/bot/gui.py:1040
+#: D:/TTMediaBot/bot/gui.py:1025
 msgid "Number of seconds to jump when seeking forward or backward."
 msgstr "Số giây nhảy tới hoặc lui khi tua."
 
-#: /home/claude/work/bot/gui.py:1045
+#: D:/TTMediaBot/bot/gui.py:1030
 msgid "Enable Volume &Fading (smooth track transitions)"
 msgstr "&Bật hiệu ứng chuyển âm lượng dần (mượt mà khi đổi bài)"
 
-#: /home/claude/work/bot/gui.py:1049
+#: D:/TTMediaBot/bot/gui.py:1034
 msgid "Enable &Silence Trim (remove silence at start/end)"
 msgstr "Bật tự động &cắt khoảng lặng (bỏ đoạn im lặng đầu/cuối)"
 
-#: /home/claude/work/bot/gui.py:1056
+#: D:/TTMediaBot/bot/gui.py:1041
 msgid "Bot Behavior & Services"
 msgstr "Hành vi bot và Dịch vụ"
 
-#: /home/claude/work/bot/gui.py:1061
+#: D:/TTMediaBot/bot/gui.py:1046
 msgid "Default Music &Service:"
 msgstr "&Dịch vụ âm nhạc mặc định:"
 
-#: /home/claude/work/bot/gui.py:1069
+#: D:/TTMediaBot/bot/gui.py:1054
 msgid "Send &Channel Messages (post notifications to channel)"
 msgstr "Gửi tin nhắn &vào kênh (thông báo vào kênh)"
 
-#: /home/claude/work/bot/gui.py:1073
+#: D:/TTMediaBot/bot/gui.py:1058
 msgid "Search &Results Mode (choose songs interactively 1-5)"
 msgstr "&Chế độ tìm kiếm (chọn bài tương tác từ 1-5)"
 
 # | msgid "Toggles live video subtitles on bot status"
-#: /home/claude/work/bot/gui.py:1077
+#: D:/TTMediaBot/bot/gui.py:1062
 msgid "Display Video &Subtitles in status"
 msgstr "Hiển thị &phụ đề video trên trạng thái"
 
-#: /home/claude/work/bot/gui.py:1082
+#: D:/TTMediaBot/bot/gui.py:1067
 msgid "Startup Commands (Optional, comma-separated):"
 msgstr "Lệnh khi khởi động (Tùy chọn, phân cách bằng dấu phẩy):"
 
-#: /home/claude/work/bot/gui.py:1089
+#: D:/TTMediaBot/bot/gui.py:1074
 msgid "Commands executed automatically upon joining the server, e.g. 'v 60'"
 msgstr "Các lệnh tự động thực thi khi vào máy chủ, ví dụ: 'v 60'"
 
-#: /home/claude/work/bot/gui.py:1094
+#: D:/TTMediaBot/bot/gui.py:1079
 msgid "YouTube Cookies File Path (Optional):"
 msgstr "Đường dẫn tệp Cookies YouTube (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:1096
+#: D:/TTMediaBot/bot/gui.py:1081
 msgid "Path to cookies.txt file for YouTube authentication if needed."
 msgstr "Đường dẫn đến tệp cookies.txt để xác thực YouTube nếu cần."
 
-#: /home/claude/work/bot/gui.py:1103
+#: D:/TTMediaBot/bot/gui.py:1088
 msgid "Advanced Settings"
 msgstr "Cài đặt nâng cao"
 
-#: /home/claude/work/bot/gui.py:1110
+#: D:/TTMediaBot/bot/gui.py:1095
 msgid "License &Name (Optional):"
 msgstr "Tên giấy &phép (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:1117
+#: D:/TTMediaBot/bot/gui.py:1102
 msgid "License &Key (Optional):"
 msgstr "&Khóa giấy phép (Tùy chọn):"
 
-#: /home/claude/work/bot/gui.py:1126
+#: D:/TTMediaBot/bot/gui.py:1111
 msgid "&Administrators (Optional, comma-separated usernames):"
 msgstr "&Quản trị viên (Tùy chọn, các tên người dùng cách nhau bằng dấu phẩy):"
 
-#: /home/claude/work/bot/gui.py:1137
+#: D:/TTMediaBot/bot/gui.py:1122
 msgid "Reconnection &Attempts (-1 for infinite):"
 msgstr "&Số lần thử kết nối lại (-1 là vô hạn):"
 
-#: /home/claude/work/bot/gui.py:1146
+#: D:/TTMediaBot/bot/gui.py:1131
 msgid "Reconnection &Timeout in seconds:"
 msgstr "Thời gian &chờ kết nối lại (giây):"
 
-#: /home/claude/work/bot/gui.py:1157
+#: D:/TTMediaBot/bot/gui.py:1142
 msgid "&Load Event Handlers"
 msgstr "Tải trình &xử lý sự kiện (Event Handlers)"
 
 # | msgid "Event handling is enabled"
-#: /home/claude/work/bot/gui.py:1161
+#: D:/TTMediaBot/bot/gui.py:1146
 msgid "Event Handlers &File Name:"
 msgstr "Tên tệp trình xử &lý sự kiện:"
 
-#: /home/claude/work/bot/gui.py:1175 /home/claude/work/bot/session_gui.py:111
-#: /home/claude/work/bot/session_gui.py:2143
+#: D:/TTMediaBot/bot/gui.py:1160 D:/TTMediaBot/bot/session_gui.py:111
+#: D:/TTMediaBot/bot/session_gui.py:2189
 msgid "&OK"
 msgstr "Đồ&ng ý"
 
-#: /home/claude/work/bot/gui.py:1176 /home/claude/work/bot/session_gui.py:112
-#: /home/claude/work/bot/session_gui.py:2148
+#: D:/TTMediaBot/bot/gui.py:1161 D:/TTMediaBot/bot/session_gui.py:112
+#: D:/TTMediaBot/bot/session_gui.py:2194
 msgid "&Cancel"
 msgstr "Hủ&y"
 
-#: /home/claude/work/bot/gui.py:1239
+#: D:/TTMediaBot/bot/gui.py:1224
 msgid "Please enter a server name."
 msgstr "Vui lòng nhập tên máy chủ."
 
-#: /home/claude/work/bot/gui.py:1239 /home/claude/work/bot/gui.py:1245
-#: /home/claude/work/bot/gui.py:1255 /home/claude/work/bot/gui.py:1265
-#: /home/claude/work/bot/gui.py:1271 /home/claude/work/bot/gui.py:1282
-#: /home/claude/work/bot/gui.py:1292 /home/claude/work/bot/gui.py:1297
-#: /home/claude/work/bot/gui.py:1307 /home/claude/work/bot/gui.py:1315
-#: /home/claude/work/bot/gui.py:1325
+#: D:/TTMediaBot/bot/gui.py:1224 D:/TTMediaBot/bot/gui.py:1230
+#: D:/TTMediaBot/bot/gui.py:1240 D:/TTMediaBot/bot/gui.py:1250
+#: D:/TTMediaBot/bot/gui.py:1256 D:/TTMediaBot/bot/gui.py:1267
+#: D:/TTMediaBot/bot/gui.py:1277 D:/TTMediaBot/bot/gui.py:1282
+#: D:/TTMediaBot/bot/gui.py:1292 D:/TTMediaBot/bot/gui.py:1300
+#: D:/TTMediaBot/bot/gui.py:1310
 msgid "Validation Error"
 msgstr "Lỗi dữ liệu"
 
-#: /home/claude/work/bot/gui.py:1245
+#: D:/TTMediaBot/bot/gui.py:1230
 msgid "Please enter a host or IP address."
 msgstr "Vui lòng nhập địa chỉ host hoặc IP."
 
-#: /home/claude/work/bot/gui.py:1255
+#: D:/TTMediaBot/bot/gui.py:1240
 msgid "TCP Port must be an integer between 1 and 65535."
 msgstr "Cổng TCP phải là một số nguyên từ 1 đến 65535."
 
-#: /home/claude/work/bot/gui.py:1265
+#: D:/TTMediaBot/bot/gui.py:1250
 msgid "UDP Port must be an integer between 1 and 65535."
 msgstr "Cổng UDP phải là một số nguyên từ 1 đến 65535."
 
-#: /home/claude/work/bot/gui.py:1271
+#: D:/TTMediaBot/bot/gui.py:1256
 msgid "Please enter a bot nickname."
 msgstr "Vui lòng nhập biệt danh bot."
 
-#: /home/claude/work/bot/gui.py:1282
+#: D:/TTMediaBot/bot/gui.py:1267
 msgid "Default volume must be an integer between 0 and 100."
 msgstr "Âm lượng mặc định phải là một số nguyên từ 0 đến 100."
 
-#: /home/claude/work/bot/gui.py:1292
+#: D:/TTMediaBot/bot/gui.py:1277
 msgid "Max volume must be an integer between 0 and 100."
 msgstr "Âm lượng tối đa phải là một số nguyên từ 0 đến 100."
 
-#: /home/claude/work/bot/gui.py:1297
+#: D:/TTMediaBot/bot/gui.py:1282
 msgid "Default volume cannot be greater than max volume."
 msgstr "Âm lượng mặc định không được lớn hơn âm lượng tối đa."
 
-#: /home/claude/work/bot/gui.py:1307
+#: D:/TTMediaBot/bot/gui.py:1292
 msgid "Seek step must be at least 1 second."
 msgstr "Bước tua phải ít nhất là 1 giây."
 
-#: /home/claude/work/bot/gui.py:1315
+#: D:/TTMediaBot/bot/gui.py:1300
 msgid "Reconnection attempts must be an integer (e.g. -1 for infinite)."
 msgstr "Số lần thử kết nối lại phải là số nguyên (ví dụ: -1 để thử vô hạn)."
 
-#: /home/claude/work/bot/gui.py:1325
+#: D:/TTMediaBot/bot/gui.py:1310
 msgid "Reconnection timeout must be a non-negative integer."
 msgstr "Thời gian chờ kết nối lại phải là số nguyên không âm."
 
-#: /home/claude/work/bot/gui.py:1499
+#: D:/TTMediaBot/bot/gui.py:1484
 msgid "TTMediaBot - Running in Background"
 msgstr "TTMediaBot - Đang chạy ngầm"
 
-#: /home/claude/work/bot/gui.py:1503
+#: D:/TTMediaBot/bot/gui.py:1488
 msgid "&Show Window"
 msgstr "Hiện &cửa sổ"
 
-#: /home/claude/work/bot/gui.py:1513 /home/claude/work/bot/gui.py:2554
+#: D:/TTMediaBot/bot/gui.py:1498 D:/TTMediaBot/bot/gui.py:2517
 msgid "&Disconnect All Servers"
 msgstr "&Ngắt kết nối tất cả máy chủ"
 
-#: /home/claude/work/bot/gui.py:1516 /home/claude/work/bot/gui.py:2557
+#: D:/TTMediaBot/bot/gui.py:1501 D:/TTMediaBot/bot/gui.py:2520
 msgid "&Connect All Servers"
 msgstr "&Kết nối tất cả máy chủ"
 
-#: /home/claude/work/bot/gui.py:1520 /home/claude/work/bot/gui.py:1847
-#: /home/claude/work/bot/gui.py:2030 /home/claude/work/bot/gui.py:2568
+#: D:/TTMediaBot/bot/gui.py:1505 D:/TTMediaBot/bot/gui.py:1823
+#: D:/TTMediaBot/bot/gui.py:1993 D:/TTMediaBot/bot/gui.py:2531
 msgid "&View Logs..."
 msgstr "&Xem nhật ký..."
 
-#: /home/claude/work/bot/gui.py:1524
+#: D:/TTMediaBot/bot/gui.py:1509
 msgid "E&xit TTMediaBot"
 msgstr "&Thoát TTMediaBot"
 
-#: /home/claude/work/bot/gui.py:1551
+#: D:/TTMediaBot/bot/gui.py:1536
 msgid "Application Logs"
 msgstr "Nhật ký ứng dụng"
 
-#: /home/claude/work/bot/gui.py:1561
+#: D:/TTMediaBot/bot/gui.py:1546
 msgid "&Log Content:"
 msgstr "&Nội dung nhật ký:"
 
-#: /home/claude/work/bot/gui.py:1572
+#: D:/TTMediaBot/bot/gui.py:1557
 msgid "Log Content"
 msgstr "Nội dung nhật ký"
 
-#: /home/claude/work/bot/gui.py:1573
+#: D:/TTMediaBot/bot/gui.py:1558
 msgid "Recent log recorded during application usage."
 msgstr "Nhật ký gần đây được ghi lại trong quá trình sử dụng ứng dụng."
 
-#: /home/claude/work/bot/gui.py:1580
+#: D:/TTMediaBot/bot/gui.py:1565
 msgid "&Save Log..."
 msgstr "&Lưu nhật ký..."
 
-#: /home/claude/work/bot/gui.py:1581
+#: D:/TTMediaBot/bot/gui.py:1566
 msgid "Save log content to a file."
 msgstr "Lưu nội dung nhật ký thành tệp."
 
-#: /home/claude/work/bot/gui.py:1585
+#: D:/TTMediaBot/bot/gui.py:1570
 msgid "&Refresh"
 msgstr "Làm &mới"
 
-#: /home/claude/work/bot/gui.py:1586
+#: D:/TTMediaBot/bot/gui.py:1571
 msgid "Reload latest log entries."
 msgstr "Tải lại các mục nhật ký mới nhất."
 
-#: /home/claude/work/bot/gui.py:1590
+#: D:/TTMediaBot/bot/gui.py:1575
 msgid "&Open Log File"
 msgstr "Mở &tệp nhật ký"
 
-#: /home/claude/work/bot/gui.py:1591
+#: D:/TTMediaBot/bot/gui.py:1576
 msgid "Open the full log file in your default text editor."
 msgstr "Mở toàn bộ tệp nhật ký bằng trình soạn thảo văn bản mặc định của bạn."
 
-#: /home/claude/work/bot/gui.py:1595
+#: D:/TTMediaBot/bot/gui.py:1580
 msgid "&Open Logs Folder"
 msgstr "Mở thư mục nhật &ký"
 
-#: /home/claude/work/bot/gui.py:1596
+#: D:/TTMediaBot/bot/gui.py:1581
 msgid "Open directory containing application logs."
 msgstr "Mở thư mục chứa nhật ký ứng dụng."
 
-#: /home/claude/work/bot/gui.py:1602 /home/claude/work/bot/gui.py:1871
-#: /home/claude/work/bot/gui.py:2042 /home/claude/work/bot/session_gui.py:318
-#: /home/claude/work/bot/session_gui.py:1860
+#: D:/TTMediaBot/bot/gui.py:1587 D:/TTMediaBot/bot/gui.py:1847
+#: D:/TTMediaBot/bot/gui.py:2005 D:/TTMediaBot/bot/session_gui.py:318
+#: D:/TTMediaBot/bot/session_gui.py:1880
 msgid "&Close"
 msgstr "Đón&g"
 
-#: /home/claude/work/bot/gui.py:1603
+#: D:/TTMediaBot/bot/gui.py:1588
 msgid "Close the log dialog."
 msgstr "Đóng hộp thoại nhật ký."
 
-#: /home/claude/work/bot/gui.py:1633
+#: D:/TTMediaBot/bot/gui.py:1618
 #, python-brace-format
 msgid ""
 "Failed to open log file:\n"
@@ -539,33 +538,31 @@ msgstr ""
 "Không thể mở tệp nhật ký:\n"
 "{error}"
 
-#: /home/claude/work/bot/gui.py:1634 /home/claude/work/bot/gui.py:1688
-#: /home/claude/work/bot/session_gui.py:1239
-#: /home/claude/work/bot/session_gui.py:1329
-#: /home/claude/work/bot/session_gui.py:1947
-#: /home/claude/work/bot/session_gui.py:2396
+#: D:/TTMediaBot/bot/gui.py:1619 D:/TTMediaBot/bot/gui.py:1673
+#: D:/TTMediaBot/bot/session_gui.py:1250 D:/TTMediaBot/bot/session_gui.py:1349
+#: D:/TTMediaBot/bot/session_gui.py:1993 D:/TTMediaBot/bot/session_gui.py:2442
 msgid "Error"
 msgstr "Lỗi"
 
-#: /home/claude/work/bot/gui.py:1640
+#: D:/TTMediaBot/bot/gui.py:1625
 msgid "No log file found on disk yet."
 msgstr "Chưa tìm thấy tệp nhật ký nào trên ổ đĩa."
 
-#: /home/claude/work/bot/gui.py:1641 /home/claude/work/bot/gui.py:2944
-#: /home/claude/work/bot/gui.py:2978 /home/claude/work/bot/gui.py:3015
-#: /home/claude/work/bot/session_gui.py:1378
+#: D:/TTMediaBot/bot/gui.py:1626 D:/TTMediaBot/bot/gui.py:2907
+#: D:/TTMediaBot/bot/gui.py:2941 D:/TTMediaBot/bot/gui.py:2978
+#: D:/TTMediaBot/bot/session_gui.py:1398
 msgid "Notice"
 msgstr "Thông báo"
 
-#: /home/claude/work/bot/gui.py:1659
+#: D:/TTMediaBot/bot/gui.py:1644
 msgid "Log Files (*.log)|*.log|Text Files (*.txt)|*.txt|All Files (*.*)|*.*"
 msgstr "Tệp nhật ký (*.log)|*.log|Tệp văn bản (*.txt)|*.txt|Tất cả tệp (*.*)|*.*"
 
-#: /home/claude/work/bot/gui.py:1662
+#: D:/TTMediaBot/bot/gui.py:1647
 msgid "Save Log File"
 msgstr "Lưu tệp nhật ký"
 
-#: /home/claude/work/bot/gui.py:1679
+#: D:/TTMediaBot/bot/gui.py:1664
 #, python-brace-format
 msgid ""
 "Log file successfully saved to:\n"
@@ -574,11 +571,11 @@ msgstr ""
 "Đã lưu tệp nhật ký thành công vào:\n"
 "{path}"
 
-#: /home/claude/work/bot/gui.py:1680
+#: D:/TTMediaBot/bot/gui.py:1665
 msgid "Save Log"
 msgstr "Lưu nhật ký"
 
-#: /home/claude/work/bot/gui.py:1687
+#: D:/TTMediaBot/bot/gui.py:1672
 #, python-brace-format
 msgid ""
 "Failed to save log file:\n"
@@ -587,64 +584,60 @@ msgstr ""
 "Không thể lưu tệp nhật ký:\n"
 "{error}"
 
-#: /home/claude/work/bot/gui.py:1714 /home/claude/work/bot/gui.py:1958
+#: D:/TTMediaBot/bot/gui.py:1699 D:/TTMediaBot/bot/gui.py:1930
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: /home/claude/work/bot/gui.py:1752 /home/claude/work/bot/gui.py:1963
+#: D:/TTMediaBot/bot/gui.py:1737 D:/TTMediaBot/bot/gui.py:1935
 msgid "&Language:"
 msgstr "&Ngôn ngữ:"
 
-#: /home/claude/work/bot/gui.py:1770 /home/claude/work/bot/gui.py:1973
+#: D:/TTMediaBot/bot/gui.py:1755 D:/TTMediaBot/bot/gui.py:1945
 msgid "&Audio Format:"
 msgstr "Định &dạng âm thanh:"
 
-#: /home/claude/work/bot/gui.py:1787 /home/claude/work/bot/gui.py:1985
+#: D:/TTMediaBot/bot/gui.py:1772 D:/TTMediaBot/bot/gui.py:1957
 msgid "&MP3 Bitrate:"
 msgstr "&Chất lượng mp3:"
 
-#: /home/claude/work/bot/gui.py:1804 /home/claude/work/bot/gui.py:1999
+#: D:/TTMediaBot/bot/gui.py:1789 D:/TTMediaBot/bot/gui.py:1971
 msgid "&Sampling Rate:"
 msgstr "Tốc độ &lấy mẫu:"
 
-#: /home/claude/work/bot/gui.py:1822 /home/claude/work/bot/gui.py:2013
+#: D:/TTMediaBot/bot/gui.py:1807 D:/TTMediaBot/bot/gui.py:1985
 msgid "Enable interactive session chat window (Experimental)"
 msgstr "Bật cửa sổ trò chuyện phiên tương tác (Thử nghiệm)"
 
-#: /home/claude/work/bot/gui.py:1831 /home/claude/work/bot/gui.py:2022
-msgid "Require '/' prefix for commands (e.g. /p, /s)"
-msgstr "Yêu cầu tiền tố '/' cho các lệnh (ví dụ: /p, /s)"
-
-#: /home/claude/work/bot/gui.py:1838 /home/claude/work/bot/gui.py:1960
+#: D:/TTMediaBot/bot/gui.py:1814 D:/TTMediaBot/bot/gui.py:1932
 msgid "General & Audio"
 msgstr "Chung và âm thanh"
 
-#: /home/claude/work/bot/gui.py:1848 /home/claude/work/bot/gui.py:2033
+#: D:/TTMediaBot/bot/gui.py:1824 D:/TTMediaBot/bot/gui.py:1996
 msgid "&Check for Updates"
 msgstr "&Kiểm tra cập nhật"
 
-#: /home/claude/work/bot/gui.py:1849 /home/claude/work/bot/gui.py:2036
+#: D:/TTMediaBot/bot/gui.py:1825 D:/TTMediaBot/bot/gui.py:1999
 msgid "&Visit Website"
 msgstr "Truy cập trang &web"
 
 # | msgid "Joining channel: {}"
-#: /home/claude/work/bot/gui.py:1850 /home/claude/work/bot/gui.py:2039
+#: D:/TTMediaBot/bot/gui.py:1826 D:/TTMediaBot/bot/gui.py:2002
 msgid "&Join Telegram Channel"
 msgstr "Tham gia kênh &Telegram"
 
-#: /home/claude/work/bot/gui.py:1864 /home/claude/work/bot/gui.py:1961
+#: D:/TTMediaBot/bot/gui.py:1840 D:/TTMediaBot/bot/gui.py:1933
 msgid "Information & Support"
 msgstr "Thông tin và hỗ trợ"
 
-#: /home/claude/work/bot/gui.py:1939
+#: D:/TTMediaBot/bot/gui.py:1911
 msgid "Checking for updates..."
 msgstr "Đang kiểm tra cập nhật..."
 
-#: /home/claude/work/bot/gui.py:1970
+#: D:/TTMediaBot/bot/gui.py:1942
 msgid "Select the active language for the bot and interface."
 msgstr "Chọn ngôn ngữ hoạt động cho bot và giao diện."
 
-#: /home/claude/work/bot/gui.py:1982
+#: D:/TTMediaBot/bot/gui.py:1954
 msgid ""
 "Select audio format for YouTube downloads and channel uploads (Default does not "
 "convert)."
@@ -652,11 +645,11 @@ msgstr ""
 "Chọn định dạng âm thanh cho các bản tải xuống YouTube và tải lên kênh (Mặc định "
 "là không chuyển đổi)."
 
-#: /home/claude/work/bot/gui.py:1994
+#: D:/TTMediaBot/bot/gui.py:1966
 msgid "Select MP3 audio bitrate (320 kbps offers the highest sound quality)."
 msgstr "Chọn chất lượng âm thanh MP3 (320 kbps cho chất lượng âm thanh cao nhất)."
 
-#: /home/claude/work/bot/gui.py:2008
+#: D:/TTMediaBot/bot/gui.py:1980
 msgid ""
 "Select audio sampling rate for playback and conversion (48000 Hz is recommended "
 "for TeamTalk)."
@@ -664,66 +657,58 @@ msgstr ""
 "Chọn tốc độ lấy mẫu âm thanh cho quá trình phát lại và chuyển đổi (khuyến nghị "
 "48000 Hz cho TeamTalk)."
 
-#: /home/claude/work/bot/gui.py:2017
+#: D:/TTMediaBot/bot/gui.py:1989
 msgid ""
 "Enable the interactive session chat interface when connecting to a server "
 "(Experimental)."
 msgstr ""
 "Bật giao diện trò chuyện phiên tương tác khi kết nối đến máy chủ (Thử nghiệm)."
 
-#: /home/claude/work/bot/gui.py:2026
-msgid ""
-"When enabled, commands must begin with '/' (e.g. /p, /s). When disabled, "
-"commands must NOT have '/' and only the command letters are allowed."
-msgstr ""
-"Khi bật, các lệnh phải bắt đầu bằng '/' (ví dụ: /p, /s). Khi tắt, các lệnh KHÔNG "
-"được có '/' và chỉ cho phép các chữ cái lệnh."
-
-#: /home/claude/work/bot/gui.py:2031
+#: D:/TTMediaBot/bot/gui.py:1994
 msgid "View application logs and errors."
 msgstr "Xem nhật ký và lỗi của ứng dụng."
 
-#: /home/claude/work/bot/gui.py:2034
+#: D:/TTMediaBot/bot/gui.py:1997
 msgid "Check for the latest version online."
 msgstr "Kiểm tra phiên bản mới nhất trực tuyến."
 
-#: /home/claude/work/bot/gui.py:2037
+#: D:/TTMediaBot/bot/gui.py:2000
 msgid "Open website: https://smartthinh.com/en/home"
 msgstr "Mở trang web: https://smartthinh.com/en/home"
 
-#: /home/claude/work/bot/gui.py:2040
+#: D:/TTMediaBot/bot/gui.py:2003
 msgid "Open Telegram channel: https://t.me/accessiblevisionresources"
 msgstr "Mở kênh Telegram: https://t.me/accessiblevisionresources"
 
-#: /home/claude/work/bot/gui.py:2043
+#: D:/TTMediaBot/bot/gui.py:2006
 msgid "Close the settings dialog."
 msgstr "Đóng hộp thoại cài đặt."
 
-#: /home/claude/work/bot/gui.py:2056 /home/claude/work/bot/gui.py:2197
+#: D:/TTMediaBot/bot/gui.py:2019 D:/TTMediaBot/bot/gui.py:2160
 msgid "TTMediaBot - Server Manager"
 msgstr "TTMediaBot - Quản lý máy chủ"
 
-#: /home/claude/work/bot/gui.py:2126 /home/claude/work/bot/gui.py:2201
+#: D:/TTMediaBot/bot/gui.py:2089 D:/TTMediaBot/bot/gui.py:2164
 msgid "&Search:"
 msgstr "Tìm &kiếm:"
 
-#: /home/claude/work/bot/gui.py:2128 /home/claude/work/bot/gui.py:2204
+#: D:/TTMediaBot/bot/gui.py:2091 D:/TTMediaBot/bot/gui.py:2167
 msgid "Search"
 msgstr "Tìm kiếm"
 
-#: /home/claude/work/bot/gui.py:2129 /home/claude/work/bot/gui.py:2205
+#: D:/TTMediaBot/bot/gui.py:2092 D:/TTMediaBot/bot/gui.py:2168
 msgid "Type to search servers"
 msgstr "Nhập để tìm kiếm máy chủ"
 
-#: /home/claude/work/bot/gui.py:2130 /home/claude/work/bot/gui.py:2203
+#: D:/TTMediaBot/bot/gui.py:2093 D:/TTMediaBot/bot/gui.py:2166
 msgid "Search servers..."
 msgstr "Tìm kiếm máy chủ..."
 
-#: /home/claude/work/bot/gui.py:2199
+#: D:/TTMediaBot/bot/gui.py:2162
 msgid "&Servers:"
 msgstr "Máy &chủ:"
 
-#: /home/claude/work/bot/gui.py:2208
+#: D:/TTMediaBot/bot/gui.py:2171
 msgid ""
 "Select a server. Press Enter to connect/disconnect. Right-click or press "
 "Applications key for Context Menu."
@@ -731,55 +716,55 @@ msgstr ""
 "Chọn máy chủ. Nhấn Enter để kết nối/ngắt kết nối. Nhấp chuột phải hoặc nhấn phím "
 "Applications để mở menu ngữ cảnh."
 
-#: /home/claude/work/bot/gui.py:2212
+#: D:/TTMediaBot/bot/gui.py:2175
 msgid "&Delete All Servers"
 msgstr "&Xóa tất cả máy chủ"
 
-#: /home/claude/work/bot/gui.py:2213
+#: D:/TTMediaBot/bot/gui.py:2176
 msgid "Delete all saved servers."
 msgstr "Xóa tất cả máy chủ đã lưu."
 
-#: /home/claude/work/bot/gui.py:2215 /home/claude/work/bot/gui.py:2561
+#: D:/TTMediaBot/bot/gui.py:2178 D:/TTMediaBot/bot/gui.py:2524
 msgid "&Add Server..."
 msgstr "T&hêm máy chủ..."
 
-#: /home/claude/work/bot/gui.py:2216
+#: D:/TTMediaBot/bot/gui.py:2179
 msgid "Add a new server to the list."
 msgstr "Thêm máy chủ mới vào danh sách."
 
-#: /home/claude/work/bot/gui.py:2218 /home/claude/work/bot/gui.py:2564
+#: D:/TTMediaBot/bot/gui.py:2181 D:/TTMediaBot/bot/gui.py:2527
 msgid "Se&ttings..."
 msgstr "Cà&i đặt..."
 
-#: /home/claude/work/bot/gui.py:2219
+#: D:/TTMediaBot/bot/gui.py:2182
 msgid "Configure language, audio format, and access tools."
 msgstr "Cấu hình ngôn ngữ, định dạng âm thanh và công cụ truy cập."
 
-#: /home/claude/work/bot/gui.py:2221
+#: D:/TTMediaBot/bot/gui.py:2184
 msgid "&Hide Window"
 msgstr "Ẩn cửa &sổ"
 
-#: /home/claude/work/bot/gui.py:2222
+#: D:/TTMediaBot/bot/gui.py:2185
 msgid "Minimize TTMediaBot window to the system tray."
 msgstr "Thu nhỏ cửa sổ TTMediaBot xuống khay hệ thống."
 
-#: /home/claude/work/bot/gui.py:2224
+#: D:/TTMediaBot/bot/gui.py:2187
 msgid "E&xit"
 msgstr "&Thoát"
 
-#: /home/claude/work/bot/gui.py:2225
+#: D:/TTMediaBot/bot/gui.py:2188
 msgid "Close TTMediaBot (or press Alt+F4)."
 msgstr "Đóng TTMediaBot (hoặc nhấn Alt+F4)."
 
-#: /home/claude/work/bot/gui.py:2227
+#: D:/TTMediaBot/bot/gui.py:2190
 msgid "&Downloads Folder"
 msgstr "Thư &mục tải xuống"
 
-#: /home/claude/work/bot/gui.py:2228
+#: D:/TTMediaBot/bot/gui.py:2191
 msgid "Open the downloads folder."
 msgstr "Mở thư mục tải xuống."
 
-#: /home/claude/work/bot/gui.py:2232
+#: D:/TTMediaBot/bot/gui.py:2195
 msgid ""
 "Ready. Press Enter on a server to connect/disconnect. Right-click or "
 "Applications key for Context Menu."
@@ -787,112 +772,112 @@ msgstr ""
 "Sẵn sàng. Nhấn Enter trên một máy chủ để kết nối/ngắt kết nối. Nhấp chuột phải "
 "hoặc nhấn phím Applications để mở menu ngữ cảnh."
 
-#: /home/claude/work/bot/gui.py:2400 /home/claude/work/bot/gui.py:2425
+#: D:/TTMediaBot/bot/gui.py:2363 D:/TTMediaBot/bot/gui.py:2388
 msgid "Unnamed Server"
 msgstr "Máy chủ chưa đặt tên"
 
-#: /home/claude/work/bot/gui.py:2403 /home/claude/work/bot/gui.py:2429
-#: /home/claude/work/bot/gui.py:2843
+#: D:/TTMediaBot/bot/gui.py:2366 D:/TTMediaBot/bot/gui.py:2392
+#: D:/TTMediaBot/bot/gui.py:2806
 msgid "Connected"
 msgstr "Đã kết nối"
 
-#: /home/claude/work/bot/gui.py:2405 /home/claude/work/bot/gui.py:2431
-#: /home/claude/work/bot/gui.py:2847
+#: D:/TTMediaBot/bot/gui.py:2368 D:/TTMediaBot/bot/gui.py:2394
+#: D:/TTMediaBot/bot/gui.py:2810
 msgid "Connecting"
 msgstr "Đang kết nối"
 
-#: /home/claude/work/bot/gui.py:2407 /home/claude/work/bot/gui.py:2433
-#: /home/claude/work/bot/gui.py:2852
+#: D:/TTMediaBot/bot/gui.py:2370 D:/TTMediaBot/bot/gui.py:2396
+#: D:/TTMediaBot/bot/gui.py:2815
 msgid "Reconnecting"
 msgstr "Đang kết nối lại"
 
-#: /home/claude/work/bot/gui.py:2453
+#: D:/TTMediaBot/bot/gui.py:2416
 msgid "Status"
 msgstr "Trạng thái"
 
-#: /home/claude/work/bot/gui.py:2475
+#: D:/TTMediaBot/bot/gui.py:2438
 msgid "&Disconnect All"
 msgstr "&Ngắt kết nối tất cả"
 
-#: /home/claude/work/bot/gui.py:2476
+#: D:/TTMediaBot/bot/gui.py:2439
 msgid "Disconnect all connected TeamTalk servers."
 msgstr "Ngắt kết nối tất cả máy chủ TeamTalk đang kết nối."
 
-#: /home/claude/work/bot/gui.py:2478
+#: D:/TTMediaBot/bot/gui.py:2441
 msgid "&Connect All"
 msgstr "Kết nối &tất cả"
 
-#: /home/claude/work/bot/gui.py:2479
+#: D:/TTMediaBot/bot/gui.py:2442
 msgid "Connect all configured servers to TeamTalk."
 msgstr "Kết nối tất cả máy chủ đã cấu hình vào TeamTalk."
 
-#: /home/claude/work/bot/gui.py:2510 /home/claude/work/bot/gui.py:2696
-#: /home/claude/work/bot/gui.py:2747 /home/claude/work/bot/gui.py:2842
-#: /home/claude/work/bot/gui.py:2846 /home/claude/work/bot/gui.py:2851
-#: /home/claude/work/bot/session_gui.py:171
+#: D:/TTMediaBot/bot/gui.py:2473 D:/TTMediaBot/bot/gui.py:2659
+#: D:/TTMediaBot/bot/gui.py:2710 D:/TTMediaBot/bot/gui.py:2805
+#: D:/TTMediaBot/bot/gui.py:2809 D:/TTMediaBot/bot/gui.py:2814
+#: D:/TTMediaBot/bot/session_gui.py:171
 msgid "Server"
 msgstr "Máy chủ"
 
-#: /home/claude/work/bot/gui.py:2516
+#: D:/TTMediaBot/bot/gui.py:2479
 #, python-brace-format
 msgid "&Open Session Window for '{server_name}'"
 msgstr "&Mở cửa sổ phiên cho '{server_name}'"
 
-#: /home/claude/work/bot/gui.py:2523
+#: D:/TTMediaBot/bot/gui.py:2486
 #, python-brace-format
 msgid "&Disconnect from '{server_name}'"
 msgstr "N&gắt kết nối khỏi '{server_name}'"
 
-#: /home/claude/work/bot/gui.py:2528
+#: D:/TTMediaBot/bot/gui.py:2491
 #, python-brace-format
 msgid "&Cancel Connecting to '{server_name}'"
 msgstr "&Hủy kết nối đến '{server_name}'"
 
-#: /home/claude/work/bot/gui.py:2533
+#: D:/TTMediaBot/bot/gui.py:2496
 #, python-brace-format
 msgid "&Connect to '{server_name}'"
 msgstr "&Kết nối đến '{server_name}'"
 
-#: /home/claude/work/bot/gui.py:2539
+#: D:/TTMediaBot/bot/gui.py:2502
 msgid "&Edit Server..."
 msgstr "&Chỉnh sửa máy chủ..."
 
-#: /home/claude/work/bot/gui.py:2544
+#: D:/TTMediaBot/bot/gui.py:2507
 msgid "&Delete Server"
 msgstr "&Xóa máy chủ"
 
-#: /home/claude/work/bot/gui.py:2582 /home/claude/work/bot/gui.py:2632
+#: D:/TTMediaBot/bot/gui.py:2545 D:/TTMediaBot/bot/gui.py:2595
 msgid "Please select a server from the list first."
 msgstr "Vui lòng chọn một máy chủ từ danh sách trước."
 
-#: /home/claude/work/bot/gui.py:2583 /home/claude/work/bot/gui.py:2633
-#: /home/claude/work/bot/gui.py:2659 /home/claude/work/bot/gui.py:2932
-#: /home/claude/work/bot/gui.py:2965 /home/claude/work/bot/gui.py:3005
+#: D:/TTMediaBot/bot/gui.py:2546 D:/TTMediaBot/bot/gui.py:2596
+#: D:/TTMediaBot/bot/gui.py:2622 D:/TTMediaBot/bot/gui.py:2895
+#: D:/TTMediaBot/bot/gui.py:2928 D:/TTMediaBot/bot/gui.py:2968
 msgid "Information"
 msgstr "Thông tin"
 
-#: /home/claude/work/bot/gui.py:2658
+#: D:/TTMediaBot/bot/gui.py:2621
 msgid "No servers to connect. Please add a server first."
 msgstr "Không có máy chủ nào để kết nối. Vui lòng thêm máy chủ trước."
 
-#: /home/claude/work/bot/gui.py:2672
+#: D:/TTMediaBot/bot/gui.py:2635
 msgid "Connecting all servers..."
 msgstr "Đang kết nối tất cả máy chủ..."
 
-#: /home/claude/work/bot/gui.py:2686
+#: D:/TTMediaBot/bot/gui.py:2649
 msgid "Disconnecting all servers..."
 msgstr "Đang ngắt kết nối tất cả máy chủ..."
 
-#: /home/claude/work/bot/gui.py:2702
+#: D:/TTMediaBot/bot/gui.py:2665
 #, python-brace-format
 msgid "Connecting to '{server_name}'..."
 msgstr "Đang kết nối đến '{server_name}'..."
 
-#: /home/claude/work/bot/gui.py:2804
+#: D:/TTMediaBot/bot/gui.py:2767
 msgid "Disconnected"
 msgstr "Đã ngắt kết nối"
 
-#: /home/claude/work/bot/gui.py:2809
+#: D:/TTMediaBot/bot/gui.py:2772
 #, python-brace-format
 msgid ""
 "An error occurred while running the bot on '{server_name}':\n"
@@ -901,80 +886,80 @@ msgstr ""
 "Đã xảy ra lỗi khi chạy bot trên '{server_name}':\n"
 "{err_msg}"
 
-#: /home/claude/work/bot/gui.py:2812
+#: D:/TTMediaBot/bot/gui.py:2775
 msgid "Connection Error"
 msgstr "Lỗi kết nối"
 
-#: /home/claude/work/bot/gui.py:2877
+#: D:/TTMediaBot/bot/gui.py:2840
 msgid "TTMediaBot"
 msgstr "TTMediaBot"
 
-#: /home/claude/work/bot/gui.py:2878
+#: D:/TTMediaBot/bot/gui.py:2841
 msgid "TTMediaBot is running in the background. Click the tray icon to restore."
 msgstr ""
 "TTMediaBot đang chạy ngầm. Nhấp vào biểu tượng ở khay hệ thống để khôi phục."
 
-#: /home/claude/work/bot/gui.py:2910
+#: D:/TTMediaBot/bot/gui.py:2873
 msgid "Add New Server"
 msgstr "Thêm máy chủ mới"
 
-#: /home/claude/work/bot/gui.py:2919
+#: D:/TTMediaBot/bot/gui.py:2882
 #, python-brace-format
 msgid "Added server '{name}'"
 msgstr "Đã thêm máy chủ '{name}'"
 
-#: /home/claude/work/bot/gui.py:2931
+#: D:/TTMediaBot/bot/gui.py:2894
 msgid "Please select a server to edit."
 msgstr "Vui lòng chọn máy chủ cần chỉnh sửa."
 
-#: /home/claude/work/bot/gui.py:2943
+#: D:/TTMediaBot/bot/gui.py:2906
 msgid ""
 "Cannot edit the server while the bot is connected to it. Please disconnect first."
 msgstr ""
 "Không thể chỉnh sửa máy chủ khi bot đang kết nối. Vui lòng ngắt kết nối trước."
 
-#: /home/claude/work/bot/gui.py:2950
+#: D:/TTMediaBot/bot/gui.py:2913
 msgid "Edit Server"
 msgstr "Chỉnh sửa máy chủ"
 
-#: /home/claude/work/bot/gui.py:2957
+#: D:/TTMediaBot/bot/gui.py:2920
 #, python-brace-format
 msgid "Updated server '{name}'"
 msgstr "Đã cập nhật máy chủ '{name}'"
 
-#: /home/claude/work/bot/gui.py:2964
+#: D:/TTMediaBot/bot/gui.py:2927
 msgid "Please select a server to delete."
 msgstr "Vui lòng chọn máy chủ cần xóa."
 
-#: /home/claude/work/bot/gui.py:2977
+#: D:/TTMediaBot/bot/gui.py:2940
 msgid ""
 "Cannot delete the server while the bot is connected to it. Please disconnect "
 "first."
 msgstr "Không thể xóa máy chủ khi bot đang kết nối. Vui lòng ngắt kết nối trước."
 
-#: /home/claude/work/bot/gui.py:2984
+#: D:/TTMediaBot/bot/gui.py:2947
 msgid "this server"
 msgstr "máy chủ này"
 
-#: /home/claude/work/bot/gui.py:2987
+#: D:/TTMediaBot/bot/gui.py:2950
 #, python-brace-format
 msgid "Are you sure you want to delete server '{server_name}'?"
 msgstr "Bạn có chắc chắn muốn xóa máy chủ '{server_name}' không?"
 
-#: /home/claude/work/bot/gui.py:2988
+#: D:/TTMediaBot/bot/gui.py:2951
 msgid "Confirm Delete"
 msgstr "Xác nhận xóa"
 
-#: /home/claude/work/bot/gui.py:2998
+#: D:/TTMediaBot/bot/gui.py:2961
 #, python-brace-format
 msgid "Deleted server '{name}'"
 msgstr "Đã xóa máy chủ '{name}'"
 
-#: /home/claude/work/bot/gui.py:3004
+#: D:/TTMediaBot/bot/gui.py:2967
 msgid "No servers to delete."
 msgstr "Không có máy chủ nào để xóa."
 
-#: /home/claude/work/bot/gui.py:3014
+#: D:/TTMediaBot/bot/gui.py:2977
 msgid ""
 "Some servers are currently connected. Please disconnect all servers before "
 "deleting."
@@ -982,572 +967,552 @@ msgstr ""
 "Một số máy chủ hiện đang được kết nối. Vui lòng ngắt kết nối tất cả các máy chủ "
 "trước khi xóa."
 
-#: /home/claude/work/bot/gui.py:3023
+#: D:/TTMediaBot/bot/gui.py:2986
 msgid "Are you sure you want to delete ALL servers? This action cannot be undone."
 msgstr ""
 "Bạn có chắc chắn muốn xóa TẤT CẢ máy chủ không? Thao tác này không thể hoàn tác."
 
-#: /home/claude/work/bot/gui.py:3024
+#: D:/TTMediaBot/bot/gui.py:2987
 msgid "Confirm Delete All"
 msgstr "Xác nhận xóa tất cả"
 
-#: /home/claude/work/bot/gui.py:3033
+#: D:/TTMediaBot/bot/gui.py:2996
 msgid "All servers deleted."
 msgstr "Tất cả máy chủ đã bị xóa."
 
-#: /home/claude/work/bot/session_gui.py:81
-#: /home/claude/work/bot/session_gui.py:1472
+#: D:/TTMediaBot/bot/session_gui.py:81 D:/TTMediaBot/bot/session_gui.py:1492
 msgid "Channel Password"
 msgstr "Mật khẩu kênh"
 
-#: /home/claude/work/bot/session_gui.py:93
+#: D:/TTMediaBot/bot/session_gui.py:93
 #, python-brace-format
 msgid "Please enter password for channel '{channel}':"
 msgstr "Vui lòng nhập mật khẩu cho kênh '{channel}':"
 
-#: /home/claude/work/bot/session_gui.py:98
+#: D:/TTMediaBot/bot/session_gui.py:98
 msgid "&Password:"
 msgstr "&Mật khẩu:"
 
-#: /home/claude/work/bot/session_gui.py:105
+#: D:/TTMediaBot/bot/session_gui.py:105
 msgid "&Show password"
 msgstr "&Hiển thị mật khẩu"
 
-#: /home/claude/work/bot/session_gui.py:172
+#: D:/TTMediaBot/bot/session_gui.py:172
 #, python-brace-format
 msgid "{server_name} - TeamTalk Session"
 msgstr "{server_name} - Phiên TeamTalk"
 
-#: /home/claude/work/bot/session_gui.py:235
-#: /home/claude/work/bot/session_gui.py:437
+#: D:/TTMediaBot/bot/session_gui.py:235 D:/TTMediaBot/bot/session_gui.py:439
 msgid "Status: Connecting..."
 msgstr "Trạng thái: Đang kết nối..."
 
-#: /home/claude/work/bot/session_gui.py:241
+#: D:/TTMediaBot/bot/session_gui.py:241
 msgid "Channel: Waiting for connection..."
 msgstr "Kênh: Đang chờ kết nối..."
 
-#: /home/claude/work/bot/session_gui.py:249
+#: D:/TTMediaBot/bot/session_gui.py:249
 msgid "&Public Chat History:"
 msgstr "&Lịch sử trò chuyện công khai:"
 
-#: /home/claude/work/bot/session_gui.py:251
+#: D:/TTMediaBot/bot/session_gui.py:251
 msgid "Public Chat History"
 msgstr "Lịch sử trò chuyện công khai"
 
-#: /home/claude/work/bot/session_gui.py:256
+#: D:/TTMediaBot/bot/session_gui.py:256
 msgid "&Public Message:"
 msgstr "Tin nhắn &công khai:"
 
-#: /home/claude/work/bot/session_gui.py:258
+#: D:/TTMediaBot/bot/session_gui.py:258
 msgid "Public Message"
 msgstr "Tin nhắn công khai"
 
-#: /home/claude/work/bot/session_gui.py:259
+#: D:/TTMediaBot/bot/session_gui.py:259
 msgid "Type message here and press Enter to send..."
 msgstr "Nhập tin nhắn tại đây rồi nhấn Enter để gửi..."
 
-#: /home/claude/work/bot/session_gui.py:264
-#: /home/claude/work/bot/session_gui.py:1854
+#: D:/TTMediaBot/bot/session_gui.py:264 D:/TTMediaBot/bot/session_gui.py:1874
 msgid "&Send"
 msgstr "Gử&i"
 
-#: /home/claude/work/bot/session_gui.py:265
-#: /home/claude/work/bot/session_gui.py:1855
+#: D:/TTMediaBot/bot/session_gui.py:265 D:/TTMediaBot/bot/session_gui.py:1875
 msgid "Send"
 msgstr "Gửi"
 
-#: /home/claude/work/bot/session_gui.py:266
+#: D:/TTMediaBot/bot/session_gui.py:266
 msgid "Send public message to the current channel (Enter)"
 msgstr "Gửi tin nhắn công khai đến kênh hiện tại (Enter)"
 
-#: /home/claude/work/bot/session_gui.py:271
-#: /home/claude/work/bot/session_gui.py:594
-#: /home/claude/work/bot/session_gui.py:891
+#: D:/TTMediaBot/bot/session_gui.py:271 D:/TTMediaBot/bot/session_gui.py:596
+#: D:/TTMediaBot/bot/session_gui.py:885
 msgid "&Channels and Users:"
 msgstr "&Kênh và người dùng:"
 
-#: /home/claude/work/bot/session_gui.py:276
+#: D:/TTMediaBot/bot/session_gui.py:276
 msgid "Channels and Users"
 msgstr "Kênh và người dùng"
 
-#: /home/claude/work/bot/session_gui.py:288
+#: D:/TTMediaBot/bot/session_gui.py:288
 msgid "&Microphone (Voice)"
 msgstr "&Micro (Giọng nói)"
 
-#: /home/claude/work/bot/session_gui.py:291
+#: D:/TTMediaBot/bot/session_gui.py:291
 msgid "Microphone transmission"
 msgstr "Truyền âm thanh qua micro"
 
-#: /home/claude/work/bot/session_gui.py:292
+#: D:/TTMediaBot/bot/session_gui.py:292
 msgid "Toggle voice transmission through the bot's microphone (Hotkey: F8)"
 msgstr "Bật/tắt truyền giọng nói qua micro của bot (Phím tắt: F8)"
 
-#: /home/claude/work/bot/session_gui.py:296
+#: D:/TTMediaBot/bot/session_gui.py:296
 msgid "M&ute Audio"
 msgstr "Tắt &tiếng"
 
-#: /home/claude/work/bot/session_gui.py:297
+#: D:/TTMediaBot/bot/session_gui.py:297
 msgid "Mute TeamTalk audio"
 msgstr "Tắt tiếng TeamTalk"
 
-#: /home/claude/work/bot/session_gui.py:298
+#: D:/TTMediaBot/bot/session_gui.py:298
 msgid "Temporarily mute incoming audio from TeamTalk"
 msgstr "Tạm thời tắt âm thanh đến từ TeamTalk"
 
-#: /home/claude/work/bot/session_gui.py:301
+#: D:/TTMediaBot/bot/session_gui.py:301
 msgid "Sound &Events"
 msgstr "&Sự kiện âm thanh"
 
-#: /home/claude/work/bot/session_gui.py:303
+#: D:/TTMediaBot/bot/session_gui.py:303
 msgid "Sound Events"
 msgstr "Sự kiện âm thanh"
 
-#: /home/claude/work/bot/session_gui.py:304
+#: D:/TTMediaBot/bot/session_gui.py:304
 msgid "Play TeamTalk sound notifications for messages, users joining/leaving, etc."
 msgstr ""
 "Phát âm thanh thông báo TeamTalk cho tin nhắn, người dùng tham gia/rời nhóm, v.v."
 
-#: /home/claude/work/bot/session_gui.py:308
+#: D:/TTMediaBot/bot/session_gui.py:308
 msgid "&Sound Configuration..."
 msgstr "Cấu &hình âm thanh..."
 
-#: /home/claude/work/bot/session_gui.py:309
+#: D:/TTMediaBot/bot/session_gui.py:309
 msgid "Sound Configuration"
 msgstr "Cấu hình âm thanh"
 
-#: /home/claude/work/bot/session_gui.py:310
+#: D:/TTMediaBot/bot/session_gui.py:310
 msgid "Configure TeamTalk sound system, audio devices, and volume levels"
 msgstr "Cấu hình hệ thống âm thanh TeamTalk, thiết bị âm thanh và mức âm lượng"
 
-#: /home/claude/work/bot/session_gui.py:313
+#: D:/TTMediaBot/bot/session_gui.py:313
 msgid "&Disconnect"
 msgstr "&Ngắt kết nối"
 
-#: /home/claude/work/bot/session_gui.py:314
+#: D:/TTMediaBot/bot/session_gui.py:314
 msgid "Disconnect"
 msgstr "Ngắt kết nối"
 
-#: /home/claude/work/bot/session_gui.py:315
+#: D:/TTMediaBot/bot/session_gui.py:315
 msgid "Disconnect from this TeamTalk server"
 msgstr "Ngắt kết nối khỏi máy chủ TeamTalk này"
 
-#: /home/claude/work/bot/session_gui.py:319
-#: /home/claude/work/bot/session_gui.py:1861
+#: D:/TTMediaBot/bot/session_gui.py:319 D:/TTMediaBot/bot/session_gui.py:1881
 msgid "Close"
 msgstr "Đóng"
 
-#: /home/claude/work/bot/session_gui.py:320
+#: D:/TTMediaBot/bot/session_gui.py:320
 msgid "Close this session window"
 msgstr "Đóng cửa sổ phiên này"
 
-#: /home/claude/work/bot/session_gui.py:430
-#: /home/claude/work/bot/session_gui.py:781
+#: D:/TTMediaBot/bot/session_gui.py:432 D:/TTMediaBot/bot/session_gui.py:775
 msgid "Channel:"
 msgstr "Kênh:"
 
-#: /home/claude/work/bot/session_gui.py:448
+#: D:/TTMediaBot/bot/session_gui.py:450
 msgid "Status: Connected"
 msgstr "Trạng thái: Đã kết nối"
 
-#: /home/claude/work/bot/session_gui.py:579
+#: D:/TTMediaBot/bot/session_gui.py:581
 msgid "Connection lost to server"
 msgstr "Mất kết nối tới máy chủ"
 
-#: /home/claude/work/bot/session_gui.py:580
+#: D:/TTMediaBot/bot/session_gui.py:582
 msgid "Status: Disconnected"
 msgstr "Trạng thái: Đã ngắt kết nối"
 
-#: /home/claude/work/bot/session_gui.py:581
+#: D:/TTMediaBot/bot/session_gui.py:583
 msgid "Channel: Disconnected"
 msgstr "Kênh: Đã ngắt kết nối"
 
-#: /home/claude/work/bot/session_gui.py:616
-#: /home/claude/work/bot/session_gui.py:744
+#: D:/TTMediaBot/bot/session_gui.py:618 D:/TTMediaBot/bot/session_gui.py:737
 #, python-brace-format
 msgid "Private message from {user}: {message}"
 msgstr "Tin nhắn riêng từ {user}: {message}"
 
-#: /home/claude/work/bot/session_gui.py:652
+#: D:/TTMediaBot/bot/session_gui.py:654
 #, python-brace-format
 msgid "Joined channel {channel}"
 msgstr "Đã tham gia kênh {channel}"
 
-#: /home/claude/work/bot/session_gui.py:668
+#: D:/TTMediaBot/bot/session_gui.py:670
 #, python-brace-format
 msgid "{user} has logged in"
 msgstr "{user} đã đăng nhập"
 
-#: /home/claude/work/bot/session_gui.py:683
+#: D:/TTMediaBot/bot/session_gui.py:685
 msgid "Unknown User"
 msgstr "Người dùng không xác định"
 
-#: /home/claude/work/bot/session_gui.py:686
+#: D:/TTMediaBot/bot/session_gui.py:688
 #, python-brace-format
 msgid "{user} has logged out"
 msgstr "{user} đã đăng xuất"
 
-#: /home/claude/work/bot/session_gui.py:765
+#: D:/TTMediaBot/bot/session_gui.py:759
 #, python-brace-format
 msgid "Channel message from {user}: {message}"
 msgstr "{user}: {message}"
 
-#: /home/claude/work/bot/session_gui.py:769
+#: D:/TTMediaBot/bot/session_gui.py:763
 #, python-brace-format
 msgid "Broadcast message from {user}: {message}"
 msgstr "Tin nhắn từ {user}: {message}"
 
-#: /home/claude/work/bot/session_gui.py:858
+#: D:/TTMediaBot/bot/session_gui.py:852
 msgid "Admin"
 msgstr "Quản trị"
 
-#: /home/claude/work/bot/session_gui.py:860
+#: D:/TTMediaBot/bot/session_gui.py:854
 msgid "Operator"
 msgstr "Người điều hành"
 
-#: /home/claude/work/bot/session_gui.py:862
+#: D:/TTMediaBot/bot/session_gui.py:856
 msgid "User"
 msgstr "Người dùng"
 
-#: /home/claude/work/bot/session_gui.py:872
+#: D:/TTMediaBot/bot/session_gui.py:866
 msgid "Away"
 msgstr "Vắng mặt"
 
-#: /home/claude/work/bot/session_gui.py:874
+#: D:/TTMediaBot/bot/session_gui.py:868
 msgid "Question"
 msgstr "Câu hỏi"
 
-#: /home/claude/work/bot/session_gui.py:930
+#: D:/TTMediaBot/bot/session_gui.py:924
 #, python-brace-format
 msgid "{user} joined channel"
 msgstr "{user} đã tham gia kênh"
 
-#: /home/claude/work/bot/session_gui.py:939
+#: D:/TTMediaBot/bot/session_gui.py:933
 #, python-brace-format
 msgid "{user} left channel"
 msgstr "{user} đã rời khỏi kênh"
 
-#: /home/claude/work/bot/session_gui.py:1065
+#: D:/TTMediaBot/bot/session_gui.py:1059
 msgid "Password protected"
 msgstr "Có mật khẩu"
 
-#: /home/claude/work/bot/session_gui.py:1180
+#: D:/TTMediaBot/bot/session_gui.py:1174
 #, python-format
 msgid "&Channels and Users (%d)"
 msgstr "&Kênh và người dùng (%d)"
 
-#: /home/claude/work/bot/session_gui.py:1211
-#: /home/claude/work/bot/session_gui.py:1917
+#: D:/TTMediaBot/bot/session_gui.py:1205 D:/TTMediaBot/bot/session_gui.py:1937
 msgid "Cannot send message: Not connected to server."
 msgstr "Không thể gửi tin nhắn: Chưa kết nối đến máy chủ."
 
-#: /home/claude/work/bot/session_gui.py:1212
-#: /home/claude/work/bot/session_gui.py:1918
+#: D:/TTMediaBot/bot/session_gui.py:1206 D:/TTMediaBot/bot/session_gui.py:1938
 msgid "Warning"
 msgstr "Cảnh báo"
 
-#: /home/claude/work/bot/session_gui.py:1225
+#: D:/TTMediaBot/bot/session_gui.py:1225 D:/TTMediaBot/bot/session_gui.py:1954
+#, python-brace-format
+msgid "Command sent: {command}"
+msgstr "Đã ửi lệnh: {command}"
+
+#: D:/TTMediaBot/bot/session_gui.py:1245
 #, python-brace-format
 msgid "Channel message sent: {message}"
 msgstr "{message}"
 
-#: /home/claude/work/bot/session_gui.py:1238
-#: /home/claude/work/bot/session_gui.py:1946
+#: D:/TTMediaBot/bot/session_gui.py:1249 D:/TTMediaBot/bot/session_gui.py:1992
 msgid "Failed to send message:"
 msgstr "Không thể gửi tin nhắn:"
 
-#: /home/claude/work/bot/session_gui.py:1328
+#: D:/TTMediaBot/bot/session_gui.py:1348
 msgid "Failed to activate microphone. Please check your microphone connection."
 msgstr "Không bật được micro. Vui lòng kiểm tra kết nối micro của bạn."
 
-#: /home/claude/work/bot/session_gui.py:1338
+#: D:/TTMediaBot/bot/session_gui.py:1358
 msgid "Microphone enabled"
 msgstr "Đã bật micro"
 
-#: /home/claude/work/bot/session_gui.py:1344
+#: D:/TTMediaBot/bot/session_gui.py:1364
 msgid "Microphone disabled"
 msgstr "Đã tắt micro"
 
-#: /home/claude/work/bot/session_gui.py:1357
+#: D:/TTMediaBot/bot/session_gui.py:1377
 msgid "Sound output muted"
 msgstr "Đã tắt tiếng"
 
-#: /home/claude/work/bot/session_gui.py:1359
+#: D:/TTMediaBot/bot/session_gui.py:1379
 msgid "Sound output unmuted"
 msgstr "Đã bật tiếng"
 
-#: /home/claude/work/bot/session_gui.py:1377
+#: D:/TTMediaBot/bot/session_gui.py:1397
 msgid "Not connected to server."
 msgstr "Chưa kết nối đến máy chủ."
 
-#: /home/claude/work/bot/session_gui.py:1392
+#: D:/TTMediaBot/bot/session_gui.py:1412
 msgid "Are you sure you want to disconnect from this server?"
 msgstr "Bạn có chắc chắn muốn ngắt kết nối khỏi máy chủ này không?"
 
-#: /home/claude/work/bot/session_gui.py:1393
+#: D:/TTMediaBot/bot/session_gui.py:1413
 msgid "Confirm Disconnect"
 msgstr "Xác nhận ngắt kết nối"
 
-#: /home/claude/work/bot/session_gui.py:1471
+#: D:/TTMediaBot/bot/session_gui.py:1491
 msgid "Failed to join channel"
 msgstr "Không thể tham gia kênh"
 
-#: /home/claude/work/bot/session_gui.py:1531
+#: D:/TTMediaBot/bot/session_gui.py:1551
 msgid "&Join Channel"
 msgstr "&Tham gia kênh"
 
-#: /home/claude/work/bot/session_gui.py:1534
+#: D:/TTMediaBot/bot/session_gui.py:1554
 msgid "&Copy Channel Name"
 msgstr "&Sao chép tên kênh"
 
-#: /home/claude/work/bot/session_gui.py:1542
+#: D:/TTMediaBot/bot/session_gui.py:1562
 msgid "&Private Message..."
 msgstr "Tin nhắn &riêng..."
 
-#: /home/claude/work/bot/session_gui.py:1545
+#: D:/TTMediaBot/bot/session_gui.py:1565
 #, python-brace-format
 msgid "&Mention '{name}'"
 msgstr "&Nhắc đến '{name}'"
 
-#: /home/claude/work/bot/session_gui.py:1548
+#: D:/TTMediaBot/bot/session_gui.py:1568
 msgid "&Copy User Info"
 msgstr "&Sao chép thông tin người dùng"
 
-#: /home/claude/work/bot/session_gui.py:1596
-#: /home/claude/work/bot/session_gui.py:1973
+#: D:/TTMediaBot/bot/session_gui.py:1616 D:/TTMediaBot/bot/session_gui.py:2019
 msgid "&Copy Selected Line"
 msgstr "Sao &chép dòng đã chọn"
 
-#: /home/claude/work/bot/session_gui.py:1599
-#: /home/claude/work/bot/session_gui.py:1976
+#: D:/TTMediaBot/bot/session_gui.py:1619 D:/TTMediaBot/bot/session_gui.py:2022
 msgid "Clear &History"
 msgstr "Xóa &lịch sử"
 
-#: /home/claude/work/bot/session_gui.py:1758
-#: /home/claude/work/bot/session_gui.py:2499
+#: D:/TTMediaBot/bot/session_gui.py:1778 D:/TTMediaBot/bot/session_gui.py:2545
 msgid "New audio device detected. Device list refreshed."
 msgstr ""
 "Đã phát hiện thiết bị âm thanh mới. Danh sách thiết bị đã được tự động làm mới."
 
-#: /home/claude/work/bot/session_gui.py:1760
-#: /home/claude/work/bot/session_gui.py:2501
+#: D:/TTMediaBot/bot/session_gui.py:1780 D:/TTMediaBot/bot/session_gui.py:2547
 msgid "Audio device disconnected. Device list updated."
 msgstr "Thiết bị âm thanh đã ngắt kết nối. Danh sách thiết bị đã được cập nhật."
 
-#: /home/claude/work/bot/session_gui.py:1785
-#: /home/claude/work/bot/session_gui.py:1809
+#: D:/TTMediaBot/bot/session_gui.py:1805 D:/TTMediaBot/bot/session_gui.py:1829
 #, python-brace-format
 msgid "Private Chat - {user}"
 msgstr "Trò chuyện riêng - {user}"
 
-#: /home/claude/work/bot/session_gui.py:1836
+#: D:/TTMediaBot/bot/session_gui.py:1856
 msgid "&Message History:"
 msgstr "Lịch &sử tin nhắn:"
 
-#: /home/claude/work/bot/session_gui.py:1838
+#: D:/TTMediaBot/bot/session_gui.py:1858
 msgid "Message History"
 msgstr "Lịch sử tin nhắn"
 
-#: /home/claude/work/bot/session_gui.py:1846
+#: D:/TTMediaBot/bot/session_gui.py:1866
 msgid "&Message:"
 msgstr "&Tin nhắn:"
 
-#: /home/claude/work/bot/session_gui.py:1848
+#: D:/TTMediaBot/bot/session_gui.py:1868
 msgid "Message"
 msgstr "Tin nhắn"
 
-#: /home/claude/work/bot/session_gui.py:1849
+#: D:/TTMediaBot/bot/session_gui.py:1869
 msgid "Type private message and press Enter..."
 msgstr "Nhập tin nhắn riêng rồi nhấn Enter..."
 
-#: /home/claude/work/bot/session_gui.py:1856
+#: D:/TTMediaBot/bot/session_gui.py:1876
 msgid "Send private message (Enter)"
 msgstr "Gửi tin nhắn riêng (Enter)"
 
-#: /home/claude/work/bot/session_gui.py:1862
+#: D:/TTMediaBot/bot/session_gui.py:1882
 msgid "Close this chat window (Escape)"
 msgstr "Đóng cửa sổ trò chuyện này (Escape)"
 
-#: /home/claude/work/bot/session_gui.py:1935
+#: D:/TTMediaBot/bot/session_gui.py:1981
 #, python-brace-format
 msgid "Private message sent: {message}"
 msgstr "Đã gửi tin nhắn riêng: {message}"
 
-#: /home/claude/work/bot/session_gui.py:2011
+#: D:/TTMediaBot/bot/session_gui.py:2057
 msgid "Sound Configuration - TeamTalk"
 msgstr "Cấu hình âm thanh - TeamTalk"
 
-#: /home/claude/work/bot/session_gui.py:2025
-#: /home/claude/work/bot/session_gui.py:2030
+#: D:/TTMediaBot/bot/session_gui.py:2071 D:/TTMediaBot/bot/session_gui.py:2076
 msgid "Windows Audio Session (WASAPI) [Recommended]"
 msgstr "Windows Audio Session (WASAPI) [Khuyên dùng]"
 
-#: /home/claude/work/bot/session_gui.py:2026
+#: D:/TTMediaBot/bot/session_gui.py:2072
 msgid "DirectSound"
 msgstr "DirectSound"
 
-#: /home/claude/work/bot/session_gui.py:2027
+#: D:/TTMediaBot/bot/session_gui.py:2073
 msgid "Windows Multimedia (WaveIn/WaveOut)"
 msgstr "Windows Multimedia (WaveIn/WaveOut)"
 
-#: /home/claude/work/bot/session_gui.py:2033
+#: D:/TTMediaBot/bot/session_gui.py:2079
 msgid "Default Sound System"
 msgstr "Hệ thống âm thanh mặc định"
 
-#: /home/claude/work/bot/session_gui.py:2040
+#: D:/TTMediaBot/bot/session_gui.py:2086
 msgid "Sound &System:"
 msgstr "&Hệ thống âm thanh:"
 
-#: /home/claude/work/bot/session_gui.py:2045
+#: D:/TTMediaBot/bot/session_gui.py:2091
 msgid "Sound System"
 msgstr "Hệ thống âm thanh"
 
-#: /home/claude/work/bot/session_gui.py:2065
+#: D:/TTMediaBot/bot/session_gui.py:2111
 msgid "&Input Device (Microphone / Computer Audio / VAC):"
 msgstr "Thiết bị đầu &vào (Micro / Âm thanh máy tính / VAC):"
 
-#: /home/claude/work/bot/session_gui.py:2067
+#: D:/TTMediaBot/bot/session_gui.py:2113
 msgid "Input Device"
 msgstr "Thiết bị đầu vào"
 
-#: /home/claude/work/bot/session_gui.py:2074
+#: D:/TTMediaBot/bot/session_gui.py:2120
 msgid "&Output Device (Headphones / Speakers):"
 msgstr "Thiết bị đầu &ra (Tai nghe / Loa):"
 
-#: /home/claude/work/bot/session_gui.py:2076
+#: D:/TTMediaBot/bot/session_gui.py:2122
 msgid "Output Device"
 msgstr "Thiết bị đầu ra"
 
-#: /home/claude/work/bot/session_gui.py:2089
+#: D:/TTMediaBot/bot/session_gui.py:2135
 msgid "&Master Volume:"
 msgstr "&Âm lượng gốc:"
 
-#: /home/claude/work/bot/session_gui.py:2091
+#: D:/TTMediaBot/bot/session_gui.py:2137
 msgid "Master Volume"
 msgstr "Âm lượng gốc"
 
-#: /home/claude/work/bot/session_gui.py:2114
+#: D:/TTMediaBot/bot/session_gui.py:2160
 msgid "Microphone &Volume:"
 msgstr "Âm lượng &micro:"
 
-#: /home/claude/work/bot/session_gui.py:2116
+#: D:/TTMediaBot/bot/session_gui.py:2162
 msgid "Microphone Volume"
 msgstr "Âm lượng micro"
 
-#: /home/claude/work/bot/session_gui.py:2135
+#: D:/TTMediaBot/bot/session_gui.py:2181
 msgid "&Refresh Devices"
 msgstr "&Làm mới thiết bị"
 
-#: /home/claude/work/bot/session_gui.py:2136
+#: D:/TTMediaBot/bot/session_gui.py:2182
 msgid "Refresh Devices"
 msgstr "Làm mới thiết bị"
 
-#: /home/claude/work/bot/session_gui.py:2137
+#: D:/TTMediaBot/bot/session_gui.py:2183
 msgid "Refresh sound devices list if new devices were connected"
 msgstr "Cập nhật danh sách thiết bị âm thanh nếu có thiết bị mới được kết nối"
 
-#: /home/claude/work/bot/session_gui.py:2214
+#: D:/TTMediaBot/bot/session_gui.py:2260
 msgid "Computer Audio / Stereo Mix"
 msgstr "Âm thanh máy tính / Stereo Mix"
 
-#: /home/claude/work/bot/session_gui.py:2216
+#: D:/TTMediaBot/bot/session_gui.py:2262
 msgid "Bot Music Player"
 msgstr "Trình phát nhạc của bot"
 
-#: /home/claude/work/bot/session_gui.py:2218
+#: D:/TTMediaBot/bot/session_gui.py:2264
 msgid "Microphone"
 msgstr "Micro"
 
-#: /home/claude/work/bot/session_gui.py:2246
+#: D:/TTMediaBot/bot/session_gui.py:2292
 msgid "Headphones"
 msgstr "Tai nghe"
 
-#: /home/claude/work/bot/session_gui.py:2248
+#: D:/TTMediaBot/bot/session_gui.py:2294
 msgid "Speakers"
 msgstr "Loa"
 
-#: /home/claude/work/bot/session_gui.py:2327
+#: D:/TTMediaBot/bot/session_gui.py:2373
 msgid "Audio devices list refreshed"
 msgstr "Đã làm mới danh sách thiết bị âm thanh"
 
-#: /home/claude/work/bot/session_gui.py:2391
+#: D:/TTMediaBot/bot/session_gui.py:2437
 msgid "Sound settings saved successfully"
 msgstr "Đã lưu thiết lập âm thanh thành công"
 
-#: /home/claude/work/bot/session_gui.py:2395
+#: D:/TTMediaBot/bot/session_gui.py:2441
 msgid "Failed to save sound settings:"
 msgstr "Không thể lưu thiết lập âm thanh:"
 
-#: /home/claude/work/bot/TeamTalk/__init__.py:204
+#: D:/TTMediaBot/bot/TeamTalk/__init__.py:202
 msgid "Send \"/h\" for help"
 msgstr "Gửi \"/h\" để được hỗ trợ"
 
-#: /home/claude/work/bot/TeamTalk/__init__.py:205
-msgid "Send \"h\" for help"
-msgstr "Gửi \"h\" để xem trợ giúp"
-
-#: /home/claude/work/bot/commands/__init__.py:176
+#: D:/TTMediaBot/bot/commands/__init__.py:177
+#: D:/TTMediaBot/bot/commands/__init__.py:243
 msgid "Unknown command. Send \"/h\" for help."
 msgstr "Lệnh không xác định. Gửi \"/h\" để được hỗ trợ."
 
-#: /home/claude/work/bot/commands/__init__.py:181
-msgid "Unknown command. Send \"h\" for help."
-msgstr "Không có lệnh này. Gửi \"h\" để xem trợ giúp."
-
-#: /home/claude/work/bot/commands/__init__.py:187
-#: /home/claude/work/bot/commands/admin_commands.py:457
-#: /home/claude/work/bot/commands/admin_commands.py:569
-#: /home/claude/work/bot/commands/user_commands.py:872
-#: /home/claude/work/bot/commands/user_commands.py:878
-#: /home/claude/work/bot/commands/user_commands.py:913
-#: /home/claude/work/bot/commands/user_commands.py:1325
-#: /home/claude/work/bot/commands/user_commands.py:1407
-#: /home/claude/work/bot/commands/user_commands.py:1483
-#: /home/claude/work/bot/commands/user_commands.py:1561
-#: /home/claude/work/bot/modules/playlist_uploader.py:134
-#: /home/claude/work/bot/modules/playlist_uploader.py:148
-#: /home/claude/work/bot/modules/uploader.py:91
+#: D:/TTMediaBot/bot/commands/__init__.py:180
+#: D:/TTMediaBot/bot/commands/__init__.py:249
+#: D:/TTMediaBot/bot/commands/admin_commands.py:457
+#: D:/TTMediaBot/bot/commands/admin_commands.py:569
+#: D:/TTMediaBot/bot/commands/user_commands.py:872
+#: D:/TTMediaBot/bot/commands/user_commands.py:878
+#: D:/TTMediaBot/bot/commands/user_commands.py:913
+#: D:/TTMediaBot/bot/commands/user_commands.py:1325
+#: D:/TTMediaBot/bot/commands/user_commands.py:1407
+#: D:/TTMediaBot/bot/commands/user_commands.py:1483
+#: D:/TTMediaBot/bot/commands/user_commands.py:1561
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:134
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:148
+#: D:/TTMediaBot/bot/modules/uploader.py:91
 #, python-brace-format
 msgid "Error: {}"
 msgstr "Lỗi: {}"
 
-#: /home/claude/work/bot/commands/__init__.py:199
+#: D:/TTMediaBot/bot/commands/__init__.py:261
 msgid "You are banned"
 msgstr "Bạn đã bị cấm"
 
-#: /home/claude/work/bot/commands/__init__.py:203
+#: D:/TTMediaBot/bot/commands/__init__.py:265
 msgid "You are not in bot's channel"
 msgstr "Bạn không ở trong kênh của bot"
 
-#: /home/claude/work/bot/commands/__init__.py:207
+#: D:/TTMediaBot/bot/commands/__init__.py:269
 msgid "Bot is locked"
 msgstr "Bot đang bị khóa"
 
-#: /home/claude/work/bot/commands/__init__.py:211
+#: D:/TTMediaBot/bot/commands/__init__.py:273
 msgid "This command is blocked"
 msgstr "Lệnh này đã bị chặn"
 
-#: /home/claude/work/bot/commands/__init__.py:215
-#: /home/claude/work/bot/commands/admin_commands.py:30
-#: /home/claude/work/bot/commands/admin_commands.py:420
-#: /home/claude/work/bot/commands/admin_commands.py:532
-#: /home/claude/work/bot/commands/admin_commands.py:639
-#: /home/claude/work/bot/commands/admin_commands.py:743
+#: D:/TTMediaBot/bot/commands/__init__.py:277
+#: D:/TTMediaBot/bot/commands/admin_commands.py:30
+#: D:/TTMediaBot/bot/commands/admin_commands.py:420
+#: D:/TTMediaBot/bot/commands/admin_commands.py:532
+#: D:/TTMediaBot/bot/commands/admin_commands.py:639
+#: D:/TTMediaBot/bot/commands/admin_commands.py:743
 msgid "Only administrators can use this command"
 msgstr "Chỉ quản trị viên mới dùng được lệnh này"
 
-#: /home/claude/work/bot/commands/__init__.py:240
-#: /home/claude/work/bot/commands/__init__.py:249
-#: /home/claude/work/bot/commands/__init__.py:268
-#: /home/claude/work/bot/commands/__init__.py:274
+#: D:/TTMediaBot/bot/commands/__init__.py:306
+#: D:/TTMediaBot/bot/commands/__init__.py:326
 msgid "Unknown command"
 msgstr "Không có lệnh này"
 
-#: /home/claude/work/bot/commands/admin_commands.py:25
+#: D:/TTMediaBot/bot/commands/admin_commands.py:25
 msgid "Shows administrator commands"
 msgstr "Hiện các lệnh dành cho quản trị viên"
 
-#: /home/claude/work/bot/commands/admin_commands.py:38
+#: D:/TTMediaBot/bot/commands/admin_commands.py:38
 msgid ""
 "+/-COMMAND Blocks or unblocks commands. +COMMAND adds command to the blocklist. "
 "-COMMAND removes from it. Without a command shows the blocklist"
@@ -1556,57 +1521,57 @@ msgstr ""
 "-COMMAND xóa lệnh khỏi danh sách chặn. Không có lệnh nào được nhập sẽ hiển thị "
 "danh sách chặn."
 
-#: /home/claude/work/bot/commands/admin_commands.py:50
-#: /home/claude/work/bot/commands/admin_commands.py:344
-#: /home/claude/work/bot/commands/admin_commands.py:374
-#: /home/claude/work/bot/commands/user_commands.py:585
-#: /home/claude/work/bot/commands/user_commands.py:597
-#: /home/claude/work/bot/commands/user_commands.py:687
-#: /home/claude/work/bot/commands/user_commands.py:1255
-#: /home/claude/work/bot/commands/user_commands.py:1277
-#: /home/claude/work/bot/commands/user_commands.py:1340
+#: D:/TTMediaBot/bot/commands/admin_commands.py:50
+#: D:/TTMediaBot/bot/commands/admin_commands.py:344
+#: D:/TTMediaBot/bot/commands/admin_commands.py:374
+#: D:/TTMediaBot/bot/commands/user_commands.py:585
+#: D:/TTMediaBot/bot/commands/user_commands.py:597
+#: D:/TTMediaBot/bot/commands/user_commands.py:687
+#: D:/TTMediaBot/bot/commands/user_commands.py:1255
+#: D:/TTMediaBot/bot/commands/user_commands.py:1277
+#: D:/TTMediaBot/bot/commands/user_commands.py:1340
 msgid "The list is empty"
 msgstr "Danh sách trống"
 
-#: /home/claude/work/bot/commands/admin_commands.py:55
-#: /home/claude/work/bot/commands/admin_commands.py:326
-#: /home/claude/work/bot/commands/admin_commands.py:358
-#: /home/claude/work/bot/commands/user_commands.py:548
+#: D:/TTMediaBot/bot/commands/admin_commands.py:55
+#: D:/TTMediaBot/bot/commands/admin_commands.py:326
+#: D:/TTMediaBot/bot/commands/admin_commands.py:358
+#: D:/TTMediaBot/bot/commands/user_commands.py:548
 msgid "Added"
 msgstr "Đã thêm"
 
-#: /home/claude/work/bot/commands/admin_commands.py:57
+#: D:/TTMediaBot/bot/commands/admin_commands.py:57
 msgid "This command is already added"
 msgstr "Lệnh này đã có trong danh sách"
 
-#: /home/claude/work/bot/commands/admin_commands.py:63
-#: /home/claude/work/bot/commands/admin_commands.py:332
-#: /home/claude/work/bot/commands/admin_commands.py:364
-#: /home/claude/work/bot/commands/user_commands.py:560
+#: D:/TTMediaBot/bot/commands/admin_commands.py:63
+#: D:/TTMediaBot/bot/commands/admin_commands.py:332
+#: D:/TTMediaBot/bot/commands/admin_commands.py:364
+#: D:/TTMediaBot/bot/commands/user_commands.py:560
 msgid "Deleted"
 msgstr "Đã xóa"
 
-#: /home/claude/work/bot/commands/admin_commands.py:65
+#: D:/TTMediaBot/bot/commands/admin_commands.py:65
 msgid "This command is not blocked"
 msgstr "Lệnh này chưa bị chặn"
 
-#: /home/claude/work/bot/commands/admin_commands.py:73
+#: D:/TTMediaBot/bot/commands/admin_commands.py:73
 msgid "GENDER Changes bot's gender. n neutral, m male, f female"
 msgstr "GIỚI_TÍNH Đổi giới tính của bot. n là trung tính, m là nam, f là nữ"
 
-#: /home/claude/work/bot/commands/admin_commands.py:88
+#: D:/TTMediaBot/bot/commands/admin_commands.py:88
 msgid "LANGUAGE Changes bot's language"
 msgstr "NGÔN_NGỮ Đổi ngôn ngữ của bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:96
+#: D:/TTMediaBot/bot/commands/admin_commands.py:96
 msgid "The language has been changed"
 msgstr "Đã đổi ngôn ngữ"
 
-#: /home/claude/work/bot/commands/admin_commands.py:98
+#: D:/TTMediaBot/bot/commands/admin_commands.py:98
 msgid "Incorrect language"
 msgstr "Ngôn ngữ không hợp lệ"
 
-#: /home/claude/work/bot/commands/admin_commands.py:100
+#: D:/TTMediaBot/bot/commands/admin_commands.py:100
 #, python-brace-format
 msgid ""
 "Current language: {current_language}. Available languages: {available_languages}"
@@ -1614,11 +1579,11 @@ msgstr ""
 "Ngôn ngữ hiện tại: {current_language}. Các ngôn ngữ có thể chọn: "
 "{available_languages}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:111
+#: D:/TTMediaBot/bot/commands/admin_commands.py:111
 msgid "NICKNAME Changes bot's nickname"
 msgstr "BIỆT_DANH Đổi biệt danh của bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:121
+#: D:/TTMediaBot/bot/commands/admin_commands.py:121
 msgid ""
 "r/f Clears bot's cache. r clears recents, f clears favorites, without an option "
 "clears the entire cache"
@@ -1626,19 +1591,19 @@ msgstr ""
 "r/f Xóa dữ liệu lưu tạm của bot. r xóa danh sách nghe gần đây, f xóa danh sách "
 "yêu thích, nếu không ghi gì thì xóa toàn bộ dữ liệu lưu tạm"
 
-#: /home/claude/work/bot/commands/admin_commands.py:130
+#: D:/TTMediaBot/bot/commands/admin_commands.py:130
 msgid "Cache cleared"
 msgstr "Đã xóa dữ liệu lưu tạm"
 
-#: /home/claude/work/bot/commands/admin_commands.py:134
+#: D:/TTMediaBot/bot/commands/admin_commands.py:134
 msgid "Recents cleared"
 msgstr "Đã xóa danh sách nghe gần đây"
 
-#: /home/claude/work/bot/commands/admin_commands.py:138
+#: D:/TTMediaBot/bot/commands/admin_commands.py:138
 msgid "Favorites cleared"
 msgstr "Đã xóa danh sách yêu thích"
 
-#: /home/claude/work/bot/commands/admin_commands.py:144
+#: D:/TTMediaBot/bot/commands/admin_commands.py:144
 msgid ""
 "Join channel. first argument is channel name or id, second argument is password, "
 "split argument \" | \", if password is undefined, don't type second argument"
@@ -1647,57 +1612,57 @@ msgstr ""
 "khẩu, tách hai tham số bằng dấu \" | \". Nếu kênh không có mật khẩu thì không "
 "cần nhập tham số thứ hai"
 
-#: /home/claude/work/bot/commands/admin_commands.py:164
+#: D:/TTMediaBot/bot/commands/admin_commands.py:164
 msgid "This channel does not exist"
 msgstr "Kênh này không tồn tại"
 
-#: /home/claude/work/bot/commands/admin_commands.py:177
+#: D:/TTMediaBot/bot/commands/admin_commands.py:177
 #, python-brace-format
 msgid "Error joining channel: {error}"
 msgstr "Lỗi khi vào kênh: {error}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:226
+#: D:/TTMediaBot/bot/commands/admin_commands.py:226
 msgid "Enables or disables voice transmission"
 msgstr "Bật hoặc tắt việc truyền âm thanh"
 
-#: /home/claude/work/bot/commands/admin_commands.py:233
-#: /home/claude/work/bot/commands/admin_commands.py:235
+#: D:/TTMediaBot/bot/commands/admin_commands.py:233
+#: D:/TTMediaBot/bot/commands/admin_commands.py:235
 msgid "Voice transmission enabled"
 msgstr "Đã bật truyền âm thanh"
 
-#: /home/claude/work/bot/commands/admin_commands.py:240
+#: D:/TTMediaBot/bot/commands/admin_commands.py:240
 msgid "Voice transmission disabled"
 msgstr "Đã tắt truyền âm thanh"
 
-#: /home/claude/work/bot/commands/admin_commands.py:246
+#: D:/TTMediaBot/bot/commands/admin_commands.py:246
 msgid "Locks or unlocks the bot"
 msgstr "Khóa hoặc mở khóa bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:251
+#: D:/TTMediaBot/bot/commands/admin_commands.py:251
 msgid "Locked"
 msgstr "Đã khóa"
 
-#: /home/claude/work/bot/commands/admin_commands.py:253
+#: D:/TTMediaBot/bot/commands/admin_commands.py:253
 msgid "Unlocked"
 msgstr "Đã mở khóa"
 
-#: /home/claude/work/bot/commands/admin_commands.py:260
+#: D:/TTMediaBot/bot/commands/admin_commands.py:260
 msgid "STATUS Changes bot's status"
 msgstr "TRẠNG_THÁI Đổi trạng thái của bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:270
+#: D:/TTMediaBot/bot/commands/admin_commands.py:270
 msgid "Enables or disables event handling"
 msgstr "Bật hoặc tắt việc xử lý sự kiện"
 
-#: /home/claude/work/bot/commands/admin_commands.py:277
+#: D:/TTMediaBot/bot/commands/admin_commands.py:277
 msgid "Event handling is enabled"
 msgstr "Đã bật xử lý sự kiện"
 
-#: /home/claude/work/bot/commands/admin_commands.py:279
+#: D:/TTMediaBot/bot/commands/admin_commands.py:279
 msgid "Event handling is disabled"
 msgstr "Đã tắt xử lý sự kiện"
 
-#: /home/claude/work/bot/commands/admin_commands.py:286
+#: D:/TTMediaBot/bot/commands/admin_commands.py:286
 msgid ""
 "Toggles channel messages. When disabled, notifications are sent privately "
 "instead of public channel"
@@ -1705,11 +1670,11 @@ msgstr ""
 "Bật/tắt tin nhắn kênh. Khi tắt, thông báo sẽ được gửi riêng tư thay vì đến kênh "
 "công khai"
 
-#: /home/claude/work/bot/commands/admin_commands.py:296
+#: D:/TTMediaBot/bot/commands/admin_commands.py:296
 msgid "Public channel messages enabled (bot will announce in channel)."
 msgstr "Đã bật tin nhắn công khai (bot sẽ thông báo trong kênh)."
 
-#: /home/claude/work/bot/commands/admin_commands.py:300
+#: D:/TTMediaBot/bot/commands/admin_commands.py:300
 msgid ""
 "Private messages mode enabled (bot will send notifications privately instead of "
 "public channel)."
@@ -1717,15 +1682,15 @@ msgstr ""
 "Chế độ tin nhắn riêng tư đã được bật (bot sẽ gửi thông báo riêng tư thay vì kênh "
 "công khai)."
 
-#: /home/claude/work/bot/commands/admin_commands.py:308
+#: D:/TTMediaBot/bot/commands/admin_commands.py:308
 msgid "Saves bot's configuration"
 msgstr "Lưu cấu hình của bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:312
+#: D:/TTMediaBot/bot/commands/admin_commands.py:312
 msgid "Configuration saved"
 msgstr "Đã lưu cấu hình"
 
-#: /home/claude/work/bot/commands/admin_commands.py:318
+#: D:/TTMediaBot/bot/commands/admin_commands.py:318
 msgid ""
 "+/-USERNAME Manages a list of administrators. +USERNAME adds a user. -USERNAME "
 "removes it. Without an option shows the list"
@@ -1733,16 +1698,16 @@ msgstr ""
 "+/-USERNAME Quản lý danh sách quản trị viên. +USERNAME thêm người dùng. "
 "-USERNAME xóa người dùng. Nếu không có tùy chọn nào, sẽ hiển thị danh sách."
 
-#: /home/claude/work/bot/commands/admin_commands.py:334
+#: D:/TTMediaBot/bot/commands/admin_commands.py:334
 msgid "This user is not in the admin list"
 msgstr "Người dùng này không có trong danh sách quản trị viên"
 
-#: /home/claude/work/bot/commands/admin_commands.py:341
-#: /home/claude/work/bot/commands/admin_commands.py:371
+#: D:/TTMediaBot/bot/commands/admin_commands.py:341
+#: D:/TTMediaBot/bot/commands/admin_commands.py:371
 msgid "<Anonymous>"
 msgstr "<Ẩn danh>"
 
-#: /home/claude/work/bot/commands/admin_commands.py:350
+#: D:/TTMediaBot/bot/commands/admin_commands.py:350
 msgid ""
 "+/-USERNAME Manages a list of banned users. +USERNAME adds a user. -USERNAME "
 "removes it. Without an option shows the list"
@@ -1750,23 +1715,23 @@ msgstr ""
 "+/-USERNAME Quản lý danh sách người dùng bị cấm. +USERNAME thêm người dùng. "
 "-USERNAME xóa người dùng. Nếu không có tùy chọn nào, sẽ hiển thị danh sách."
 
-#: /home/claude/work/bot/commands/admin_commands.py:366
+#: D:/TTMediaBot/bot/commands/admin_commands.py:366
 msgid "This user is not banned"
 msgstr "Người dùng này không bị cấm"
 
-#: /home/claude/work/bot/commands/admin_commands.py:380
+#: D:/TTMediaBot/bot/commands/admin_commands.py:380
 msgid "Quits the bot"
 msgstr "Tắt bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:389
+#: D:/TTMediaBot/bot/commands/admin_commands.py:389
 msgid "Restarts the bot"
 msgstr "Khởi động lại bot"
 
-#: /home/claude/work/bot/commands/admin_commands.py:404
+#: D:/TTMediaBot/bot/commands/admin_commands.py:404
 msgid "Returns current channel's ID"
 msgstr "Cho biết ID của kênh hiện tại"
 
-#: /home/claude/work/bot/commands/admin_commands.py:413
+#: D:/TTMediaBot/bot/commands/admin_commands.py:413
 msgid ""
 "[QUERY|LINK] Downloads the current track or specified link/query as audio and "
 "saves it to the downloads folder."
@@ -1774,75 +1739,75 @@ msgstr ""
 "[QUERY|LINK] Tải xuống bản nhạc hiện tại hoặc liên kết/từ khóa được chỉ định "
 "dưới dạng âm thanh và lưu vào thư mục tải xuống."
 
-#: /home/claude/work/bot/commands/admin_commands.py:428
+#: D:/TTMediaBot/bot/commands/admin_commands.py:428
 msgid "Searching and downloading audio..."
 msgstr "Đang tìm kiếm và tải xuống âm thanh..."
 
-#: /home/claude/work/bot/commands/admin_commands.py:438
+#: D:/TTMediaBot/bot/commands/admin_commands.py:438
 msgid "Downloading audio..."
 msgstr "Đang tải xuống âm thanh..."
 
-#: /home/claude/work/bot/commands/admin_commands.py:440
-#: /home/claude/work/bot/commands/admin_commands.py:467
-#: /home/claude/work/bot/commands/admin_commands.py:552
-#: /home/claude/work/bot/commands/admin_commands.py:579
-#: /home/claude/work/bot/commands/user_commands.py:707
-#: /home/claude/work/bot/commands/user_commands.py:728
+#: D:/TTMediaBot/bot/commands/admin_commands.py:440
+#: D:/TTMediaBot/bot/commands/admin_commands.py:467
+#: D:/TTMediaBot/bot/commands/admin_commands.py:552
+#: D:/TTMediaBot/bot/commands/admin_commands.py:579
+#: D:/TTMediaBot/bot/commands/user_commands.py:707
+#: D:/TTMediaBot/bot/commands/user_commands.py:728
 msgid "Live streams cannot be downloaded"
 msgstr "Không tải được nội dung phát trực tiếp"
 
-#: /home/claude/work/bot/commands/admin_commands.py:442
-#: /home/claude/work/bot/commands/admin_commands.py:554
-#: /home/claude/work/bot/commands/user_commands.py:153
-#: /home/claude/work/bot/commands/user_commands.py:177
-#: /home/claude/work/bot/commands/user_commands.py:210
-#: /home/claude/work/bot/commands/user_commands.py:232
-#: /home/claude/work/bot/commands/user_commands.py:262
-#: /home/claude/work/bot/commands/user_commands.py:278
-#: /home/claude/work/bot/commands/user_commands.py:290
-#: /home/claude/work/bot/commands/user_commands.py:307
-#: /home/claude/work/bot/commands/user_commands.py:451
-#: /home/claude/work/bot/commands/user_commands.py:467
-#: /home/claude/work/bot/commands/user_commands.py:478
-#: /home/claude/work/bot/commands/user_commands.py:550
-#: /home/claude/work/bot/commands/user_commands.py:568
-#: /home/claude/work/bot/commands/user_commands.py:614
-#: /home/claude/work/bot/commands/user_commands.py:648
-#: /home/claude/work/bot/commands/user_commands.py:709
-#: /home/claude/work/bot/commands/user_commands.py:730
-#: /home/claude/work/bot/commands/user_commands.py:1062
-#: /home/claude/work/bot/commands/user_commands.py:1664
-#: /home/claude/work/bot/commands/user_commands.py:1795
-#: /home/claude/work/bot/commands/user_commands.py:1813
-#: /home/claude/work/bot/commands/user_commands.py:1888
-#: /home/claude/work/bot/commands/user_commands.py:2067
+#: D:/TTMediaBot/bot/commands/admin_commands.py:442
+#: D:/TTMediaBot/bot/commands/admin_commands.py:554
+#: D:/TTMediaBot/bot/commands/user_commands.py:153
+#: D:/TTMediaBot/bot/commands/user_commands.py:177
+#: D:/TTMediaBot/bot/commands/user_commands.py:210
+#: D:/TTMediaBot/bot/commands/user_commands.py:232
+#: D:/TTMediaBot/bot/commands/user_commands.py:262
+#: D:/TTMediaBot/bot/commands/user_commands.py:278
+#: D:/TTMediaBot/bot/commands/user_commands.py:290
+#: D:/TTMediaBot/bot/commands/user_commands.py:307
+#: D:/TTMediaBot/bot/commands/user_commands.py:451
+#: D:/TTMediaBot/bot/commands/user_commands.py:467
+#: D:/TTMediaBot/bot/commands/user_commands.py:478
+#: D:/TTMediaBot/bot/commands/user_commands.py:550
+#: D:/TTMediaBot/bot/commands/user_commands.py:568
+#: D:/TTMediaBot/bot/commands/user_commands.py:614
+#: D:/TTMediaBot/bot/commands/user_commands.py:648
+#: D:/TTMediaBot/bot/commands/user_commands.py:709
+#: D:/TTMediaBot/bot/commands/user_commands.py:730
+#: D:/TTMediaBot/bot/commands/user_commands.py:1062
+#: D:/TTMediaBot/bot/commands/user_commands.py:1664
+#: D:/TTMediaBot/bot/commands/user_commands.py:1795
+#: D:/TTMediaBot/bot/commands/user_commands.py:1813
+#: D:/TTMediaBot/bot/commands/user_commands.py:1888
+#: D:/TTMediaBot/bot/commands/user_commands.py:2067
 msgid "Nothing is playing"
 msgstr "Hiện không có bài nào đang phát"
 
-#: /home/claude/work/bot/commands/admin_commands.py:449
-#: /home/claude/work/bot/commands/admin_commands.py:561
-#: /home/claude/work/bot/commands/user_commands.py:67
-#: /home/claude/work/bot/commands/user_commands.py:142
-#: /home/claude/work/bot/commands/user_commands.py:807
-#: /home/claude/work/bot/commands/user_commands.py:911
-#: /home/claude/work/bot/commands/user_commands.py:946
-#: /home/claude/work/bot/commands/user_commands.py:1317
-#: /home/claude/work/bot/commands/user_commands.py:1850
+#: D:/TTMediaBot/bot/commands/admin_commands.py:449
+#: D:/TTMediaBot/bot/commands/admin_commands.py:561
+#: D:/TTMediaBot/bot/commands/user_commands.py:67
+#: D:/TTMediaBot/bot/commands/user_commands.py:142
+#: D:/TTMediaBot/bot/commands/user_commands.py:807
+#: D:/TTMediaBot/bot/commands/user_commands.py:911
+#: D:/TTMediaBot/bot/commands/user_commands.py:946
+#: D:/TTMediaBot/bot/commands/user_commands.py:1317
+#: D:/TTMediaBot/bot/commands/user_commands.py:1850
 msgid "Nothing is found for your query"
 msgstr "Không tìm thấy kết quả nào cho từ khóa của bạn"
 
-#: /home/claude/work/bot/commands/admin_commands.py:476
-#: /home/claude/work/bot/commands/admin_commands.py:588
+#: D:/TTMediaBot/bot/commands/admin_commands.py:476
+#: D:/TTMediaBot/bot/commands/admin_commands.py:588
 msgid "Error: File not found."
 msgstr "Lỗi: Không tìm thấy tệp."
 
-#: /home/claude/work/bot/commands/admin_commands.py:495
-#: /home/claude/work/bot/commands/admin_commands.py:607
-#: /home/claude/work/bot/modules/uploader.py:64
+#: D:/TTMediaBot/bot/commands/admin_commands.py:495
+#: D:/TTMediaBot/bot/commands/admin_commands.py:607
+#: D:/TTMediaBot/bot/modules/uploader.py:64
 msgid "Error: Downloaded file not found."
 msgstr "Lỗi: Không tìm thấy tệp đã tải."
 
-#: /home/claude/work/bot/commands/admin_commands.py:507
+#: D:/TTMediaBot/bot/commands/admin_commands.py:507
 #, python-brace-format
 msgid ""
 "Audio downloaded successfully: {file_name}\n"
@@ -1851,13 +1816,13 @@ msgstr ""
 "Tệp âm thanh đã được tải xuống thành công: {file_name}\n"
 "Đã lưu vào: {path}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:515
-#: /home/claude/work/bot/commands/admin_commands.py:622
+#: D:/TTMediaBot/bot/commands/admin_commands.py:515
+#: D:/TTMediaBot/bot/commands/admin_commands.py:622
 #, python-brace-format
 msgid "Error downloading {name}: {error}"
 msgstr "Lỗi khi tải xuống {name}: {error}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:525
+#: D:/TTMediaBot/bot/commands/admin_commands.py:525
 msgid ""
 "[QUERY|LINK] Downloads the current track or specified link/query as video and "
 "saves it to the downloads folder."
@@ -1865,16 +1830,16 @@ msgstr ""
 "[QUERY|LINK] Tải xuống bản nhạc hiện tại hoặc liên kết/từ khóa được chỉ định "
 "dưới dạng video và lưu vào thư mục tải xuống."
 
-#: /home/claude/work/bot/commands/admin_commands.py:540
+#: D:/TTMediaBot/bot/commands/admin_commands.py:540
 msgid "Searching and downloading video..."
 msgstr "Đang tìm kiếm và tải xuống video..."
 
-#: /home/claude/work/bot/commands/admin_commands.py:550
-#: /home/claude/work/bot/commands/user_commands.py:726
+#: D:/TTMediaBot/bot/commands/admin_commands.py:550
+#: D:/TTMediaBot/bot/commands/user_commands.py:726
 msgid "Downloading video..."
 msgstr "Đang tải video..."
 
-#: /home/claude/work/bot/commands/admin_commands.py:614
+#: D:/TTMediaBot/bot/commands/admin_commands.py:614
 #, python-brace-format
 msgid ""
 "Video downloaded successfully: {file_name}\n"
@@ -1883,20 +1848,20 @@ msgstr ""
 "Video đã được tải xuống thành công: {file_name}\n"
 "Đã lưu vào: {path}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:632
+#: D:/TTMediaBot/bot/commands/admin_commands.py:632
 msgid "FILE_PATH Uploads a local file to the current TeamTalk channel"
 msgstr "ĐƯỜNG_DẪN_TỆP Tải lên một tệp cục bộ vào kênh TeamTalk hiện tại"
 
-#: /home/claude/work/bot/commands/admin_commands.py:642
+#: D:/TTMediaBot/bot/commands/admin_commands.py:642
 msgid "Error: Please specify the path of the file to upload."
 msgstr "Lỗi: Vui lòng chỉ định đường dẫn của tệp cần tải lên."
 
-#: /home/claude/work/bot/commands/admin_commands.py:646
+#: D:/TTMediaBot/bot/commands/admin_commands.py:646
 #, python-brace-format
 msgid "Error: File not found at '{path}'."
 msgstr "Lỗi: Không tìm thấy tệp tại '{path}'."
 
-#: /home/claude/work/bot/commands/admin_commands.py:650
+#: D:/TTMediaBot/bot/commands/admin_commands.py:650
 msgid ""
 "Error: The specified path is a folder, not a file. Please provide a direct file "
 "path."
@@ -1904,87 +1869,87 @@ msgstr ""
 "Lỗi: Đường dẫn được chỉ định là thư mục, không phải tệp. Vui lòng cung cấp đường "
 "dẫn trực tiếp đến tệp."
 
-#: /home/claude/work/bot/commands/admin_commands.py:654
+#: D:/TTMediaBot/bot/commands/admin_commands.py:654
 msgid "Error: The specified path is not a valid file."
 msgstr "Lỗi: Đường dẫn được chỉ định không phải là một tệp hợp lệ."
 
-#: /home/claude/work/bot/commands/admin_commands.py:656
+#: D:/TTMediaBot/bot/commands/admin_commands.py:656
 #, python-brace-format
 msgid "Error: Cannot read file '{path}'. Permission denied."
 msgstr "Lỗi: Không thể đọc tệp '{path}'. Quyền truy cập bị từ chối."
 
-#: /home/claude/work/bot/commands/admin_commands.py:660
-#: /home/claude/work/bot/commands/admin_commands.py:746
+#: D:/TTMediaBot/bot/commands/admin_commands.py:660
+#: D:/TTMediaBot/bot/commands/admin_commands.py:746
 msgid "Error: Bot is not currently in any channel."
 msgstr "Lỗi: Bot hiện không tham gia bất kỳ kênh nào."
 
-#: /home/claude/work/bot/commands/admin_commands.py:671
+#: D:/TTMediaBot/bot/commands/admin_commands.py:671
 #, python-brace-format
 msgid "Uploading file: {file_name}..."
 msgstr "Đang tải tệp lên: {file_name}..."
 
-#: /home/claude/work/bot/commands/admin_commands.py:702
-#: /home/claude/work/bot/commands/admin_commands.py:728
+#: D:/TTMediaBot/bot/commands/admin_commands.py:702
+#: D:/TTMediaBot/bot/commands/admin_commands.py:728
 #, python-brace-format
 msgid "Error uploading file: {error}"
 msgstr "Lỗi khi tải tệp lên: {error}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:720
+#: D:/TTMediaBot/bot/commands/admin_commands.py:720
 #, python-brace-format
 msgid "File uploaded successfully: {file_name} ({size})"
 msgstr "Tệp đã được tải lên thành công: {file_name} ({size})"
 
-#: /home/claude/work/bot/commands/admin_commands.py:736
+#: D:/TTMediaBot/bot/commands/admin_commands.py:736
 msgid "[FILE_NAME] Deletes a specific file or all files in the current channel"
 msgstr "[FILE_NAME] Xóa một tệp cụ thể hoặc tất cả các tệp trong kênh hiện tại"
 
-#: /home/claude/work/bot/commands/admin_commands.py:751
+#: D:/TTMediaBot/bot/commands/admin_commands.py:751
 msgid "No files found in the current channel."
 msgstr "Không tìm thấy tệp nào trong kênh hiện tại."
 
-#: /home/claude/work/bot/commands/admin_commands.py:766
+#: D:/TTMediaBot/bot/commands/admin_commands.py:766
 #, python-brace-format
 msgid "Error: File '{name}' not found in the current channel."
 msgstr "Lỗi: Không tìm thấy tệp '{name}' trong kênh hiện tại."
 
-#: /home/claude/work/bot/commands/admin_commands.py:784
+#: D:/TTMediaBot/bot/commands/admin_commands.py:784
 #, python-brace-format
 msgid "Error deleting file '{name}'."
 msgstr "Lỗi khi xóa tệp '{name}'."
 
-#: /home/claude/work/bot/commands/admin_commands.py:788
+#: D:/TTMediaBot/bot/commands/admin_commands.py:788
 #, python-brace-format
 msgid "Successfully deleted file: {name}"
 msgstr "Đã xóa tệp thành công: {name}"
 
-#: /home/claude/work/bot/commands/admin_commands.py:792
+#: D:/TTMediaBot/bot/commands/admin_commands.py:792
 #, python-brace-format
 msgid "Successfully deleted {count} file(s) matching '{name}'."
 msgstr "Đã xóa thành công {count} tệp khớp với '{name}'."
 
-#: /home/claude/work/bot/commands/admin_commands.py:811
+#: D:/TTMediaBot/bot/commands/admin_commands.py:811
 #, python-brace-format
 msgid "Successfully deleted all {count} file(s) from the channel."
 msgstr "Đã xóa thành công tất cả {count} tệp khỏi kênh."
 
-#: /home/claude/work/bot/commands/admin_commands.py:815
+#: D:/TTMediaBot/bot/commands/admin_commands.py:815
 #, python-brace-format
 msgid "Deleted {deleted} file(s), failed to delete {failed} file(s)."
 msgstr "Đã xóa {deleted} tệp, không thể xóa {failed} tệp."
 
-#: /home/claude/work/bot/commands/command.py:30
+#: D:/TTMediaBot/bot/commands/command.py:30
 msgid "help text not found"
 msgstr "không tìm thấy nội dung trợ giúp"
 
-#: /home/claude/work/bot/commands/user_commands.py:25
+#: D:/TTMediaBot/bot/commands/user_commands.py:25
 msgid "Shows command help"
 msgstr "Xem hướng dẫn của một lệnh"
 
-#: /home/claude/work/bot/commands/user_commands.py:34
+#: D:/TTMediaBot/bot/commands/user_commands.py:34
 msgid "Shows information about the bot"
 msgstr "Xem thông tin về bot"
 
-#: /home/claude/work/bot/commands/user_commands.py:43
+#: D:/TTMediaBot/bot/commands/user_commands.py:43
 msgid ""
 "[QUERY|URL|PATH] Plays tracks found for a query, URL, or local path. If no query "
 "is given, plays or pauses current track. When search results mode (sr) is "
@@ -1995,86 +1960,86 @@ msgstr ""
 "bản nhạc hiện tại. Khi chế độ kết quả tìm kiếm (sr) được kích hoạt, sẽ hiển thị "
 "một danh sách được đánh số thay vì danh sách thông thường"
 
-#: /home/claude/work/bot/commands/user_commands.py:60
+#: D:/TTMediaBot/bot/commands/user_commands.py:60
 msgid "Loading URL / playlist..."
 msgstr "Đang tải link / danh sách phát..."
 
-#: /home/claude/work/bot/commands/user_commands.py:72
+#: D:/TTMediaBot/bot/commands/user_commands.py:72
 #, python-brace-format
 msgid "{nickname} requested playing from a URL ({count} tracks)"
 msgstr "{nickname} đã yêu cầu phát từ một link ({count} bài)"
 
-#: /home/claude/work/bot/commands/user_commands.py:79
+#: D:/TTMediaBot/bot/commands/user_commands.py:79
 #, python-brace-format
 msgid "Loaded {count} tracks"
 msgstr "Đã tải {count} bài"
 
-#: /home/claude/work/bot/commands/user_commands.py:84
-#: /home/claude/work/bot/commands/user_commands.py:95
-#: /home/claude/work/bot/commands/user_commands.py:138
-#: /home/claude/work/bot/commands/user_commands.py:258
-#: /home/claude/work/bot/commands/user_commands.py:284
-#: /home/claude/work/bot/commands/user_commands.py:301
-#: /home/claude/work/bot/commands/user_commands.py:447
-#: /home/claude/work/bot/commands/user_commands.py:917
-#: /home/claude/work/bot/commands/user_commands.py:965
-#: /home/claude/work/bot/commands/user_commands.py:1075
-#: /home/claude/work/bot/commands/user_commands.py:1163
+#: D:/TTMediaBot/bot/commands/user_commands.py:84
+#: D:/TTMediaBot/bot/commands/user_commands.py:95
+#: D:/TTMediaBot/bot/commands/user_commands.py:138
+#: D:/TTMediaBot/bot/commands/user_commands.py:258
+#: D:/TTMediaBot/bot/commands/user_commands.py:284
+#: D:/TTMediaBot/bot/commands/user_commands.py:301
+#: D:/TTMediaBot/bot/commands/user_commands.py:447
+#: D:/TTMediaBot/bot/commands/user_commands.py:917
+#: D:/TTMediaBot/bot/commands/user_commands.py:965
+#: D:/TTMediaBot/bot/commands/user_commands.py:1075
+#: D:/TTMediaBot/bot/commands/user_commands.py:1163
 #, python-brace-format
 msgid "Playing {}"
 msgstr "Đang phát {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:90
-#: /home/claude/work/bot/commands/user_commands.py:133
+#: D:/TTMediaBot/bot/commands/user_commands.py:90
+#: D:/TTMediaBot/bot/commands/user_commands.py:133
 #, python-brace-format
 msgid "{nickname} requested {request}"
 msgstr "{nickname} đã yêu cầu {request}"
 
-#: /home/claude/work/bot/commands/user_commands.py:99
+#: D:/TTMediaBot/bot/commands/user_commands.py:99
 msgid "Incorrect protocol"
 msgstr "Giao thức của link không hợp lệ"
 
-#: /home/claude/work/bot/commands/user_commands.py:101
+#: D:/TTMediaBot/bot/commands/user_commands.py:101
 msgid "Cannot process stream URL"
 msgstr "Không xử lý được link phát này"
 
-#: /home/claude/work/bot/commands/user_commands.py:103
+#: D:/TTMediaBot/bot/commands/user_commands.py:103
 msgid "The path cannot be found"
 msgstr "Không tìm thấy đường dẫn"
 
-#: /home/claude/work/bot/commands/user_commands.py:106
-#: /home/claude/work/bot/commands/user_commands.py:799
-#: /home/claude/work/bot/commands/user_commands.py:939
+#: D:/TTMediaBot/bot/commands/user_commands.py:106
+#: D:/TTMediaBot/bot/commands/user_commands.py:799
+#: D:/TTMediaBot/bot/commands/user_commands.py:939
 msgid "Searching..."
 msgstr "Đang tìm kiếm..."
 
-#: /home/claude/work/bot/commands/user_commands.py:115
+#: D:/TTMediaBot/bot/commands/user_commands.py:115
 msgid "Search results:"
 msgstr "Kết quả tìm kiếm:"
 
-#: /home/claude/work/bot/commands/user_commands.py:118
+#: D:/TTMediaBot/bot/commands/user_commands.py:118
 msgid "Use 'sl NUMBER' to select a track"
 msgstr "Dùng 'sl SỐ' để chọn một bài"
 
-#: /home/claude/work/bot/commands/user_commands.py:144
-#: /home/claude/work/bot/commands/user_commands.py:948
+#: D:/TTMediaBot/bot/commands/user_commands.py:144
+#: D:/TTMediaBot/bot/commands/user_commands.py:948
 msgid "The selected service is currently unavailable"
 msgstr "Dịch vụ đã chọn hiện không dùng được"
 
-#: /home/claude/work/bot/commands/user_commands.py:159
+#: D:/TTMediaBot/bot/commands/user_commands.py:159
 msgid "Stops playback"
 msgstr "Dừng phát nhạc"
 
-#: /home/claude/work/bot/commands/user_commands.py:166
+#: D:/TTMediaBot/bot/commands/user_commands.py:166
 #, python-brace-format
 msgid "{nickname} stopped playback"
 msgstr "{nickname} đã dừng phát nhạc"
 
-#: /home/claude/work/bot/commands/user_commands.py:173
+#: D:/TTMediaBot/bot/commands/user_commands.py:173
 msgid "Playback stopped"
 msgstr "Đã dừng phát nhạc"
 
-#: /home/claude/work/bot/commands/user_commands.py:183
+#: D:/TTMediaBot/bot/commands/user_commands.py:183
 #, python-brace-format
 msgid ""
 "VOLUME Sets the volume to a value between 0 and {max_volume}. If no volume is "
@@ -2083,60 +2048,60 @@ msgstr ""
 "ÂM_LƯỢNG Đặt âm lượng từ 0 đến {max_volume}. Nếu không ghi, sẽ hiện mức âm lượng "
 "hiện tại"
 
-#: /home/claude/work/bot/commands/user_commands.py:204
+#: D:/TTMediaBot/bot/commands/user_commands.py:204
 #, python-brace-format
 msgid "STEP Seeks current track backward. the default step is {seek_step} seconds"
 msgstr "SỐ_GIÂY Tua lùi bài hiện tại. Nếu không ghi, mặc định tua {seek_step} giây"
 
-#: /home/claude/work/bot/commands/user_commands.py:226
+#: D:/TTMediaBot/bot/commands/user_commands.py:226
 #, python-brace-format
 msgid "STEP Seeks current track forward. the default step is {seek_step} seconds"
 msgstr "SỐ_GIÂY Tua tới bài hiện tại. Nếu không ghi, mặc định tua {seek_step} giây"
 
-#: /home/claude/work/bot/commands/user_commands.py:248
+#: D:/TTMediaBot/bot/commands/user_commands.py:248
 msgid ""
 "[NUMBER|?] Plays next track, jumps to track number, or shows current position "
 "with ?"
 msgstr ""
 "[SỐ|?] Phát bài kế tiếp, nhảy đến bài theo số, hoặc ghi ? để xem vị trí hiện tại?"
 
-#: /home/claude/work/bot/commands/user_commands.py:270
-#: /home/claude/work/bot/commands/user_commands.py:459
+#: D:/TTMediaBot/bot/commands/user_commands.py:270
+#: D:/TTMediaBot/bot/commands/user_commands.py:459
 msgid "Incorrect number"
 msgstr "Số không hợp lệ"
 
-#: /home/claude/work/bot/commands/user_commands.py:272
-#: /home/claude/work/bot/commands/user_commands.py:461
-#: /home/claude/work/bot/commands/user_commands.py:474
+#: D:/TTMediaBot/bot/commands/user_commands.py:272
+#: D:/TTMediaBot/bot/commands/user_commands.py:461
+#: D:/TTMediaBot/bot/commands/user_commands.py:474
 #, python-brace-format
 msgid "Playing {} {}"
 msgstr "Đang phát {} {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:276
-#: /home/claude/work/bot/commands/user_commands.py:465
-#: /home/claude/work/bot/commands/user_commands.py:562
-#: /home/claude/work/bot/commands/user_commands.py:595
-#: /home/claude/work/bot/commands/user_commands.py:668
-#: /home/claude/work/bot/commands/user_commands.py:1030
-#: /home/claude/work/bot/commands/user_commands.py:1147
-#: /home/claude/work/bot/commands/user_commands.py:1284
+#: D:/TTMediaBot/bot/commands/user_commands.py:276
+#: D:/TTMediaBot/bot/commands/user_commands.py:465
+#: D:/TTMediaBot/bot/commands/user_commands.py:562
+#: D:/TTMediaBot/bot/commands/user_commands.py:595
+#: D:/TTMediaBot/bot/commands/user_commands.py:668
+#: D:/TTMediaBot/bot/commands/user_commands.py:1030
+#: D:/TTMediaBot/bot/commands/user_commands.py:1147
+#: D:/TTMediaBot/bot/commands/user_commands.py:1284
 msgid "Out of list"
 msgstr "Hết danh sách"
 
-#: /home/claude/work/bot/commands/user_commands.py:288
-#: /home/claude/work/bot/commands/user_commands.py:1079
+#: D:/TTMediaBot/bot/commands/user_commands.py:288
+#: D:/TTMediaBot/bot/commands/user_commands.py:1079
 msgid "No next track"
 msgstr "Không có bài kế tiếp"
 
-#: /home/claude/work/bot/commands/user_commands.py:296
+#: D:/TTMediaBot/bot/commands/user_commands.py:296
 msgid "Plays previous track"
 msgstr "Phát bài trước đó"
 
-#: /home/claude/work/bot/commands/user_commands.py:305
+#: D:/TTMediaBot/bot/commands/user_commands.py:305
 msgid "No previous track"
 msgstr "Không có bài trước đó"
 
-#: /home/claude/work/bot/commands/user_commands.py:313
+#: D:/TTMediaBot/bot/commands/user_commands.py:313
 msgid ""
 "MODE Sets the playback mode. If no mode is specified, the current mode and a "
 "list of modes are displayed"
@@ -2144,27 +2109,27 @@ msgstr ""
 "CHẾ_ĐỘ Chọn chế độ phát nhạc. Nếu không ghi chế độ, sẽ hiện chế độ hiện tại và "
 "danh sách các chế độ"
 
-#: /home/claude/work/bot/commands/user_commands.py:319
+#: D:/TTMediaBot/bot/commands/user_commands.py:319
 msgid "Single Track"
 msgstr "Phát một bài"
 
-#: /home/claude/work/bot/commands/user_commands.py:320
+#: D:/TTMediaBot/bot/commands/user_commands.py:320
 msgid "Repeat Track"
 msgstr "Lặp lại một bài"
 
-#: /home/claude/work/bot/commands/user_commands.py:321
+#: D:/TTMediaBot/bot/commands/user_commands.py:321
 msgid "Track list"
 msgstr "Phát hết danh sách"
 
-#: /home/claude/work/bot/commands/user_commands.py:322
+#: D:/TTMediaBot/bot/commands/user_commands.py:322
 msgid "Repeat track list"
 msgstr "Lặp lại danh sách"
 
-#: /home/claude/work/bot/commands/user_commands.py:323
+#: D:/TTMediaBot/bot/commands/user_commands.py:323
 msgid "Random"
 msgstr "Ngẫu nhiên"
 
-#: /home/claude/work/bot/commands/user_commands.py:325
+#: D:/TTMediaBot/bot/commands/user_commands.py:325
 #, python-brace-format
 msgid ""
 "Current mode: {current_mode}\n"
@@ -2173,16 +2138,16 @@ msgstr ""
 "Chế độ hiện tại: {current_mode}\n"
 "{modes}"
 
-#: /home/claude/work/bot/commands/user_commands.py:344
+#: D:/TTMediaBot/bot/commands/user_commands.py:344
 #, python-brace-format
 msgid "Current mode: {mode}"
 msgstr "Chế độ hiện tại: {mode}"
 
-#: /home/claude/work/bot/commands/user_commands.py:348
+#: D:/TTMediaBot/bot/commands/user_commands.py:348
 msgid "Incorrect mode"
 msgstr "Chế độ không hợp lệ"
 
-#: /home/claude/work/bot/commands/user_commands.py:356
+#: D:/TTMediaBot/bot/commands/user_commands.py:356
 msgid ""
 "SERVICE Selects the service to play from, sv SERVICE h returns additional help. "
 "If no service is specified, the current service and a list of available services "
@@ -2191,7 +2156,7 @@ msgstr ""
 "DỊCH_VỤ Chọn dịch vụ để phát nhạc. Gửi sv DỊCH_VỤ h để xem hướng dẫn thêm. Nếu "
 "không ghi dịch vụ, sẽ hiện dịch vụ hiện tại và danh sách các dịch vụ có thể chọn"
 
-#: /home/claude/work/bot/commands/user_commands.py:365
+#: D:/TTMediaBot/bot/commands/user_commands.py:365
 #, python-brace-format
 msgid ""
 "Unknown service.\n"
@@ -2200,7 +2165,7 @@ msgstr ""
 "Không có dịch vụ này.\n"
 "{}"
 
-#: /home/claude/work/bot/commands/user_commands.py:373
+#: D:/TTMediaBot/bot/commands/user_commands.py:373
 #, python-brace-format
 msgid ""
 "Current service: {}\n"
@@ -2209,12 +2174,12 @@ msgstr ""
 "Dịch vụ hiện tại: {}\n"
 "Cảnh báo: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:376
+#: D:/TTMediaBot/bot/commands/user_commands.py:376
 #, python-brace-format
 msgid "Current service: {}"
 msgstr "Dịch vụ hiện tại: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:381
+#: D:/TTMediaBot/bot/commands/user_commands.py:381
 #, python-brace-format
 msgid ""
 "Error: {error}\n"
@@ -2223,26 +2188,26 @@ msgstr ""
 "Lỗi: {error}\n"
 "{service} đang bị tắt"
 
-#: /home/claude/work/bot/commands/user_commands.py:388
+#: D:/TTMediaBot/bot/commands/user_commands.py:388
 #, python-brace-format
 msgid "{service} is disabled"
 msgstr "{service} đang bị tắt"
 
-#: /home/claude/work/bot/commands/user_commands.py:395
+#: D:/TTMediaBot/bot/commands/user_commands.py:395
 msgid "This service has no additional help"
 msgstr "Dịch vụ này không có hướng dẫn thêm"
 
-#: /home/claude/work/bot/commands/user_commands.py:413
+#: D:/TTMediaBot/bot/commands/user_commands.py:413
 #, python-brace-format
 msgid "{} (Error)"
 msgstr "{} (Lỗi)"
 
-#: /home/claude/work/bot/commands/user_commands.py:417
+#: D:/TTMediaBot/bot/commands/user_commands.py:417
 #, python-brace-format
 msgid "{} (Warning: {})"
 msgstr "{} (Cảnh báo: {})"
 
-#: /home/claude/work/bot/commands/user_commands.py:423
+#: D:/TTMediaBot/bot/commands/user_commands.py:423
 #, python-brace-format
 msgid ""
 "Current service: {current_service}\n"
@@ -2255,23 +2220,23 @@ msgstr ""
 "{available_services}\n"
 "Gửi sv DỊCH_VỤ h để xem hướng dẫn thêm"
 
-#: /home/claude/work/bot/commands/user_commands.py:435
+#: D:/TTMediaBot/bot/commands/user_commands.py:435
 msgid "[NUMBER|?] Selects track by number, or shows current position with ?"
 msgstr "[SỐ|?] Chọn bài theo số, hoặc ghi ? để xem vị trí hiện tại?"
 
-#: /home/claude/work/bot/commands/user_commands.py:484
+#: D:/TTMediaBot/bot/commands/user_commands.py:484
 msgid ""
 "SPEED Sets playback speed from 0.25 to 4. If no speed is given, shows current "
 "speed"
 msgstr ""
 "TỐC_ĐỘ Chỉnh tốc độ phát từ 0.25 đến 4. Nếu không ghi số, sẽ hiện tốc độ hiện tại"
 
-#: /home/claude/work/bot/commands/user_commands.py:490
+#: D:/TTMediaBot/bot/commands/user_commands.py:490
 #, python-brace-format
 msgid "Current rate: {}"
 msgstr "Tốc độ hiện tại: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:503
+#: D:/TTMediaBot/bot/commands/user_commands.py:503
 msgid ""
 "SEMITONES Sets playback pitch from -12 to 12 semitones. If no pitch is given, "
 "shows current pitch"
@@ -2279,12 +2244,12 @@ msgstr ""
 "NỬA_CUNG Chỉnh cao độ (độ trầm bổng) từ -12 đến 12 nửa cung. Nếu không ghi số, "
 "sẽ hiện cao độ hiện tại"
 
-#: /home/claude/work/bot/commands/user_commands.py:509
+#: D:/TTMediaBot/bot/commands/user_commands.py:509
 #, python-brace-format
 msgid "Current pitch: {}"
 msgstr "Cao độ hiện tại: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:522
+#: D:/TTMediaBot/bot/commands/user_commands.py:522
 msgid ""
 "+/-NUMBER Manages favorite tracks. + adds the current track to favorites. - "
 "removes a track requested from favorites. If a number is specified after +/-, "
@@ -2294,40 +2259,40 @@ msgstr ""
 "thích. Dấu - xóa bài khỏi danh sách yêu thích. Nếu ghi số sau dấu +/-, sẽ thêm "
 "hoặc xóa bài có số đó"
 
-#: /home/claude/work/bot/commands/user_commands.py:528
-#: /home/claude/work/bot/commands/user_commands.py:1877
-#: /home/claude/work/bot/commands/user_commands.py:1897
-#: /home/claude/work/bot/commands/user_commands.py:1922
+#: D:/TTMediaBot/bot/commands/user_commands.py:528
+#: D:/TTMediaBot/bot/commands/user_commands.py:1877
+#: D:/TTMediaBot/bot/commands/user_commands.py:1897
+#: D:/TTMediaBot/bot/commands/user_commands.py:1922
 msgid "This command is not available for guest users"
 msgstr "Lệnh này không dành cho người dùng khách"
 
-#: /home/claude/work/bot/commands/user_commands.py:566
+#: D:/TTMediaBot/bot/commands/user_commands.py:566
 msgid "This track is not in favorites"
 msgstr "Bài này không có trong danh sách yêu thích"
 
-#: /home/claude/work/bot/commands/user_commands.py:575
-#: /home/claude/work/bot/commands/user_commands.py:674
+#: D:/TTMediaBot/bot/commands/user_commands.py:575
+#: D:/TTMediaBot/bot/commands/user_commands.py:674
 #, python-brace-format
 msgid "{number}: {track_name}"
 msgstr "{number}: {track_name}"
 
-#: /home/claude/work/bot/commands/user_commands.py:603
+#: D:/TTMediaBot/bot/commands/user_commands.py:603
 msgid "Gets a direct link to the current track"
 msgstr "Lấy link trực tiếp của bài đang phát"
 
-#: /home/claude/work/bot/commands/user_commands.py:612
+#: D:/TTMediaBot/bot/commands/user_commands.py:612
 msgid "URL is not available"
 msgstr "Không có link cho bài này"
 
-#: /home/claude/work/bot/commands/user_commands.py:620
+#: D:/TTMediaBot/bot/commands/user_commands.py:620
 msgid "Gets the original YouTube link to the current track"
 msgstr "Lấy link YouTube gốc của bài đang phát"
 
-#: /home/claude/work/bot/commands/user_commands.py:646
+#: D:/TTMediaBot/bot/commands/user_commands.py:646
 msgid "Current track is not from YouTube"
 msgstr "Bài đang phát không đến từ YouTube"
 
-#: /home/claude/work/bot/commands/user_commands.py:654
+#: D:/TTMediaBot/bot/commands/user_commands.py:654
 msgid ""
 "NUMBER Plays a track with  the given number from a list of recent tracks. "
 "Without a number shows recent tracks"
@@ -2335,44 +2300,44 @@ msgstr ""
 "SỐ Phát bài có số đó trong danh sách nghe gần đây. Nếu không ghi số, sẽ hiện "
 "danh sách nghe gần đây"
 
-#: /home/claude/work/bot/commands/user_commands.py:680
+#: D:/TTMediaBot/bot/commands/user_commands.py:680
 #, python-brace-format
 msgid "{number}: {track_url}"
 msgstr "{number}: {track_url}"
 
-#: /home/claude/work/bot/commands/user_commands.py:694
+#: D:/TTMediaBot/bot/commands/user_commands.py:694
 msgid "Downloads the current track and uploads it to the channel."
 msgstr "Tải bài đang phát về rồi gửi lên kênh."
 
-#: /home/claude/work/bot/commands/user_commands.py:705
+#: D:/TTMediaBot/bot/commands/user_commands.py:705
 msgid "Downloading..."
 msgstr "Đang tải xuống..."
 
-#: /home/claude/work/bot/commands/user_commands.py:715
+#: D:/TTMediaBot/bot/commands/user_commands.py:715
 msgid "Downloads the current track as video and uploads it to the channel."
 msgstr "Tải bài đang phát dưới dạng video rồi gửi lên kênh."
 
-#: /home/claude/work/bot/commands/user_commands.py:736
+#: D:/TTMediaBot/bot/commands/user_commands.py:736
 msgid "Makes the bot join your current channel"
 msgstr "Cho bot vào kênh mà bạn đang ở"
 
-#: /home/claude/work/bot/commands/user_commands.py:757
-#: /home/claude/work/bot/commands/user_commands.py:774
+#: D:/TTMediaBot/bot/commands/user_commands.py:757
+#: D:/TTMediaBot/bot/commands/user_commands.py:774
 #, python-brace-format
 msgid "Joining channel: {}"
 msgstr "Đang vào kênh: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:766
+#: D:/TTMediaBot/bot/commands/user_commands.py:766
 #, python-brace-format
 msgid "Failed to join channel. Error: {}"
 msgstr "Không vào được kênh. Lỗi: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:777
+#: D:/TTMediaBot/bot/commands/user_commands.py:777
 #, python-brace-format
 msgid "Failed to join channel: {}"
 msgstr "Không vào được kênh: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:783
+#: D:/TTMediaBot/bot/commands/user_commands.py:783
 msgid ""
 "Downloads all tracks from a playlist/album URL, zips them, and uploads to the "
 "channel."
@@ -2380,23 +2345,23 @@ msgstr ""
 "Tải tất cả bài trong một link danh sách phát hoặc album, nén thành tệp ZIP rồi "
 "gửi lên kênh."
 
-#: /home/claude/work/bot/commands/user_commands.py:792
+#: D:/TTMediaBot/bot/commands/user_commands.py:792
 #, python-brace-format
 msgid "Current progress: {}"
 msgstr "Tiến độ hiện tại: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:796
+#: D:/TTMediaBot/bot/commands/user_commands.py:796
 msgid "Please send the link to the playlist or album."
 msgstr "Vui lòng gửi link của danh sách phát hoặc album."
 
-#: /home/claude/work/bot/commands/user_commands.py:815
+#: D:/TTMediaBot/bot/commands/user_commands.py:815
 msgid ""
 "This command is for playlists, albums, and channels. For single tracks, use 'dl'."
 msgstr ""
 "Lệnh này dùng cho danh sách phát, album và kênh. Nếu chỉ tải một bài, hãy dùng "
 "lệnh 'dl'."
 
-#: /home/claude/work/bot/commands/user_commands.py:889
+#: D:/TTMediaBot/bot/commands/user_commands.py:889
 msgid ""
 "QUERY Searches for a track and adds it to the queue. If nothing is playing, "
 "starts immediately"
@@ -2404,58 +2369,58 @@ msgstr ""
 "TỪ_KHÓA Tìm một bài và thêm vào hàng chờ. Nếu chưa có bài nào đang phát, sẽ phát "
 "ngay"
 
-#: /home/claude/work/bot/commands/user_commands.py:926
-#: /home/claude/work/bot/commands/user_commands.py:973
+#: D:/TTMediaBot/bot/commands/user_commands.py:926
+#: D:/TTMediaBot/bot/commands/user_commands.py:973
 #, python-brace-format
 msgid "{nickname} added to queue: {track}"
 msgstr "{nickname} đã thêm vào hàng chờ: {track}"
 
-#: /home/claude/work/bot/commands/user_commands.py:931
-#: /home/claude/work/bot/commands/user_commands.py:979
+#: D:/TTMediaBot/bot/commands/user_commands.py:931
+#: D:/TTMediaBot/bot/commands/user_commands.py:979
 #, python-brace-format
 msgid "Added to queue [{position}]: {track}"
 msgstr "Đã thêm vào hàng chờ [{position}]: {track}"
 
-#: /home/claude/work/bot/commands/user_commands.py:935
+#: D:/TTMediaBot/bot/commands/user_commands.py:935
 #, python-brace-format
 msgid "Added {count} tracks to queue"
 msgstr "Đã thêm {count} bài hát vào hàng chờ"
 
-#: /home/claude/work/bot/commands/user_commands.py:987
+#: D:/TTMediaBot/bot/commands/user_commands.py:987
 msgid "Lists all tracks in the queue"
 msgstr "Hiện tất cả bài trong hàng chờ"
 
-#: /home/claude/work/bot/commands/user_commands.py:993
+#: D:/TTMediaBot/bot/commands/user_commands.py:993
 msgid "The queue is empty"
 msgstr "Hàng chờ đang trống"
 
-#: /home/claude/work/bot/commands/user_commands.py:1000
+#: D:/TTMediaBot/bot/commands/user_commands.py:1000
 #, python-brace-format
 msgid "Queue ({count} track(s)):"
 msgstr "Hàng chờ ({count} bài):"
 
-#: /home/claude/work/bot/commands/user_commands.py:1010
+#: D:/TTMediaBot/bot/commands/user_commands.py:1010
 msgid "NUMBER Removes track number NUMBER from the queue"
 msgstr "SỐ Xóa bài có số đó khỏi hàng chờ"
 
-#: /home/claude/work/bot/commands/user_commands.py:1035
+#: D:/TTMediaBot/bot/commands/user_commands.py:1035
 #, python-brace-format
 msgid "Removed from queue: {track}"
 msgstr "Đã xóa khỏi hàng chờ: {track}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1043
+#: D:/TTMediaBot/bot/commands/user_commands.py:1043
 msgid "Clears the entire queue"
 msgstr "Xóa toàn bộ hàng chờ"
 
-#: /home/claude/work/bot/commands/user_commands.py:1047
+#: D:/TTMediaBot/bot/commands/user_commands.py:1047
 msgid "The queue is already empty"
 msgstr "Hàng chờ đã trống"
 
-#: /home/claude/work/bot/commands/user_commands.py:1050
+#: D:/TTMediaBot/bot/commands/user_commands.py:1050
 msgid "Queue cleared"
 msgstr "Đã xóa hàng chờ"
 
-#: /home/claude/work/bot/commands/user_commands.py:1056
+#: D:/TTMediaBot/bot/commands/user_commands.py:1056
 msgid ""
 "Skips current track and plays the next one from the queue. Falls back to normal "
 "next if queue is empty"
@@ -2463,12 +2428,12 @@ msgstr ""
 "Bỏ qua bài hiện tại và phát bài kế tiếp trong hàng chờ. Nếu hàng chờ trống thì "
 "phát bài kế tiếp như bình thường"
 
-#: /home/claude/work/bot/commands/user_commands.py:1068
+#: D:/TTMediaBot/bot/commands/user_commands.py:1068
 #, python-brace-format
 msgid "Playing next from queue: {}"
 msgstr "Đang phát bài kế tiếp trong hàng chờ: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1091
+#: D:/TTMediaBot/bot/commands/user_commands.py:1091
 msgid ""
 "Toggles search results mode. When active, 'p QUERY' shows a numbered list. Use "
 "'sr on' or 'sr off' to set explicitly. Save permanently with 'sc'"
@@ -2477,17 +2442,17 @@ msgstr ""
 "danh sách có đánh số. Dùng 'sr on' để bật hoặc 'sr off' để tắt. Dùng 'sc' để lưu "
 "lâu dài"
 
-#: /home/claude/work/bot/commands/user_commands.py:1100
-#: /home/claude/work/bot/commands/user_commands.py:1110
+#: D:/TTMediaBot/bot/commands/user_commands.py:1100
+#: D:/TTMediaBot/bot/commands/user_commands.py:1110
 msgid "Search results mode: ON"
 msgstr "Chế độ hiện kết quả tìm kiếm: BẬT"
 
-#: /home/claude/work/bot/commands/user_commands.py:1104
-#: /home/claude/work/bot/commands/user_commands.py:1112
+#: D:/TTMediaBot/bot/commands/user_commands.py:1104
+#: D:/TTMediaBot/bot/commands/user_commands.py:1112
 msgid "Search results mode: OFF"
 msgstr "Chế độ hiện kết quả tìm kiếm: TẮT"
 
-#: /home/claude/work/bot/commands/user_commands.py:1123
+#: D:/TTMediaBot/bot/commands/user_commands.py:1123
 msgid ""
 "NUMBER Selects and plays result NUMBER from the last search list (requires "
 "search results mode to be active)"
@@ -2495,16 +2460,16 @@ msgstr ""
 "SỐ Chọn và phát kết quả có số đó trong danh sách tìm kiếm gần nhất (cần bật chế "
 "độ hiện kết quả tìm kiếm)"
 
-#: /home/claude/work/bot/commands/user_commands.py:1142
+#: D:/TTMediaBot/bot/commands/user_commands.py:1142
 msgid "No search results available. Use 'p QUERY' to search first"
 msgstr "Chưa có kết quả tìm kiếm. Hãy dùng 'p TỪ_KHÓA' để tìm trước"
 
-#: /home/claude/work/bot/commands/user_commands.py:1156
+#: D:/TTMediaBot/bot/commands/user_commands.py:1156
 #, python-brace-format
 msgid "{nickname} selected: {track}"
 msgstr "{nickname} đã chọn: {track}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1173
+#: D:/TTMediaBot/bot/commands/user_commands.py:1173
 msgid ""
 "NUMBER Sets how many results are shown when search results mode is active. "
 "Without a number shows current count. Resets to 1 on restart"
@@ -2512,68 +2477,68 @@ msgstr ""
 "SỐ Đặt số kết quả được hiện khi chế độ hiện kết quả tìm kiếm đang bật. Nếu không "
 "ghi số, sẽ hiện số lượng hiện tại. Sau khi khởi động lại, số này trở về 1"
 
-#: /home/claude/work/bot/commands/user_commands.py:1179
+#: D:/TTMediaBot/bot/commands/user_commands.py:1179
 #, python-brace-format
 msgid "Search results count: {count}"
 msgstr "Số kết quả tìm kiếm: {count}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1189
+#: D:/TTMediaBot/bot/commands/user_commands.py:1189
 msgid "Invalid count. Please enter a number greater than 0"
 msgstr "Số không hợp lệ. Vui lòng nhập một số lớn hơn 0"
 
-#: /home/claude/work/bot/commands/user_commands.py:1194
+#: D:/TTMediaBot/bot/commands/user_commands.py:1194
 #, python-brace-format
 msgid "Search results count set to {count}"
 msgstr "Đã đặt số kết quả tìm kiếm là {count}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1202
+#: D:/TTMediaBot/bot/commands/user_commands.py:1202
 msgid "LINK Adds a link to the download list."
 msgstr "LINK Thêm một link vào danh sách tải."
 
-#: /home/claude/work/bot/commands/user_commands.py:1215
+#: D:/TTMediaBot/bot/commands/user_commands.py:1215
 #, python-brace-format
 msgid "Added link to the list. Total: {count}"
 msgstr "Đã thêm link vào danh sách. Tổng cộng: {count}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1223
+#: D:/TTMediaBot/bot/commands/user_commands.py:1223
 msgid "LINK1 LINK2 ... Adds multiple space-separated links to the download list."
 msgstr ""
 "LINK1 LINK2 ... Thêm nhiều link cùng lúc vào danh sách tải, các link cách nhau "
 "bằng dấu cách."
 
-#: /home/claude/work/bot/commands/user_commands.py:1239
+#: D:/TTMediaBot/bot/commands/user_commands.py:1239
 #, python-brace-format
 msgid "Added {added_count} links. Total list size: {count}"
 msgstr "Đã thêm {added_count} link. Tổng số link trong danh sách: {count}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1248
+#: D:/TTMediaBot/bot/commands/user_commands.py:1248
 msgid "Lists all links in the download list."
 msgstr "Hiện tất cả link trong danh sách tải."
 
-#: /home/claude/work/bot/commands/user_commands.py:1267
+#: D:/TTMediaBot/bot/commands/user_commands.py:1267
 msgid "NUMBER_OR_LINK Removes a link from the download list by its index or URL."
 msgstr ""
 "SỐ_HOẶC_LINK Xóa một link khỏi danh sách tải, theo số thứ tự hoặc theo chính "
 "link đó."
 
-#: /home/claude/work/bot/commands/user_commands.py:1293
+#: D:/TTMediaBot/bot/commands/user_commands.py:1293
 msgid "Link not found in the list"
 msgstr "Không tìm thấy link này trong danh sách"
 
-#: /home/claude/work/bot/commands/user_commands.py:1295
+#: D:/TTMediaBot/bot/commands/user_commands.py:1295
 #, python-brace-format
 msgid "Removed link: {link}"
 msgstr "Đã xóa link: {link}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1301
+#: D:/TTMediaBot/bot/commands/user_commands.py:1301
 msgid "LINK Downloads a link directly and uploads it to the channel."
 msgstr "LINK Tải ngay một link rồi gửi lên kênh."
 
-#: /home/claude/work/bot/commands/user_commands.py:1310
+#: D:/TTMediaBot/bot/commands/user_commands.py:1310
 msgid "Searching and downloading..."
 msgstr "Đang tìm và tải xuống..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1333
+#: D:/TTMediaBot/bot/commands/user_commands.py:1333
 msgid ""
 "Downloads all links in your list and uploads them to the channel. Can download "
 "normally or as a ZIP archive."
@@ -2581,7 +2546,7 @@ msgstr ""
 "Tải tất cả link trong danh sách của bạn rồi gửi lên kênh. Có thể tải từng tệp "
 "riêng hoặc nén thành một tệp ZIP."
 
-#: /home/claude/work/bot/commands/user_commands.py:1345
+#: D:/TTMediaBot/bot/commands/user_commands.py:1345
 msgid ""
 "How do you want to download these links?\n"
 "1. Download individually (Normal)\n"
@@ -2593,74 +2558,74 @@ msgstr ""
 "2. Nén tất cả thành một tệp ZIP\n"
 "Chỉ trả lời 1 hoặc 2."
 
-#: /home/claude/work/bot/commands/user_commands.py:1357
+#: D:/TTMediaBot/bot/commands/user_commands.py:1357
 #, python-brace-format
 msgid "Starting local download of {count} links..."
 msgstr "Bắt đầu tải {count} link về máy chủ..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1360
+#: D:/TTMediaBot/bot/commands/user_commands.py:1360
 #, python-brace-format
 msgid "Starting download of {count} links..."
 msgstr "Bắt đầu tải {count} link..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1366
+#: D:/TTMediaBot/bot/commands/user_commands.py:1366
 #, python-brace-format
 msgid "Resolving and zipping locally {count} links..."
 msgstr "Đang xử lý và nén {count} link trên máy chủ..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1369
+#: D:/TTMediaBot/bot/commands/user_commands.py:1369
 #, python-brace-format
 msgid "Resolving and zipping {count} links..."
 msgstr "Đang xử lý và nén {count} link..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1371
+#: D:/TTMediaBot/bot/commands/user_commands.py:1371
 msgid "Invalid option. Please send 'ads' again to select."
 msgstr "Lựa chọn không hợp lệ. Vui lòng gửi lại lệnh 'ads' để chọn lại."
 
-#: /home/claude/work/bot/commands/user_commands.py:1377
-#: /home/claude/work/bot/commands/user_commands.py:1415
+#: D:/TTMediaBot/bot/commands/user_commands.py:1377
+#: D:/TTMediaBot/bot/commands/user_commands.py:1415
 #, python-brace-format
 msgid "Processing link {number}/{total}: {link}"
 msgstr "Đang xử lý link {number}/{total}: {link}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1385
-#: /home/claude/work/bot/commands/user_commands.py:1423
+#: D:/TTMediaBot/bot/commands/user_commands.py:1385
+#: D:/TTMediaBot/bot/commands/user_commands.py:1423
 #, python-brace-format
 msgid "Nothing is found for: {link}"
 msgstr "Không tìm thấy kết quả cho: {link}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1393
+#: D:/TTMediaBot/bot/commands/user_commands.py:1393
 #, python-brace-format
 msgid "Error downloading {link}: {error}"
 msgstr "Lỗi khi tải {link}: {error}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1447
-#: /home/claude/work/bot/commands/user_commands.py:1568
+#: D:/TTMediaBot/bot/commands/user_commands.py:1447
+#: D:/TTMediaBot/bot/commands/user_commands.py:1568
 msgid "All downloads completed successfully!"
 msgstr "Đã tải xong tất cả, không có lỗi!"
 
-#: /home/claude/work/bot/commands/user_commands.py:1452
-#: /home/claude/work/bot/commands/user_commands.py:1573
+#: D:/TTMediaBot/bot/commands/user_commands.py:1452
+#: D:/TTMediaBot/bot/commands/user_commands.py:1573
 #, python-brace-format
 msgid "Downloads completed with {error_count} error(s)."
 msgstr "Đã tải xong nhưng có {error_count} lỗi."
 
-#: /home/claude/work/bot/commands/user_commands.py:1461
-#: /home/claude/work/bot/commands/user_commands.py:1491
+#: D:/TTMediaBot/bot/commands/user_commands.py:1461
+#: D:/TTMediaBot/bot/commands/user_commands.py:1491
 msgid "Resolving links..."
 msgstr "Đang xử lý các link..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1475
-#: /home/claude/work/bot/commands/user_commands.py:1508
+#: D:/TTMediaBot/bot/commands/user_commands.py:1475
+#: D:/TTMediaBot/bot/commands/user_commands.py:1508
 msgid "Error: No valid tracks found to download."
 msgstr "Lỗi: Không tìm thấy bài nào hợp lệ để tải."
 
-#: /home/claude/work/bot/commands/user_commands.py:1532
-#: /home/claude/work/bot/modules/playlist_uploader.py:92
+#: D:/TTMediaBot/bot/commands/user_commands.py:1532
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:92
 msgid "Error: Failed to download any tracks from this playlist."
 msgstr "Lỗi: Không tải được bài nào từ danh sách phát này."
 
-#: /home/claude/work/bot/commands/user_commands.py:1583
+#: D:/TTMediaBot/bot/commands/user_commands.py:1583
 msgid ""
 "Toggles local download mode for the 'ads' command. When active, files are saved "
 "locally to the VPS instead of uploaded to TeamTalk."
@@ -2668,15 +2633,15 @@ msgstr ""
 "Bật hoặc tắt chế độ tải về máy chủ cho lệnh 'ads'. Khi bật, tệp sẽ được lưu trên "
 "máy chủ (VPS) thay vì gửi lên TeamTalk."
 
-#: /home/claude/work/bot/commands/user_commands.py:1590
+#: D:/TTMediaBot/bot/commands/user_commands.py:1590
 msgid "Local download mode (adsc) enabled."
 msgstr "Đã bật chế độ tải về máy chủ (adsc)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1592
+#: D:/TTMediaBot/bot/commands/user_commands.py:1592
 msgid "Local download mode (adsc) disabled."
 msgstr "Đã tắt chế độ tải về máy chủ (adsc)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1598
+#: D:/TTMediaBot/bot/commands/user_commands.py:1598
 msgid ""
 "Toggles silence trimming mode. When active, automatically removes leading and "
 "trailing silence from tracks."
@@ -2684,15 +2649,15 @@ msgstr ""
 "Bật hoặc tắt chế độ cắt khoảng lặng. Khi bật, bot tự động cắt phần im lặng ở đầu "
 "và cuối bài."
 
-#: /home/claude/work/bot/commands/user_commands.py:1606
+#: D:/TTMediaBot/bot/commands/user_commands.py:1606
 msgid "Silence trimming (ts) enabled."
 msgstr "Đã bật cắt khoảng lặng (ts)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1608
+#: D:/TTMediaBot/bot/commands/user_commands.py:1608
 msgid "Silence trimming (ts) disabled."
 msgstr "Đã tắt cắt khoảng lặng (ts)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1614
+#: D:/TTMediaBot/bot/commands/user_commands.py:1614
 msgid ""
 "[-s] Identifies the currently playing song in a mix or compilation using YouTube "
 "Chapters, Shazam, or Google Voice AI. Use 'ws -s' to force audio/voice "
@@ -2702,7 +2667,7 @@ msgstr ""
 "của YouTube, Shazam hoặc AI giọng nói của Google. Dùng 'ws -s' để bắt buộc nhận "
 "diện bằng âm thanh/giọng nói."
 
-#: /home/claude/work/bot/commands/user_commands.py:1623
+#: D:/TTMediaBot/bot/commands/user_commands.py:1623
 msgid ""
 "Could not identify the song. If this is a song with lyrics, please try again "
 "when the vocals/lyrics are clearly heard."
@@ -2710,132 +2675,132 @@ msgstr ""
 "Không nhận diện được bài hát. Nếu bài có lời, hãy thử lại vào lúc nghe rõ giọng "
 "hát."
 
-#: /home/claude/work/bot/commands/user_commands.py:1639
-#: /home/claude/work/bot/commands/user_commands.py:1682
+#: D:/TTMediaBot/bot/commands/user_commands.py:1639
+#: D:/TTMediaBot/bot/commands/user_commands.py:1682
 msgid "Song"
 msgstr "Bài hát"
 
-#: /home/claude/work/bot/commands/user_commands.py:1642
-#: /home/claude/work/bot/commands/user_commands.py:1685
+#: D:/TTMediaBot/bot/commands/user_commands.py:1642
+#: D:/TTMediaBot/bot/commands/user_commands.py:1685
 msgid "Artist"
 msgstr "Nghệ sĩ"
 
-#: /home/claude/work/bot/commands/user_commands.py:1644
+#: D:/TTMediaBot/bot/commands/user_commands.py:1644
 msgid "Lyrics heard"
 msgstr "Lời bài hát nhận diện được"
 
-#: /home/claude/work/bot/commands/user_commands.py:1645
-#: /home/claude/work/bot/commands/user_commands.py:1686
+#: D:/TTMediaBot/bot/commands/user_commands.py:1645
+#: D:/TTMediaBot/bot/commands/user_commands.py:1686
 msgid "Position"
 msgstr "Vị trí"
 
-#: /home/claude/work/bot/commands/user_commands.py:1646
-#: /home/claude/work/bot/commands/user_commands.py:1687
+#: D:/TTMediaBot/bot/commands/user_commands.py:1646
+#: D:/TTMediaBot/bot/commands/user_commands.py:1687
 msgid "Source"
 msgstr "Nguồn"
 
-#: /home/claude/work/bot/commands/user_commands.py:1658
+#: D:/TTMediaBot/bot/commands/user_commands.py:1658
 #, python-brace-format
 msgid "Error identifying song: {}"
 msgstr "Lỗi khi nhận diện bài hát: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1696
+#: D:/TTMediaBot/bot/commands/user_commands.py:1696
 msgid "🔍 Listening and identifying the currently playing song..."
 msgstr "🔍 Đang nghe và nhận diện bài hát đang phát..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1706
+#: D:/TTMediaBot/bot/commands/user_commands.py:1706
 msgid "[NAME] Gets lyrics for the currently playing song or specified song name"
 msgstr "[TÊN] Lấy lời bài hát đang phát, hoặc lời của bài hát có tên bạn ghi"
 
-#: /home/claude/work/bot/commands/user_commands.py:1769
+#: D:/TTMediaBot/bot/commands/user_commands.py:1769
 #, python-brace-format
 msgid "Lyrics not found for '{}'"
 msgstr "Không tìm thấy lời bài hát '{}'"
 
-#: /home/claude/work/bot/commands/user_commands.py:1775
+#: D:/TTMediaBot/bot/commands/user_commands.py:1775
 msgid "Lyrics"
 msgstr "Lời bài hát"
 
-#: /home/claude/work/bot/commands/user_commands.py:1783
+#: D:/TTMediaBot/bot/commands/user_commands.py:1783
 #, python-brace-format
 msgid "Error fetching lyrics: {}"
 msgstr "Lỗi khi lấy lời bài hát: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1816
+#: D:/TTMediaBot/bot/commands/user_commands.py:1816
 #, python-brace-format
 msgid "🔍 Fetching lyrics for '{}'..."
 msgstr "🔍 Đang lấy lời bài hát '{}'..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1826
+#: D:/TTMediaBot/bot/commands/user_commands.py:1826
 msgid "Toggles live video subtitles on bot status"
 msgstr "Bật hoặc tắt phụ đề video trực tiếp trên trạng thái của bot"
 
-#: /home/claude/work/bot/commands/user_commands.py:1831
+#: D:/TTMediaBot/bot/commands/user_commands.py:1831
 msgid "Video subtitles (sub) enabled."
 msgstr "Đã bật phụ đề video (sub)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1833
+#: D:/TTMediaBot/bot/commands/user_commands.py:1833
 msgid "Video subtitles (sub) disabled."
 msgstr "Đã tắt phụ đề video (sub)."
 
-#: /home/claude/work/bot/commands/user_commands.py:1839
+#: D:/TTMediaBot/bot/commands/user_commands.py:1839
 msgid "QUERY Searches and plays a radio station"
 msgstr "TỪ_KHÓA Tìm và phát một đài radio"
 
-#: /home/claude/work/bot/commands/user_commands.py:1844
+#: D:/TTMediaBot/bot/commands/user_commands.py:1844
 msgid "Searching radio..."
 msgstr "Đang tìm kiếm radio..."
 
-#: /home/claude/work/bot/commands/user_commands.py:1861
+#: D:/TTMediaBot/bot/commands/user_commands.py:1861
 #, python-brace-format
 msgid "{nickname} requested radio {request}"
 msgstr "{nickname} đã yêu cầu radio {request}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1866
+#: D:/TTMediaBot/bot/commands/user_commands.py:1866
 #, python-brace-format
 msgid "Playing radio: {}"
 msgstr "Đang phát radio: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1868
+#: D:/TTMediaBot/bot/commands/user_commands.py:1868
 #, python-brace-format
 msgid "Error playing radio: {}"
 msgstr "Lỗi phát radio: {}"
 
-#: /home/claude/work/bot/commands/user_commands.py:1873
+#: D:/TTMediaBot/bot/commands/user_commands.py:1873
 msgid "Adds currently playing radio to favorites"
 msgstr "Thêm radio đang phát vào mục yêu thích"
 
-#: /home/claude/work/bot/commands/user_commands.py:1887
+#: D:/TTMediaBot/bot/commands/user_commands.py:1887
 msgid "Added radio to favorites"
 msgstr "Đã thêm radio vào mục yêu thích"
 
-#: /home/claude/work/bot/commands/user_commands.py:1893
+#: D:/TTMediaBot/bot/commands/user_commands.py:1893
 msgid "NUMBER Removes a radio from favorites by number"
 msgstr "SỐ Xóa radio khỏi mục yêu thích theo số thứ tự"
 
-#: /home/claude/work/bot/commands/user_commands.py:1899
-#: /home/claude/work/bot/commands/user_commands.py:1924
+#: D:/TTMediaBot/bot/commands/user_commands.py:1899
+#: D:/TTMediaBot/bot/commands/user_commands.py:1924
 msgid "The radio favorites list is empty"
 msgstr "Danh sách yêu thích radio đang trống"
 
-#: /home/claude/work/bot/commands/user_commands.py:1911
+#: D:/TTMediaBot/bot/commands/user_commands.py:1911
 msgid "Removed radio from favorites"
 msgstr "Đã xóa radio khỏi mục yêu thích"
 
-#: /home/claude/work/bot/commands/user_commands.py:1913
-#: /home/claude/work/bot/commands/user_commands.py:1937
+#: D:/TTMediaBot/bot/commands/user_commands.py:1913
+#: D:/TTMediaBot/bot/commands/user_commands.py:1937
 msgid "Invalid number"
 msgstr "Số không hợp lệ"
 
-#: /home/claude/work/bot/commands/user_commands.py:1918
+#: D:/TTMediaBot/bot/commands/user_commands.py:1918
 msgid "NUMBER Plays a radio from favorites by number"
 msgstr "SỐ Phát radio yêu thích theo số thứ tự"
 
-#: /home/claude/work/bot/commands/user_commands.py:1935
+#: D:/TTMediaBot/bot/commands/user_commands.py:1935
 msgid "Playing radio from favorites"
 msgstr "Đang phát radio từ mục yêu thích"
 
-#: /home/claude/work/bot/commands/user_commands.py:1943
+#: D:/TTMediaBot/bot/commands/user_commands.py:1943
 msgid ""
 "[on/off/<source> <target>] Checks translation status, enables/disables public "
 "channel translation, or sets language pair (e.g. tr auto en, tr vi en)"
@@ -2843,41 +2808,41 @@ msgstr ""
 "[on/off/<NGUỒN> <ĐÍCH>] Xem trạng thái dịch kênh, bật/tắt dịch tin nhắn trong "
 "kênh công khai, hoặc đặt cặp ngôn ngữ (ví dụ: tr auto en, tr vi en)"
 
-#: /home/claude/work/bot/commands/user_commands.py:1956
+#: D:/TTMediaBot/bot/commands/user_commands.py:1956
 #, python-brace-format
 msgid "Channel translation is enabled ({lang_from} {arrow} {lang_to})."
 msgstr "Dịch kênh đang bật ({lang_from} {arrow} {lang_to})."
 
-#: /home/claude/work/bot/commands/user_commands.py:1958
+#: D:/TTMediaBot/bot/commands/user_commands.py:1958
 #, python-brace-format
 msgid "Channel translation is disabled ({lang_from} {arrow} {lang_to})."
 msgstr "Dịch kênh đang tắt ({lang_from} {arrow} {lang_to})."
 
-#: /home/claude/work/bot/commands/user_commands.py:1973
+#: D:/TTMediaBot/bot/commands/user_commands.py:1973
 #, python-brace-format
 msgid "Channel translation enabled ({lang_from} {arrow} {lang_to})."
 msgstr "Đã bật dịch kênh ({lang_from} {arrow} {lang_to})."
 
-#: /home/claude/work/bot/commands/user_commands.py:1982
+#: D:/TTMediaBot/bot/commands/user_commands.py:1982
 msgid "Channel translation disabled."
 msgstr "Đã tắt dịch kênh."
 
-#: /home/claude/work/bot/commands/user_commands.py:1991
+#: D:/TTMediaBot/bot/commands/user_commands.py:1991
 msgid ""
 "Error: Target language cannot be 'auto'. Please specify a valid target language."
 msgstr ""
 "Lỗi: Ngôn ngữ đích không được là 'auto'. Vui lòng chọn một ngôn ngữ đích cụ thể."
 
-#: /home/claude/work/bot/commands/user_commands.py:1994
+#: D:/TTMediaBot/bot/commands/user_commands.py:1994
 msgid "Error: Source and target languages cannot be the same."
 msgstr "Lỗi: Ngôn ngữ nguồn và ngôn ngữ đích không được giống nhau."
 
-#: /home/claude/work/bot/commands/user_commands.py:2005
+#: D:/TTMediaBot/bot/commands/user_commands.py:2005
 #, python-brace-format
 msgid "Channel translation set to {lang_from} {arrow} {lang_to} (Enabled)."
 msgstr "Đã đặt dịch kênh là {lang_from} {arrow} {lang_to} (đang bật)."
 
-#: /home/claude/work/bot/commands/user_commands.py:2015
+#: D:/TTMediaBot/bot/commands/user_commands.py:2015
 msgid ""
 "[on/off/end/MINUTES] Checks timer status, enables/disables timer, stops after "
 "current video/track ends, or sets timer in minutes (e.g., tm end, tm 30, tm on, "
@@ -2887,127 +2852,110 @@ msgstr ""
 "bài hiện tại kết thúc, hoặc hẹn giờ theo số phút (ví dụ: tm end, tm 30, tm on, "
 "tm off)"
 
-#: /home/claude/work/bot/commands/user_commands.py:2022
+#: D:/TTMediaBot/bot/commands/user_commands.py:2022
 msgid "Sleep timer is not available."
 msgstr "Chức năng hẹn giờ ngủ không khả dụng."
 
-#: /home/claude/work/bot/commands/user_commands.py:2028
+#: D:/TTMediaBot/bot/commands/user_commands.py:2028
 msgid "No sleep timer is currently active."
 msgstr "Hiện không có hẹn giờ ngủ nào đang bật."
 
-#: /home/claude/work/bot/commands/user_commands.py:2038
+#: D:/TTMediaBot/bot/commands/user_commands.py:2038
 #, python-brace-format
 msgid ""
 "Sleep timer is active: playback will stop when current track ends{time_part}."
 msgstr "Hẹn giờ ngủ đang bật: nhạc sẽ dừng khi bài hiện tại kết thúc{time_part}."
 
-#: /home/claude/work/bot/commands/user_commands.py:2044
+#: D:/TTMediaBot/bot/commands/user_commands.py:2044
 msgid "Sleep timer is about to stop playback."
 msgstr "Hẹn giờ ngủ sắp dừng phát nhạc."
 
-#: /home/claude/work/bot/commands/user_commands.py:2053
+#: D:/TTMediaBot/bot/commands/user_commands.py:2053
 #, python-brace-format
 msgid "Sleep timer is active: {time_str} remaining."
 msgstr "Hẹn giờ ngủ đang bật: còn lại {time_str}."
 
-#: /home/claude/work/bot/commands/user_commands.py:2060
+#: D:/TTMediaBot/bot/commands/user_commands.py:2060
 msgid "Sleep timer has been cancelled."
 msgstr "Đã hủy hẹn giờ ngủ."
 
-#: /home/claude/work/bot/commands/user_commands.py:2062
+#: D:/TTMediaBot/bot/commands/user_commands.py:2062
 msgid "No sleep timer was active."
 msgstr "Hiện không có hẹn giờ ngủ nào đang bật."
 
-#: /home/claude/work/bot/commands/user_commands.py:2073
+#: D:/TTMediaBot/bot/commands/user_commands.py:2073
 #, python-brace-format
 msgid "Sleep timer set: playback will stop when current track ends{track_info}."
 msgstr "Đã cài hẹn giờ ngủ: nhạc sẽ dừng khi bài hiện tại kết thúc{track_info}."
 
-#: /home/claude/work/bot/commands/user_commands.py:2079
+#: D:/TTMediaBot/bot/commands/user_commands.py:2079
 #, python-brace-format
 msgid "{nickname} set a sleep timer to stop music when current track ends."
 msgstr "{nickname} đã cài hẹn giờ ngủ: nhạc sẽ dừng khi bài hiện tại kết thúc."
 
-#: /home/claude/work/bot/commands/user_commands.py:2102
+#: D:/TTMediaBot/bot/commands/user_commands.py:2102
 msgid "Error: Timer cannot be set for more than 24 hours (1440 minutes)."
 msgstr "Lỗi: Không thể cài hẹn giờ quá 24 giờ (1440 phút)."
 
-#: /home/claude/work/bot/commands/user_commands.py:2108
+#: D:/TTMediaBot/bot/commands/user_commands.py:2108
 #, python-brace-format
 msgid "Sleep timer set: music will stop in {duration}."
 msgstr "Đã cài hẹn giờ ngủ: nhạc sẽ dừng sau {duration}."
 
-#: /home/claude/work/bot/commands/user_commands.py:2115
+#: D:/TTMediaBot/bot/commands/user_commands.py:2115
 #, python-brace-format
 msgid "{nickname} set a sleep timer to stop music in {duration}."
 msgstr "{nickname} đã cài hẹn giờ ngủ: nhạc sẽ dừng sau {duration}."
 
-#: /home/claude/work/bot/commands/user_commands.py:2127
-msgid "[MESSAGE] Sends a private message to the bot operator. Usage: pm <message>"
-msgstr ""
-"[TIN NHẮN] Gửi tin nhắn riêng đến người điều hành bot. Cách dùng: pm <tin nhắn>"
-
-#: /home/claude/work/bot/commands/user_commands.py:2131
-msgid "The operator private messaging feature is currently disabled."
-msgstr "Tính năng nhắn tin riêng cho người điều hành hiện đang tắt."
-
-#: /home/claude/work/bot/commands/user_commands.py:2152
-#, python-brace-format
-msgid "Your message has been sent to the bot operator: '{message}'"
-msgstr "Tin nhắn của bạn đã được gửi đến người điều hành bot: '{message}'"
-
-#: /home/claude/work/bot/connectors/tt_player_connector.py:30
+#: D:/TTMediaBot/bot/connectors/tt_player_connector.py:30
 #, python-brace-format
 msgid "Playing: {track_name}"
 msgstr "Đang phát: {track_name}"
 
-#: /home/claude/work/bot/connectors/tt_player_connector.py:34
+#: D:/TTMediaBot/bot/connectors/tt_player_connector.py:34
 #, python-brace-format
 msgid "Playing: {stream_url}"
 msgstr "Đang phát: {stream_url}"
 
-#: /home/claude/work/bot/connectors/tt_player_connector.py:41
+#: D:/TTMediaBot/bot/connectors/tt_player_connector.py:41
 #, python-brace-format
 msgid "Paused: {track_name}"
 msgstr "Đang tạm dừng: {track_name}"
 
-#: /home/claude/work/bot/connectors/tt_player_connector.py:45
+#: D:/TTMediaBot/bot/connectors/tt_player_connector.py:45
 #, python-brace-format
 msgid "Paused: {stream_url}"
 msgstr "Đang tạm dừng: {stream_url}"
 
-#: /home/claude/work/bot/modules/playlist_uploader.py:55
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:55
 #, python-brace-format
 msgid "Downloading playlist: {}"
 msgstr "Đang tải danh sách phát: {}"
 
-#: /home/claude/work/bot/modules/playlist_uploader.py:62
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:62
 #, python-brace-format
 msgid "Downloading track {}: {}"
 msgstr "Đang tải bài {}: {}"
 
-#: /home/claude/work/bot/modules/playlist_uploader.py:98
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:98
 msgid "Zipping tracks..."
 msgstr "Đang nén các bài hát..."
 
-#: /home/claude/work/bot/modules/playlist_uploader.py:113
+#: D:/TTMediaBot/bot/modules/playlist_uploader.py:113
 #, python-brace-format
 msgid "Uploading ZIP: {}"
 msgstr "Đang gửi tệp ZIP: {}"
 
-#: /home/claude/work/bot/player/sleep_timer.py:172
+#: D:/TTMediaBot/bot/player/sleep_timer.py:172
 msgid "Sleep timer expired. Playback stopped."
 msgstr "Hết giờ hẹn ngủ. Đã dừng phát nhạc."
 
-#: /home/claude/work/bot/services/yt.py:250
-#: /home/claude/work/bot/services/yt.py:435
-#: /home/claude/work/bot/services/yt.py:469
-#: /home/claude/work/bot/services/yt.py:546
-#: /home/claude/work/bot/services/yt.py:630
-#: /home/claude/work/bot/services/yt.py:697
+#: D:/TTMediaBot/bot/services/yt.py:250 D:/TTMediaBot/bot/services/yt.py:435
+#: D:/TTMediaBot/bot/services/yt.py:469 D:/TTMediaBot/bot/services/yt.py:546
+#: D:/TTMediaBot/bot/services/yt.py:630 D:/TTMediaBot/bot/services/yt.py:697
 msgid "Unknown Title"
 msgstr "Không rõ tiêu đề"
 
-#: /home/claude/work/bot/services/yt.py:571
+#: D:/TTMediaBot/bot/services/yt.py:571
 msgid "YouTube Track"
 msgstr "Bài hát YouTube"
